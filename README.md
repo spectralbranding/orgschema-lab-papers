@@ -14,8 +14,8 @@ Orgschema Lab applies Organizational Schema Theory in practice. The notes here a
 
 **Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims**
 
-- DOI: pending the Zenodo deposit
-- Data of record and result tables: [spectralbranding/before-after-readings](https://huggingface.co/datasets/spectralbranding/before-after-readings) on Hugging Face
+- DOI: [10.5281/zenodo.25778376](https://doi.org/10.5281/zenodo.25778376)
+- Data of record and result tables: [10.57967/hf/12875](https://doi.org/10.57967/hf/12875) (dataset `spectralbranding/before-after-readings` on Hugging Face)
 - Licence: CC BY 4.0 (paper and tables) + MIT (code)
 
 A manager who changes a process and compares a weekly figure before and after meets three readings: the sign of two averages, a control chart read as a verdict, and a two-line rule from single-case research. The note sets them side by side on simulated and public weekly series, names the published source of each column, and adds four rows declared before they were run. It shows by a counting argument that four weeks after the worst month look better than the four before whatever the series. It ranks no reading above another and claims no novelty beyond an open-source search.

@@ -7,8 +7,13 @@ authors:
     orcid: "https://orcid.org/0009-0000-6893-9231"
 title: "Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims"
 version: 1.0.0
-date-released: 2026-12-29
+date-released: 2026-12-30
+url: "https://doi.org/10.5281/zenodo.25778376"
 repository-code: "https://github.com/spectralbranding/orgschema-lab-papers"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25778376"
+    description: "Zenodo concept DOI (all versions)"
 keywords:
   - before-and-after comparison
   - regression to the mean
@@ -29,3 +34,5 @@ preferred-citation:
       given-names: Dmitry
   title: "Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims"
   year: 2026
+  doi: "10.5281/zenodo.25778376"
+  url: "https://doi.org/10.5281/zenodo.25778376"

@@ -4,6 +4,8 @@ Dmitry Zharnikov
 
 ORCID: 0009-0000-6893-9231
 
+DOI: [10.5281/zenodo.25778376](https://doi.org/10.5281/zenodo.25778376)
+
 Working Paper v1.0.0 – December 2026
 
 ## Abstract
@@ -296,7 +298,7 @@ Every rate in this note is for one reading, made once, at a number of weeks fixe
 
 ## Data and Code Availability
 
-The programs, the result tables and the declaration of the added rows are openly available at <https://github.com/spectralbranding/orgschema-lab-papers/tree/main/before-after-readings>, the code under an MIT licence. The fixed weekly extract of the city set and a copy of the result tables are archived as a dataset under CC BY 4.0 at <https://huggingface.co/datasets/spectralbranding/before-after-readings>. The city data are from NYC Open Data, set `erm2-nwe9` [@nyc-2026-311-service-requests], downloaded on 29 December 2026; the source is updated daily and past records can be corrected, which is why the extract is kept; `reproduce.sh` downloads it from the dataset and compares its checksum. The sales data are from the UCI Machine Learning Repository under CC BY 4.0 [@tan-2014-sales-transactions-weekly] and are downloaded by `reproduce.sh`, which compares the file's checksum, and are not redistributed.
+The programs, the result tables and the declaration of the added rows are openly available at <https://github.com/spectralbranding/orgschema-lab-papers/tree/main/before-after-readings>, the code under an MIT licence. The fixed weekly extract of the city set and a copy of the result tables are archived as a dataset under CC BY 4.0 at [10.57967/hf/12875](https://doi.org/10.57967/hf/12875). The city data are from NYC Open Data, set `erm2-nwe9` [@nyc-2026-311-service-requests], downloaded on 29 December 2026; the source is updated daily and past records can be corrected, which is why the extract is kept; `reproduce.sh` downloads it from the dataset and compares its checksum. The sales data are from the UCI Machine Learning Repository under CC BY 4.0 [@tan-2014-sales-transactions-weekly] and are downloaded by `reproduce.sh`, which compares the file's checksum, and are not redistributed.
 
 ## Acknowledgments
 

@@ -23,13 +23,14 @@ each program's printed output to `../output/logs/`. All seeds are fixed in the c
 | `planning.py` | `planning.csv`: the smallest step found 8 times in 10, by weeks before and after (Table 6). | `python3 -I code/planning.py output/tables` |
 | `check.py` | A second program, written apart with numpy and another seed, 40,000 series per case: the main simulated rates and three sizes of the planning function. Prints; writes nothing. | `uv run --no-project --with numpy python code/check.py` |
 | `emit_tables.py` | `paper_tables.md`: Tables 2 to 8 as Markdown, cell for cell from the files above. Computes nothing. | `python3 -I code/emit_tables.py output/tables` |
-| `fetch.sh`, `extract.py` | The download of the two public sets, and the fixed weekly extract of the city set in `../data/`. Only needed for `./reproduce.sh --fresh`. | see `reproduce.sh` |
+| `fetch.sh`, `extract.py` | The download of the two public sets, and the program that wrote the fixed weekly extract of the city set. Only needed for `./reproduce.sh --fresh`. | see `reproduce.sh` |
 
 ## Three notes that affect reproduction
 
 - **The city file is live.** Closing dates can be corrected after the fact, so a new download may
-  give slightly different figures for the city set. `../data/nyc_weekly.csv` is the extract of
-  2026-12-29 the paper was run on, and `reproduce.sh` uses it unless asked for `--fresh`.
+  give slightly different figures for the city set. The extract of 2026-12-29 the paper was run on is
+  archived as a dataset, and `reproduce.sh` downloads it and compares its checksum unless asked
+  for `--fresh`.
 - **Order matters.** Each series draws its start weeks from one seeded generator in turn, so the
   city figures depend on the order of the request types. The extract keeps the order in which the
   daily files first name them; sorting it changes the figures by a point or two.

@@ -1,0 +1,13 @@
+data,case,weeks,windows,edge_windows,edge_percent,ties_percent,better_percent,better_at_edge_percent,better_away_percent,ties_away_percent,worse_away_windows
+simulated,correlation 0,26+12,2000,150,7.5,0.0,100.0,99.3,100.0,0.0,0
+simulated,correlation 0,16+8,2000,173,8.6,0.0,99.8,97.7,100.0,0.0,0
+simulated,correlation 0.2,26+12,2000,160,8.0,0.0,99.8,96.9,100.0,0.0,0
+simulated,correlation 0.2,16+8,2000,184,9.2,0.0,99.8,97.3,100.0,0.0,0
+simulated,correlation 0.5,26+12,2000,165,8.2,0.0,99.6,94.5,100.0,0.0,0
+simulated,correlation 0.5,16+8,2000,204,10.2,0.0,99.6,95.6,100.0,0.0,0
+simulated,correlation 0.8,26+12,2000,202,10.1,0.0,98.3,83.2,100.0,0.0,0
+simulated,correlation 0.8,16+8,2000,224,11.2,0.0,97.8,79.9,100.0,0.0,0
+"New York requests, share closed in 7 days",,26+12,730,69,9.5,0.7,98.4,89.9,99.2,0.8,0
+"New York requests, share closed in 7 days",,16+8,730,87,11.9,0.8,97.5,85.1,99.2,0.8,0
+"Sales, items a week",,26+12,5470,890,16.3,1.1,97.9,92.7,98.9,1.1,0
+"Sales, items a week",,16+8,5470,455,8.3,0.8,98.9,95.6,99.2,0.8,0

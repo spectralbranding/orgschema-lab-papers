@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+authors:
+  - family-names: Zharnikov
+    given-names: Dmitry
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0000-6893-9231"
+title: "Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims"
+version: 1.0.0
+date-released: 2026-12-29
+repository-code: "https://github.com/spectralbranding/orgschema-lab-papers"
+keywords:
+  - before-and-after comparison
+  - regression to the mean
+  - control chart
+  - dual-criteria method
+  - false positive rate
+  - interrupted time series
+  - autocorrelation
+  - quality improvement
+license:
+  - CC-BY-4.0
+  - MIT
+type: article
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zharnikov
+      given-names: Dmitry
+  title: "Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims"
+  year: 2026

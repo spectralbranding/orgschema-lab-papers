@@ -1,0 +1,12 @@
+{
+  "weeks_before": 12,
+  "weeks_after": 8,
+  "margin": 0.25,
+  "chance_at_most": 0.05,
+  "bad_spell_weeks": 4,
+  "items_per_week": 1,
+  "carry_over_at_most": 0.3,
+  "wait_at_most": 26,
+  "found_share": 0.8,
+  "carry_over_assumed": 0.2
+}

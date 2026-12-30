@@ -1,0 +1,9 @@
+case,weeks_before,series,passed,passed_percent
+correlation 0,26,2000,1946,97.3
+correlation 0,12,2000,1934,96.7
+correlation 0.2,26,2000,1739,87.0
+correlation 0.2,12,2000,1805,90.2
+correlation 0.5,26,2000,859,43.0
+correlation 0.5,12,2000,1486,74.3
+correlation 0.8,26,2000,234,11.7
+correlation 0.8,12,2000,1132,56.6

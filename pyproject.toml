@@ -1,0 +1,41 @@
+[project]
+name = "orgschema-lab-papers"
+version = "1.0.0"
+description = "Methods notes from the practice of Orgschema Lab: reading operational figures"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Dmitry Zharnikov", email = "dmitry@spectralbranding.com" },
+]
+keywords = ["before-and-after comparison", "operational measurement", "control chart", "regression to the mean"]
+# The study programs are standard-library only by design. numpy is needed by one
+# second program that checks the first with other code.
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/spectralbranding/orgschema-lab-papers"
+
+[tool.uv]
+# A reproduction bundle is a collection of scripts, not an installable library:
+# it ships no package directory matching the project name. Without this, `uv run`
+# inside the mirror tries to build a wheel and fails before the first line of
+# analysis. Keep this false unless the mirror ships an importable package.
+package = false
+dev-dependencies = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+    "mypy>=1.10",
+    "black>=26.3.1",
+    "flake8>=7.4.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

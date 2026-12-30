@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "orgschema-lab-papers: methods notes from the practice of Orgschema Lab, by Dmitry Zharnikov"
+version: "1.0.0"
+authors:
+  - family-names: "Zharnikov"
+    given-names: "Dmitry"
+    orcid: "0009-0000-6893-9231"
+date-released: "2026-12-29"
+license: "MIT"
+license-url: "https://opensource.org/licenses/MIT"
+repository-code: "https://github.com/spectralbranding/orgschema-lab-papers"
+url: "https://github.com/spectralbranding/orgschema-lab-papers"
+abstract: >
+  Public mirror for methods notes that come out of the practice of Orgschema Lab:
+  how to read an operational figure, what a reading can and cannot show, and what
+  the published literature already says about it. Each paper directory carries the
+  paper, its proposition and dependency graph, its ontology module, the programs
+  that produce every number in it, and the data those programs need. The notes are
+  about methods used in the practice; they are not evidence for Organizational
+  Schema Theory. Cite the individual paper rather than this repository; per-paper
+  CITATION.cff files and concept DOIs are in each directory.
+keywords:
+  - "before-and-after comparison"
+  - "operational measurement"
+  - "regression to the mean"
+  - "control chart"
+  - "false positive rate"
+  - "quality improvement"

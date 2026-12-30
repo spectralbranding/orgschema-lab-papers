@@ -1,0 +1,628 @@
+spine_version: "0.2"
+paper_key: "2026br"
+title: "Three Readings of One Weekly Figure Before and After a Change: A Note on False Claims"
+
+thesis: |
+  A manager who changes something and compares a weekly figure before and after meets three readings:
+  the sign of two averages, a control chart read as a verdict, and a two-line rule taken from
+  single-case research. Each column of a table that sets them side by side is a known result of its
+  own literature. The note makes that table for weekly series of the lengths a manager has, names the
+  published source of each column, and adds four things the sources do not give for these lengths:
+  the rule's rates on the series it agrees to read, its behaviour when the change was started after
+  the worst month, the share of autocorrelated series that pass its screen, and a planning table.
+  It claims no novelty beyond an open-source search and ranks no reading above another.
+
+boundary_conditions:
+  - id: C1
+    statement: "Simulated series are first-order autoregressive with normal innovations and no season; the change is a permanent step."
+  - id: C2
+    statement: "Every rate is for one reading at a number of weeks fixed in advance, not for a reading repeated each week until the first claim."
+  - id: C3
+    statement: "The two public sets are stand-ins for operational figures and are not known to be free of real changes; their rates are not error rates."
+  - id: C4
+    statement: "Only open sources were searched for prior work, several of them as abstracts; no reader outside the author's practice reviewed the text."
+  - id: C5
+    statement: "The rules and the limit of 10% were written into the first program before its first run; nothing was registered publicly."
+  - id: C6
+    statement: "Lower is better throughout; the public sets are read both ways round and averaged."
+
+assumption_atoms:
+  - id: AA1
+    statement: "A reading is acceptable when, with nothing changed, it claims a change in either direction in at most 10% of cases from a random start and says better in at most 10% of cases after the worst month."
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-28"
+      under_conditions: "a working limit, not a published standard"
+  - id: AA2
+    statement: "A week treated as the start of a change that did not happen measures false claims only to the extent that nothing in fact changed in the window."
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-28"
+      under_conditions: "holds by construction for simulated series; not known for the public sets"
+
+observations:
+  - id: O1
+    statement: "Simulated weekly series, 2,000 per case, at lag-1 correlations of 0, .2, .5 and .8, read with 26 weeks before and 12 after and with 12 before and 8 after; a second program draws 40,000 per case."
+    raw_data_pointer: "code/study.py, code/check.py; output/tables/rates.csv"
+    instrument: "first-order autoregressive generator, unit marginal variance"
+    conditions_at_capture: "seeds fixed in the code; standard library random generator in the first program, numpy generator in the second"
+    provenance:
+      created_by: "tool:study.py"
+      created_at: "2026-12-29"
+      under_conditions: "identical, row for row, to the results file the programs gave on 2026-12-28"
+    body_sections: ["Method - Series and starts"]
+  - id: O2
+    statement: "Seventy-three weekly series of the share of New York City service requests closed within 7 days, by request type, 104 weeks from 2 January 2023."
+    raw_data_pointer: "data/nyc_weekly.csv"
+    instrument: "NYC Open Data set erm2-nwe9, downloaded 2026-12-29"
+    conditions_at_capture: "types with a request in every week, 10 a week on average, and 5% to 95% closed within 7 days; filter written before the first run"
+    provenance:
+      created_by: "tool:fetch.sh + extract.py"
+      created_at: "2026-12-29"
+      under_conditions: "the source is live; the extract fixes the counts the figures were run on"
+    body_sections: ["Method - Series and starts"]
+  - id: O3
+    statement: "Five hundred and forty-seven weekly product sales series of 52 weeks, those of 811 products that sell at least one item a week on average."
+    raw_data_pointer: "doi:10.24432/C5XS4Q"
+    instrument: "UCI Machine Learning Repository, set 396"
+    conditions_at_capture: "file checksum compared on every run"
+    provenance:
+      created_by: "tool:reproduce.sh"
+      created_at: "2026-12-29"
+      under_conditions: "CC BY 4.0; not redistributed"
+    body_sections: ["Method - Series and starts"]
+
+methods:
+  - id: M1
+    statement: "The two-line rule: the average line and the least-squares trend line of the weeks before are extended over the weeks after; a week counts when it lies beyond both by 0.25 standard deviations of the weeks before; a change is claimed when the count reaches the smallest number that fair coin tosses reach with probability at most .05. No reading is made when the lag-1 correlation of the detrended weeks before exceeds .3, or with fewer than 12 weeks before or 8 after; after a bad spell the last 4 weeks before the start are left out of the lines."
+    inputs: [O1, O2, O3]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-28"
+      under_conditions: "the core is the conservative dual-criteria method; the screen, the minimum lengths and the omission are additions"
+    body_sections: ["Method - The two-line rule in full"]
+  - id: M2
+    statement: "The chart readings: an individuals chart with limits at 2.66 times the mean moving range of the weeks before, read as a verdict when one week after lies beyond a limit; a second reading adds eight weeks in a row on one side of the average."
+    inputs: [O1, O2, O3]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-28"
+      under_conditions: "the single-week reading is a common misuse and is labelled as one"
+    body_sections: ["Method - The chart readings and the sign reading"]
+  - id: M3
+    statement: "The sign reading: the average of the weeks after against the average of the weeks before, over all weeks and over four weeks against four."
+    inputs: [O1, O2, O3]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-28"
+      under_conditions: "none"
+    body_sections: ["Method - The chart readings and the sign reading"]
+  - id: M4
+    statement: "Two kinds of start with nothing changed: a random week, and the week that follows the worst four-week average among up to 52 possible starts."
+    inputs: [O1, O2, O3]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-28"
+      under_conditions: "the sales series have 52 weeks, which leaves 15 possible starts at 26 + 12 and 29 at 16 + 8"
+    body_sections: ["Method - Series and starts"]
+  - id: M5
+    statement: "The planning function: on simulated series with a lag-1 correlation of .2 it finds the step, in standard deviations of the weeks before, that the two-line rule reads as better in 80% of series, by weeks before and weeks after."
+    inputs: [O1]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-28"
+      under_conditions: "seed fixed inside the function"
+    body_sections: ["Results - How large a change, and how long to wait"]
+  - id: M6
+    statement: "Four rows added after the first results were seen, declared in writing before the programs were copied or rerun: the count behind the worst-month comparison, the rule with the four weeks left in, every reading on the windows the rule reads, and the share of series passing the screen."
+    inputs: [O1, O2, O3]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "the fourth row was already in the results file when declared, and the declaration says so"
+    body_sections: ["Method - What was fixed before the first run, and what was added after"]
+
+findings:
+  - id: F1
+    statement: "With nothing changed the sign of two averages claims a change in every simulated case and says better in about half of them."
+    source_observations: [O1]
+    generating_method: M3
+    statistical_strength: "50.2% better over all weeks and 50.7% for four weeks against four, 2,000 series, lag-1 correlation 0"
+    conditions: "C1"
+    antecedents: [O1, M3]
+    falsifier: "A symmetric null on which the sign reading says better at a rate distinguishable from one half."
+    provenance:
+      created_by: "tool:study.py"
+      created_at: "2026-12-29"
+      under_conditions: "a symmetry fact, reported for completeness"
+    body_sections: ["Results - Nothing changed, start at a random week"]
+  - id: F2
+    statement: "On simulated series with a lag-1 correlation of 0 or .2 the two-line rule claims a change in 0.7% to 4.2% of cases, and in 0.7% to 4.6% of the cases it agrees to read."
+    source_observations: [O1]
+    generating_method: M1
+    statistical_strength: "2,000 series per cell; the second program gives 0.9%, 2.0%, 2.9% and 4.6% on 40,000"
+    conditions: "C1, C2"
+    antecedents: [O1, M1]
+    falsifier: "A cell at these correlations above the 10% limit."
+    provenance:
+      created_by: "tool:study.py + added.py + check.py"
+      created_at: "2026-12-29"
+      under_conditions: "two programs written apart"
+    body_sections: ["Results - Nothing changed, start at a random week"]
+  - id: F3
+    statement: "At a lag-1 correlation of .5 or .8 the rule's rate over all series stays low only because it refuses most of them; on the series it reads it claims a change in 6.5% to 19.7% of cases."
+    source_observations: [O1]
+    generating_method: M6
+    statistical_strength: "read: 6.5% and 11.0% at .5, 19.7% and 19.4% at .8; all: 2.8%, 8.2%, 2.3%, 11.0%"
+    conditions: "C1, C2"
+    antecedents: [O1, M1, M6]
+    falsifier: "Rates on the read windows at these correlations within the 10% limit at both lengths."
+    provenance:
+      created_by: "tool:added.py"
+      created_at: "2026-12-29"
+      under_conditions: "declared row R2"
+    body_sections: ["Results - Nothing changed, start at a random week"]
+  - id: F4
+    statement: "The screen on the correlation of neighbouring weeks passes 43.0% of series with a true correlation of .5 at 26 weeks before and 74.3% at 12 weeks; for .8 it passes 11.7% and 56.6%."
+    source_observations: [O1]
+    generating_method: M6
+    statistical_strength: "2,000 series per cell"
+    conditions: "C1"
+    antecedents: [O1, M1, M6]
+    falsifier: "A pass rate under one in ten for a true correlation of .5 at 12 weeks."
+    provenance:
+      created_by: "tool:added.py"
+      created_at: "2026-12-29"
+      under_conditions: "declared row R4; the figure was in the results file before the declaration"
+    body_sections: ["Results - How large a change, and how long to wait"]
+  - id: F5
+    statement: "The chart read as one week beyond a limit claims a change in 10.1% to 18.0% of simulated cases at a lag-1 correlation of 0 or .2, against 3.2% for twelve independent weeks and known limits; with the run of eight added, 13.2% to 22.8%."
+    source_observations: [O1]
+    generating_method: M2
+    statistical_strength: "2,000 series per cell; the second program gives 8.9% to 17.0% on 40,000"
+    conditions: "C1, C2"
+    antecedents: [O1, M2]
+    falsifier: "Rates at the known-limits figure with limits estimated from 12 or 26 weeks."
+    provenance:
+      created_by: "tool:study.py + check.py"
+      created_at: "2026-12-29"
+      under_conditions: "a replication of the published effect of estimated limits"
+    body_sections: ["Results - Nothing changed, start at a random week"]
+  - id: F6
+    statement: "On the public sets, from a random week, the two-line rule claims a change in 4.8% to 13.2% of windows and in 7.0% to 16.8% of the windows it reads; the chart in 11.0% to 49.5%."
+    source_observations: [O2, O3]
+    generating_method: M4
+    statistical_strength: "city: 9.2% [6.7, 11.5] and 13.2% [10.7, 15.8] of all windows, 16.8% [12.0, 21.7] and 16.5% [13.1, 19.9] of those read; sales: 4.8% and 6.4%, 7.3% and 7.0%; intervals resample whole series"
+    conditions: "C2, C3, C6"
+    antecedents: [O2, O3, M1, M2, M4, M6]
+    falsifier: "Not applicable as an error rate: the sets may contain real changes."
+    provenance:
+      created_by: "tool:study.py + added.py"
+      created_at: "2026-12-29"
+      under_conditions: "20 windows per series; series of one set share a calendar"
+    body_sections: ["Results - Nothing changed, start at a random week"]
+  - id: F7
+    statement: "A step of 1.5 standard deviations is read as better by the two-line rule in 49.0% to 69.3% of simulated cases and in 54.3% to 71.3% of those it reads; by the chart with limits alone in 47.6% to 70.5%; with the run added in 74.6% to 89.9%."
+    source_observations: [O1, O2, O3]
+    generating_method: M4
+    statistical_strength: "2,000 series per simulated cell; public sets 31.7% to 52.6% for the rule over all windows and 44.5% to 57.0% over those read"
+    conditions: "C1, C2, C3"
+    antecedents: [O1, O2, O3, M1, M2]
+    falsifier: "Not a comparison at equal false-claim rates; none is claimed."
+    provenance:
+      created_by: "tool:study.py + added.py"
+      created_at: "2026-12-29"
+      under_conditions: "each reading at its own false-claim rate"
+    body_sections: ["Results - A real change of 1.5 standard deviations"]
+  - id: F8
+    statement: "After the worst month, no window whose start is away from the last four possible starts has a worse four weeks after than before: 0 of 14,538 simulated, 0 of 1,304 city and 0 of 9,595 sales windows (each sales window counted five times); ties account for the rest."
+    source_observations: [O1, O2, O3]
+    generating_method: M6
+    statistical_strength: "away from the edge: better in 100.0% of simulated windows, 99.2% of city windows and 98.9% to 99.2% of sales windows, the remainder equal"
+    conditions: "C6"
+    antecedents: [O1, O2, O3, M4, M6, D1]
+    falsifier: "One window away from the edge in which the four weeks after are worse than the four before."
+    provenance:
+      created_by: "tool:added.py"
+      created_at: "2026-12-29"
+      under_conditions: "declared count D1; the expectation was written before the count was run"
+    body_sections: ["Results - After the worst month, a counting argument"]
+  - id: F9
+    statement: "After the worst month the two-line rule says better in 0.5% to 6.4% of simulated cases with the four weeks left out of its lines and in 1.8% to 9.8% with them left in; on the public sets in 4.4% to 8.3% and in 7.8% to 14.0%."
+    source_observations: [O1, O2, O3]
+    generating_method: M6
+    statistical_strength: "left in, above the 10% limit: city 16 + 8 at 12.6% [8.2, 17.9], sales at 11.5% [9.8, 13.2] and 14.0% [12.0, 15.9]"
+    conditions: "C1, C2, C3"
+    antecedents: [O1, O2, O3, M1, M4, M6]
+    falsifier: "Rates with the weeks left in no higher than with them left out."
+    provenance:
+      created_by: "tool:added.py"
+      created_at: "2026-12-29"
+      under_conditions: "declared row R1"
+    body_sections: ["Results - After the worst month, a counting argument"]
+  - id: F10
+    statement: "After the worst month the chart with limits alone says better in 6.0% to 11.5% of simulated cases at a lag-1 correlation of 0 or .2, and in 5.1% to 8.1% with the four weeks left out of its limits."
+    source_observations: [O1, O2, O3]
+    generating_method: M2
+    statistical_strength: "public sets: city 14.9% and 23.4%, sales 8.2% and 10.1%; left out: 13.6% and 17.4%, 7.4% and 9.4%"
+    conditions: "C1, C2, C3"
+    antecedents: [O1, O2, O3, M2, M4]
+    falsifier: "Not applicable: reported as measured."
+    provenance:
+      created_by: "tool:study.py"
+      created_at: "2026-12-29"
+      under_conditions: "none"
+    body_sections: ["Results - After the worst month, a counting argument"]
+  - id: F11
+    statement: "The smallest step the two-line rule reads as better in 80% of series is 1.84 standard deviations with 26 weeks before and 12 after, 1.57 with 18 after and 1.55 with 26 after; with 12 weeks before it is 2.37 at 8 weeks after and 2.62 at 26; with 52 weeks before it falls from 1.73 to 1.22."
+    source_observations: [O1]
+    generating_method: M5
+    statistical_strength: "2,000 simulated series per case, lag-1 correlation .2; the second program gives 1.83, 1.53 and 2.34 or 2.35 for the cases it repeats"
+    conditions: "C1, C2"
+    antecedents: [O1, M1, M5]
+    falsifier: "A fall of more than a tenth of a standard deviation between 18 and 26 weeks after at 26 weeks before."
+    provenance:
+      created_by: "tool:planning.py + check.py"
+      created_at: "2026-12-29"
+      under_conditions: "the size moves in steps with the count needed"
+    body_sections: ["Results - How large a change, and how long to wait"]
+  - id: F12
+    statement: "A step of the planned size, added to series it was not worked out on, is found in 77% to 87% of cases where the correlation is 0 or .2, values skewed or not, and on the sales set in 79% to 82%; in 62% to 73% at a correlation of .5 and on the city set; and in 60% with 26 weeks before and a slow drift to the worse."
+    source_observations: [O1, O2, O3]
+    generating_method: M5
+    statistical_strength: "2,000 simulated series per case; about 900 to 10,400 readable windows per public case"
+    conditions: "C1, C2, C3"
+    antecedents: [O1, O2, O3, M5]
+    falsifier: "The planned size found in 80% of cases at a correlation of .5."
+    provenance:
+      created_by: "tool:study.py"
+      created_at: "2026-12-29"
+      under_conditions: "none"
+    body_sections: ["Results - How large a change, and how long to wait"]
+
+negative_findings:
+  - id: NF1
+    statement: "An open-source search found no published table that sets the sign reading, a chart read as a verdict and the two-line rule side by side with rates for one series read before and after a change."
+    search_scope: "general web search and Europe PMC on 2026-12-28; five grounded queries on 2026-12-29; no subscription database; several sources read as abstracts only"
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "a statement about a search, not about the literature"
+    body_sections: ["What Is Already Known - What an open search did not find"]
+
+alternative_explanations:
+  - id: AE1
+    statement: "The claims on the public sets are real changes and seasons, not false claims."
+    status: "not ruled out"
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-28"
+      under_conditions: "the reason the public columns are not called error rates"
+    body_sections: ["Discussion - Limits"]
+
+robustness_checks:
+  - id: RC1
+    statement: "A second program, written apart with other code and another seed, reproduces the main simulated rows and three sizes of the planning function."
+    mitigates: [L9]
+    provenance:
+      created_by: "tool:check.py"
+      created_at: "2026-12-29"
+      under_conditions: "simulated rows only"
+    body_sections: ["Results - Companion computation scripts"]
+  - id: RC2
+    statement: "The copied programs give the results file of 2026-12-28 again, row for row, and a rerun from the fixed data extract gives the same files byte for byte."
+    mitigates: [L9]
+    provenance:
+      created_by: "tool:reproduce.sh"
+      created_at: "2026-12-29"
+      under_conditions: "the city source is live; the extract fixes it"
+    body_sections: ["Results - Companion computation scripts"]
+
+derivations:
+  - id: D1
+    statement: "Let the start be the possible start whose preceding four weeks have the worst total. For any start except the last four possible ones, the four weeks after it are the preceding four weeks of a later possible start, so their total cannot be worse than the worst. Four weeks against four therefore says better or equal for every such start, on any series."
+    antecedents: [M4]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "an identity of the selection; no assumption about the series"
+    body_sections: ["Results - After the worst month, a counting argument"]
+
+propositions:
+  - id: P1
+    statement: "The rate at which four weeks against four say better after the worst month is a property of the selection and not an estimate about the series."
+    type: analytic
+    conditions: "C6"
+    antecedents: [D1, F8]
+    assumptions: []
+    falsifier: "A window away from the edge in which the four weeks after are worse."
+    evidence:
+      - type: analytic
+        anchor: "The counting argument D1."
+      - type: code_anchor
+        anchor: "code/added.py, row D1; seeds fixed in code/study.py"
+      - type: citation
+        anchor: "Regression to the mean after selection on an extreme is the textbook account of the same effect."
+        citation_keys: [campbell-1969-reforms-experiments, barnett-2005-regression-mean-what, morton-2003-effect-regression-mean]
+        citation_role: canonical_reference
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "stated before the count was run"
+    body_sections: ["Abstract", "Results - After the worst month, a counting argument"]
+  - id: P2
+    statement: "On simulated series with a lag-1 correlation of at most .2 the two-line rule stays within the 10% limit at both lengths, over all series and over those it reads; at .5 and above, and on the city set, it does not on the series it reads."
+    type: empirical_finding
+    conditions: "C1, C2, C3"
+    antecedents: [F2, F3, F6]
+    assumptions: [AA1, AA2]
+    falsifier: "A cell at a correlation of at most .2 above 10%, or the read-window rates at .5 within it at both lengths."
+    evidence:
+      - type: code_anchor
+        anchor: "code/study.py and code/added.py; output/tables/rates.csv and added_r2.csv"
+      - type: citation
+        anchor: "The rule's low false-positive rate at short phases is the published result for the method it is built on."
+        citation_keys: [fisher-2003-visual-aids-structured, lanovaz-2017-using-dual-criteria, falligant-2020-using-dual-criteria]
+        citation_role: replication_anchor
+      - type: citation
+        anchor: "Later work reports rates above 5% for the method in some conditions."
+        citation_keys: [wolfe-2026-type-i-error, lanovaz-2023-waiting-baseline-stability]
+        citation_role: boundary_anchor
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "the read-window rates are the declared row R2"
+    body_sections: ["Results - Nothing changed, start at a random week", "Discussion - What the tables do and do not say"]
+  - id: P3
+    statement: "A screen that refuses series whose estimated lag-1 correlation exceeds .3 does not keep out series whose true correlation is .5 when the record is short."
+    type: empirical_finding
+    conditions: "C1"
+    antecedents: [F4, F12]
+    assumptions: []
+    falsifier: "A pass rate under one in ten for a true correlation of .5 at 12 weeks."
+    evidence:
+      - type: code_anchor
+        anchor: "code/added.py, row R4; output/tables/added_r4.csv"
+      - type: citation
+        anchor: "The lag-1 correlation is underestimated in short series."
+        citation_keys: [marriott-1954-bias-estimation-autocorrelations, huitema-1991-autocorrelation-estimation-inference, turner-2021-evaluation-statistical-methods]
+        citation_role: canonical_reference
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "the limit of .3 was chosen after its effect was seen"
+    body_sections: ["Results - How large a change, and how long to wait", "Discussion - Limits"]
+  - id: P4
+    statement: "Leaving the four weeks before the start out of the rule's lines lowers its rate of false better after the worst month in every case; with them left in the rule stays within 10% on simulated series and exceeds it on the public sets at the shorter length and on sales."
+    type: empirical_finding
+    conditions: "C1, C2, C3"
+    antecedents: [F9]
+    assumptions: [AA1]
+    falsifier: "Rates with the weeks left in no higher than with them left out."
+    evidence:
+      - type: code_anchor
+        anchor: "code/added.py, row R1; output/tables/added_r1.csv"
+      - type: citation
+        anchor: "The selection opposite to this one, waiting for a stable baseline, has been simulated for the method."
+        citation_keys: [lanovaz-2023-waiting-baseline-stability]
+        citation_role: contrast_case
+      - type: citation
+        anchor: "A study of alerts raised by a control chart asks for the role of regression to the mean to be explored by simulation."
+        citation_keys: [cecil-2018-investigating-association-alerts]
+        citation_role: motivating_problem
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "declared row R1, with its reading against the 10% limit written first"
+    body_sections: ["Results - After the worst month, a counting argument"]
+  - id: P5
+    statement: "For the two-line rule, weeks after beyond about 18 stop lowering the smallest change found when there are 26 weeks before, and raise it when there are 12; more weeks before lower it throughout. This is a property of the rule, not of before-and-after data."
+    type: empirical_finding
+    conditions: "C1, C2"
+    antecedents: [F11]
+    assumptions: []
+    falsifier: "A fall of more than a tenth of a standard deviation between 18 and 26 weeks after at 26 weeks before."
+    evidence:
+      - type: code_anchor
+        anchor: "code/planning.py; output/tables/planning.csv"
+      - type: citation
+        anchor: "For the same method, ten points after against five raised Type I error and did not raise power with a fixed baseline."
+        citation_keys: [lanovaz-2023-waiting-baseline-stability]
+        citation_role: replication_anchor
+      - type: citation
+        anchor: "Extrapolating a baseline trend is the named cause."
+        citation_keys: [manolov-2019-extrapolating-baseline-trend]
+        citation_role: theoretical_predecessor
+      - type: citation
+        anchor: "For regression analysis of interrupted series, more points after keep adding power."
+        citation_keys: [zhang-2011-simulation-based-power]
+        citation_role: contrast_case
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "lag-1 correlation .2 assumed by the planning function"
+    body_sections: ["Results - How large a change, and how long to wait", "Discussion - What the tables do and do not say"]
+  - id: P6
+    statement: "Read as a verdict from one week beyond a limit, an individuals chart with limits from 12 or 26 weeks claims a change in at least one case in ten with nothing changed; this is the published effect of estimated limits and of autocorrelation on the moving range, and the reading is a misuse of the chart."
+    type: empirical_finding
+    conditions: "C1, C2"
+    antecedents: [F5]
+    assumptions: []
+    falsifier: "Rates at the known-limits figure of 3.2% with limits estimated from 12 or 26 weeks."
+    evidence:
+      - type: code_anchor
+        anchor: "code/study.py; output/tables/rates.csv"
+      - type: citation
+        anchor: "Limits estimated from few values inflate false signals."
+        citation_keys: [quesenberry-1993-effect-sample-size, jensen-2006-effects-parameter-estimation]
+        citation_role: replication_anchor
+      - type: citation
+        anchor: "The moving range underestimates the spread of positively autocorrelated values."
+        citation_keys: [cryer-1990-estimation-sigma-x, alwan-1992-effects-autocorrelation-control, maragah-1992-effect-autocorrelation-retrospective]
+        citation_role: canonical_reference
+      - type: citation
+        anchor: "Whether a chart is a test of a hypothesis at all is disputed in the field."
+        citation_keys: [woodall-2000-controversies-contradictions-statistical]
+        citation_role: boundary_anchor
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-29"
+      under_conditions: "no claim that the chart is the worse tool"
+    body_sections: ["Results - Nothing changed, start at a random week", "Discussion - What the tables do and do not say"]
+
+limitations:
+  - id: L1
+    statement: "No plant or company record was used; city requests and product sales are stand-ins."
+    body_sections: ["Discussion - Limits"]
+  - id: L2
+    statement: "No claim about cause: a reading of better says the weeks after differ from the weeks before."
+    body_sections: ["Discussion - Limits"]
+  - id: L3
+    statement: "The public series can contain real changes and seasons, so their columns are not error rates; series of one set share a calendar, so the intervals are too narrow."
+    body_sections: ["Discussion - Limits"]
+  - id: L4
+    statement: "Two parameters of the rule, the minimum of items a week and the limit of .3 on neighbour correlation, were chosen after their effect was seen and were not tested on fresh data."
+    body_sections: ["Discussion - Limits"]
+  - id: L5
+    statement: "The rules and the 10% limit were written before the first run but not registered publicly; four rows were added after the first results were seen, declared before they were run."
+    body_sections: ["Discussion - Limits"]
+  - id: L6
+    statement: "Only open sources were searched; nobody outside the author's practice reviewed the text; no novelty is claimed beyond that search."
+    body_sections: ["Discussion - Limits"]
+  - id: L7
+    statement: "A public set of 430 interrupted series was not used because its file host could not be reached."
+    body_sections: ["Discussion - Limits"]
+  - id: L8
+    statement: "Rates are for one reading at a number of weeks fixed in advance; a reading repeated each week was not run."
+    body_sections: ["Discussion - Limits"]
+  - id: L9
+    statement: "Simulated series have no season and, outside two planning rows, no trend, and the simulated change is a permanent step; delayed, fading or spread-changing changes were not run."
+    body_sections: ["Discussion - Limits"]
+  - id: L10
+    statement: "The single-week chart reading is a misuse; the run rule alone, cumulative-sum and moving-average charts and a regression test were not run, so no reading is ranked above another."
+    body_sections: ["Discussion - Limits"]
+  - id: L11
+    statement: "The readings are compared at different false-claim rates; no comparison at matched rates is made."
+    body_sections: ["Discussion - Limits"]
+  - id: L12
+    statement: "The rule is used in the author's own advisory practice, which is an interest to declare; the note is not evidence for any other claim of that practice."
+    body_sections: ["Discussion - Limits"]
+
+corpus_precedents: []
+
+external_anchors:
+  - citation_key: fisher-2003-visual-aids-structured
+    role: method_definition
+    spine_nodes: [M1, P2]
+  - citation_key: lanovaz-2017-using-dual-criteria
+    role: replication_anchor
+    spine_nodes: [P2]
+  - citation_key: falligant-2020-using-dual-criteria
+    role: replication_anchor
+    spine_nodes: [P2]
+  - citation_key: lanovaz-2023-waiting-baseline-stability
+    role: replication_anchor
+    spine_nodes: [P2, P4, P5]
+  - citation_key: manolov-2019-extrapolating-baseline-trend
+    role: mechanism
+    spine_nodes: [P5]
+  - citation_key: wolfe-2026-type-i-error
+    role: boundary_anchor
+    spine_nodes: [P2]
+  - citation_key: pfadt-1995-using-statistical-process
+    role: incumbent_class
+    spine_nodes: [NF1]
+  - citation_key: auerbach-2021-ssd-r
+    role: incumbent_class
+    spine_nodes: [NF1]
+  - citation_key: orme-2001-analyzing-single-subject
+    role: incumbent_class
+    spine_nodes: [NF1]
+  - citation_key: quesenberry-1993-effect-sample-size
+    role: replication_anchor
+    spine_nodes: [P6]
+  - citation_key: jensen-2006-effects-parameter-estimation
+    role: replication_anchor
+    spine_nodes: [P6]
+  - citation_key: cryer-1990-estimation-sigma-x
+    role: mechanism
+    spine_nodes: [P6]
+  - citation_key: alwan-1992-effects-autocorrelation-control
+    role: mechanism
+    spine_nodes: [P6]
+  - citation_key: maragah-1992-effect-autocorrelation-retrospective
+    role: mechanism
+    spine_nodes: [P6]
+  - citation_key: champ-1987-exact-results-shewhart
+    role: mechanism
+    spine_nodes: [P6]
+  - citation_key: nelson-1984-shewhart-control-chart
+    role: method_definition
+    spine_nodes: [M2]
+  - citation_key: guthrie-2020-nist-sematech-handbook
+    role: method_definition
+    spine_nodes: [M2]
+  - citation_key: woodall-2000-controversies-contradictions-statistical
+    role: boundary_anchor
+    spine_nodes: [P6]
+  - citation_key: benneyan-2003-statistical-process-control
+    role: incumbent_class
+    spine_nodes: [P6]
+  - citation_key: anhj-2018-sense-sensibility-diagnostic
+    role: incumbent_class
+    spine_nodes: [NF1, P6]
+  - citation_key: anhj-2014-run-charts-revisited
+    role: incumbent_class
+    spine_nodes: [NF1, L10]
+  - citation_key: perla-2011-run-chart-simple
+    role: incumbent_class
+    spine_nodes: [L10]
+  - citation_key: fretheim-2015-statistical-process-control
+    role: incumbent_class
+    spine_nodes: [NF1]
+  - citation_key: andersson-hagiwara-2016-interrupted-time-series
+    role: incumbent_class
+    spine_nodes: [NF1]
+  - citation_key: campbell-1969-reforms-experiments
+    role: canonical_reference
+    spine_nodes: [P1]
+  - citation_key: barnett-2005-regression-mean-what
+    role: canonical_reference
+    spine_nodes: [P1]
+  - citation_key: morton-2003-effect-regression-mean
+    role: canonical_reference
+    spine_nodes: [P1]
+  - citation_key: barber-1996-detecting-abnormal-operating
+    role: incumbent_class
+    spine_nodes: [P1]
+  - citation_key: cecil-2018-investigating-association-alerts
+    role: gap_evidence
+    spine_nodes: [P4]
+  - citation_key: bertrand-2004-how-much-should
+    role: method_definition
+    spine_nodes: [M4]
+  - citation_key: turner-2021-evaluation-statistical-methods
+    role: canonical_reference
+    spine_nodes: [P3]
+  - citation_key: turner-2021-comparison-six-statistical
+    role: incumbent_class
+    spine_nodes: [NF1]
+  - citation_key: zhang-2011-simulation-based-power
+    role: contrast_case
+    spine_nodes: [P5]
+  - citation_key: huitema-1991-autocorrelation-estimation-inference
+    role: canonical_reference
+    spine_nodes: [P3]
+  - citation_key: marriott-1954-bias-estimation-autocorrelations
+    role: canonical_reference
+    spine_nodes: [P3]
+  - citation_key: tan-2014-sales-transactions-weekly
+    role: data_source
+    spine_nodes: [O3]
+  - citation_key: nyc-2026-311-service-requests
+    role: data_source
+    spine_nodes: [O2]
+  - citation_key: turner-2023-interrupted-time-series
+    role: data_source
+    spine_nodes: [L7]
+

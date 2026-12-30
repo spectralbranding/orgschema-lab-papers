@@ -1,0 +1,241 @@
+data,case,weeks,change,rule,windows_used,series,windows,better,better_lo,better_hi,worse,either,either_lo,either_hi
+simulated,correlation 0,26+12,0,"4 weeks against 4, sign",all,2000,2000,50.7,48.5,52.9,49.3,100.0,100.0,100
+simulated,correlation 0,26+12,0,"4 weeks against 4, sign",read,1946,1946,50.8,48.6,53.0,49.2,100.0,100.0,100
+simulated,correlation 0,26+12,0,"all weeks, sign",all,2000,2000,50.2,48.1,52.4,49.8,100.0,100.0,100
+simulated,correlation 0,26+12,0,"all weeks, sign",read,1946,1946,50.6,48.3,52.8,49.4,100.0,100.0,100
+simulated,correlation 0,26+12,0,two-line rule,all,2000,2000,0.2,0.0,0.5,0.4,0.7,0.3,1.1
+simulated,correlation 0,26+12,0,two-line rule,read,1946,1946,0.3,0.0,0.5,0.5,0.7,0.3,1.1
+simulated,correlation 0,26+12,0,"chart, limits",all,2000,2000,5.3,4.4,6.3,5.4,10.1,8.7,11.4
+simulated,correlation 0,26+12,0,"chart, limits",read,1946,1946,5.1,4.1,6.1,4.7,9.2,7.9,10.5
+simulated,correlation 0,26+12,0,"chart, limits and run",all,2000,2000,7.0,5.8,8.1,7.0,13.2,11.7,14.7
+simulated,correlation 0,26+12,0,"chart, limits and run",read,1946,1946,6.7,5.6,7.8,6.4,12.4,11.0,13.9
+simulated,correlation 0,26+12,0,"chart, all four",all,2000,2000,10.7,9.3,12.1,10.5,19.9,18.1,21.6
+simulated,correlation 0,26+12,0,"chart, all four",read,1946,1946,10.2,8.9,11.6,9.8,18.7,16.9,20.4
+simulated,correlation 0,26+12,1.5,"4 weeks against 4, sign",all,2000,2000,98.2,97.6,98.7,1.8,100.0,100.0,100
+simulated,correlation 0,26+12,1.5,"4 weeks against 4, sign",read,1946,1946,98.3,97.7,98.9,1.7,100.0,100.0,100
+simulated,correlation 0,26+12,1.5,"all weeks, sign",all,2000,2000,100.0,100.0,100,0.0,100.0,100.0,100
+simulated,correlation 0,26+12,1.5,"all weeks, sign",read,1946,1946,100.0,100.0,100,0.0,100.0,100.0,100
+simulated,correlation 0,26+12,1.5,two-line rule,all,2000,2000,69.3,67.3,71.4,0.0,69.3,67.3,71.4
+simulated,correlation 0,26+12,1.5,two-line rule,read,1946,1946,71.3,69.3,73.3,0.0,71.3,69.3,73.3
+simulated,correlation 0,26+12,1.5,"chart, limits",all,2000,2000,57.8,55.6,60.0,0.1,57.8,55.6,60.0
+simulated,correlation 0,26+12,1.5,"chart, limits",read,1946,1946,56.8,54.6,59.0,0.0,56.8,54.6,59.0
+simulated,correlation 0,26+12,1.5,"chart, limits and run",all,2000,2000,86.0,84.4,87.5,0.1,86.0,84.4,87.5
+simulated,correlation 0,26+12,1.5,"chart, limits and run",read,1946,1946,85.6,84.1,87.2,0.0,85.6,84.1,87.2
+simulated,correlation 0,26+12,1.5,"chart, all four",all,2000,2000,96.9,96.1,97.7,0.1,96.9,96.1,97.7
+simulated,correlation 0,26+12,1.5,"chart, all four",read,1946,1946,96.8,96.0,97.6,0.0,96.8,96.0,97.6
+simulated,correlation 0,12+8,0,"4 weeks against 4, sign",all,2000,2000,48.9,46.7,51.1,51.1,100.0,100.0,100
+simulated,correlation 0,12+8,0,"4 weeks against 4, sign",read,1934,1934,48.9,46.6,51.1,51.1,100.0,100.0,100
+simulated,correlation 0,12+8,0,"all weeks, sign",all,2000,2000,48.8,46.6,50.9,51.2,100.0,100.0,100
+simulated,correlation 0,12+8,0,"all weeks, sign",read,1934,1934,48.4,46.2,50.7,51.6,100.0,100.0,100
+simulated,correlation 0,12+8,0,two-line rule,all,2000,2000,1.1,0.6,1.6,1.1,2.2,1.6,2.8
+simulated,correlation 0,12+8,0,two-line rule,read,1934,1934,1.1,0.7,1.6,1.1,2.3,1.6,2.9
+simulated,correlation 0,12+8,0,"chart, limits",all,2000,2000,6.3,5.2,7.4,7.1,12.5,11.1,13.9
+simulated,correlation 0,12+8,0,"chart, limits",read,1934,1934,5.7,4.7,6.8,6.3,11.4,10.0,12.8
+simulated,correlation 0,12+8,0,"chart, limits and run",all,2000,2000,7.1,6.0,8.3,8.0,14.2,12.7,15.8
+simulated,correlation 0,12+8,0,"chart, limits and run",read,1934,1934,6.6,5.5,7.7,7.2,13.2,11.7,14.7
+simulated,correlation 0,12+8,0,"chart, all four",all,2000,2000,10.3,9.0,11.6,10.7,19.6,17.9,21.3
+simulated,correlation 0,12+8,0,"chart, all four",read,1934,1934,9.6,8.3,10.9,9.8,18.4,16.7,20.1
+simulated,correlation 0,12+8,1.5,"4 weeks against 4, sign",all,2000,2000,97.9,97.3,98.5,2.1,100.0,100.0,100
+simulated,correlation 0,12+8,1.5,"4 weeks against 4, sign",read,1934,1934,97.9,97.3,98.6,2.1,100.0,100.0,100
+simulated,correlation 0,12+8,1.5,"all weeks, sign",all,2000,2000,100.0,100.0,100,0.0,100.0,100.0,100
+simulated,correlation 0,12+8,1.5,"all weeks, sign",read,1934,1934,100.0,100.0,100,0.0,100.0,100.0,100
+simulated,correlation 0,12+8,1.5,two-line rule,all,2000,2000,54.3,52.1,56.5,0.0,54.3,52.1,56.5
+simulated,correlation 0,12+8,1.5,two-line rule,read,1934,1934,56.2,53.9,58.4,0.0,56.2,53.9,58.4
+simulated,correlation 0,12+8,1.5,"chart, limits",all,2000,2000,47.6,45.5,49.8,0.2,47.6,45.5,49.8
+simulated,correlation 0,12+8,1.5,"chart, limits",read,1934,1934,46.4,44.2,48.7,0.2,46.4,44.2,48.7
+simulated,correlation 0,12+8,1.5,"chart, limits and run",all,2000,2000,74.6,72.6,76.5,0.2,74.6,72.6,76.5
+simulated,correlation 0,12+8,1.5,"chart, limits and run",read,1934,1934,74.0,72.1,76.0,0.2,74.0,72.1,76.0
+simulated,correlation 0,12+8,1.5,"chart, all four",all,2000,2000,86.7,85.2,88.1,0.2,86.7,85.2,88.1
+simulated,correlation 0,12+8,1.5,"chart, all four",read,1934,1934,86.3,84.8,87.8,0.2,86.3,84.8,87.8
+simulated,correlation 0.2,26+12,0,"4 weeks against 4, sign",all,2000,2000,50.7,48.5,52.9,49.3,100.0,100.0,100
+simulated,correlation 0.2,26+12,0,"4 weeks against 4, sign",read,1739,1739,50.8,48.4,53.1,49.2,100.0,100.0,100
+simulated,correlation 0.2,26+12,0,"all weeks, sign",all,2000,2000,50.8,48.7,53.0,49.1,100.0,100.0,100
+simulated,correlation 0.2,26+12,0,"all weeks, sign",read,1739,1739,50.8,48.5,53.2,49.2,100.0,100.0,100
+simulated,correlation 0.2,26+12,0,two-line rule,all,2000,2000,0.4,0.2,0.7,0.6,1.1,0.6,1.5
+simulated,correlation 0.2,26+12,0,two-line rule,read,1739,1739,0.5,0.2,0.9,0.7,1.2,0.7,1.7
+simulated,correlation 0.2,26+12,0,"chart, limits",all,2000,2000,9.0,7.8,10.3,8.8,16.7,15.0,18.3
+simulated,correlation 0.2,26+12,0,"chart, limits",read,1739,1739,7.8,6.5,9.0,7.6,14.5,12.8,16.1
+simulated,correlation 0.2,26+12,0,"chart, limits and run",all,2000,2000,12.6,11.1,14.1,11.5,22.8,20.9,24.6
+simulated,correlation 0.2,26+12,0,"chart, limits and run",read,1739,1739,11.4,9.9,12.9,10.4,20.8,18.9,22.7
+simulated,correlation 0.2,26+12,0,"chart, all four",all,2000,2000,19.5,17.8,21.2,18.1,34.9,32.9,37.0
+simulated,correlation 0.2,26+12,0,"chart, all four",read,1739,1739,17.8,16.0,19.6,16.6,32.2,30.0,34.4
+simulated,correlation 0.2,26+12,1.5,"4 weeks against 4, sign",all,2000,2000,96.9,96.1,97.6,3.1,100.0,100.0,100
+simulated,correlation 0.2,26+12,1.5,"4 weeks against 4, sign",read,1739,1739,97.2,96.4,98.0,2.8,100.0,100.0,100
+simulated,correlation 0.2,26+12,1.5,"all weeks, sign",all,2000,2000,100.0,100.0,100,0.0,100.0,100.0,100
+simulated,correlation 0.2,26+12,1.5,"all weeks, sign",read,1739,1739,100.0,100.0,100,0.0,100.0,100.0,100
+simulated,correlation 0.2,26+12,1.5,two-line rule,all,2000,2000,58.8,56.6,60.9,0.0,58.8,56.6,60.9
+simulated,correlation 0.2,26+12,1.5,two-line rule,read,1739,1739,67.6,65.4,69.8,0.0,67.6,65.4,69.8
+simulated,correlation 0.2,26+12,1.5,"chart, limits",all,2000,2000,70.5,68.5,72.5,0.1,70.5,68.5,72.5
+simulated,correlation 0.2,26+12,1.5,"chart, limits",read,1739,1739,68.2,66.0,70.4,0.0,68.2,66.0,70.4
+simulated,correlation 0.2,26+12,1.5,"chart, limits and run",all,2000,2000,89.9,88.6,91.2,0.1,89.9,88.6,91.2
+simulated,correlation 0.2,26+12,1.5,"chart, limits and run",read,1739,1739,89.3,87.9,90.8,0.0,89.3,87.9,90.8
+simulated,correlation 0.2,26+12,1.5,"chart, all four",all,2000,2000,97.6,96.9,98.3,0.1,97.6,96.9,98.3
+simulated,correlation 0.2,26+12,1.5,"chart, all four",read,1739,1739,97.5,96.7,98.2,0.0,97.5,96.7,98.2
+simulated,correlation 0.2,12+8,0,"4 weeks against 4, sign",all,2000,2000,50.0,47.8,52.2,50.0,100.0,100.0,100
+simulated,correlation 0.2,12+8,0,"4 weeks against 4, sign",read,1805,1805,49.6,47.3,51.9,50.4,100.0,100.0,100
+simulated,correlation 0.2,12+8,0,"all weeks, sign",all,2000,2000,48.9,46.8,51.1,51.0,100.0,100.0,100
+simulated,correlation 0.2,12+8,0,"all weeks, sign",read,1805,1805,49.0,46.7,51.3,51.0,100.0,100.0,100
+simulated,correlation 0.2,12+8,0,two-line rule,all,2000,2000,2.0,1.4,2.6,2.1,4.2,3.3,5.0
+simulated,correlation 0.2,12+8,0,two-line rule,read,1805,1805,2.2,1.5,2.9,2.4,4.6,3.6,5.6
+simulated,correlation 0.2,12+8,0,"chart, limits",all,2000,2000,8.8,7.6,10.1,10.2,18.0,16.3,19.7
+simulated,correlation 0.2,12+8,0,"chart, limits",read,1805,1805,7.9,6.6,9.1,9.0,16.0,14.3,17.7
+simulated,correlation 0.2,12+8,0,"chart, limits and run",all,2000,2000,10.3,9.0,11.6,11.9,21.1,19.4,22.9
+simulated,correlation 0.2,12+8,0,"chart, limits and run",read,1805,1805,9.4,8.0,10.7,10.7,19.2,17.4,21.0
+simulated,correlation 0.2,12+8,0,"chart, all four",all,2000,2000,15.3,13.8,16.9,17.0,30.1,28.1,32.2
+simulated,correlation 0.2,12+8,0,"chart, all four",read,1805,1805,14.1,12.5,15.7,15.7,28.0,26.0,30.1
+simulated,correlation 0.2,12+8,1.5,"4 weeks against 4, sign",all,2000,2000,97.2,96.4,97.9,2.9,100.0,100.0,100
+simulated,correlation 0.2,12+8,1.5,"4 weeks against 4, sign",read,1805,1805,97.3,96.5,98.0,2.7,100.0,100.0,100
+simulated,correlation 0.2,12+8,1.5,"all weeks, sign",all,2000,2000,99.9,99.8,100,0.1,100.0,100.0,100
+simulated,correlation 0.2,12+8,1.5,"all weeks, sign",read,1805,1805,99.9,99.7,100,0.1,100.0,100.0,100
+simulated,correlation 0.2,12+8,1.5,two-line rule,all,2000,2000,49.0,46.9,51.2,0.0,49.0,46.9,51.2
+simulated,correlation 0.2,12+8,1.5,two-line rule,read,1805,1805,54.3,52.1,56.6,0.0,54.3,52.1,56.6
+simulated,correlation 0.2,12+8,1.5,"chart, limits",all,2000,2000,58.5,56.3,60.6,0.3,58.5,56.3,60.7
+simulated,correlation 0.2,12+8,1.5,"chart, limits",read,1805,1805,56.7,54.4,59.0,0.3,56.7,54.4,59.0
+simulated,correlation 0.2,12+8,1.5,"chart, limits and run",all,2000,2000,78.0,76.1,79.8,0.3,78.0,76.2,79.8
+simulated,correlation 0.2,12+8,1.5,"chart, limits and run",read,1805,1805,77.3,75.4,79.2,0.3,77.3,75.4,79.3
+simulated,correlation 0.2,12+8,1.5,"chart, all four",all,2000,2000,88.8,87.5,90.2,0.3,88.9,87.5,90.3
+simulated,correlation 0.2,12+8,1.5,"chart, all four",read,1805,1805,88.3,86.8,89.8,0.3,88.4,86.9,89.8
+simulated,correlation 0.5,26+12,0,"4 weeks against 4, sign",all,2000,2000,51.6,49.4,53.8,48.4,100.0,100.0,100
+simulated,correlation 0.5,26+12,0,"4 weeks against 4, sign",read,859,859,51.8,48.5,55.1,48.2,100.0,100.0,100
+simulated,correlation 0.5,26+12,0,"all weeks, sign",all,2000,2000,50.1,47.9,52.3,49.9,100.0,100.0,100
+simulated,correlation 0.5,26+12,0,"all weeks, sign",read,859,859,49.9,46.6,53.3,50.1,100.0,100.0,100
+simulated,correlation 0.5,26+12,0,two-line rule,all,2000,2000,1.7,1.1,2.3,1.1,2.8,2.1,3.5
+simulated,correlation 0.5,26+12,0,two-line rule,read,859,859,4.0,2.7,5.3,2.6,6.5,4.9,8.2
+simulated,correlation 0.5,26+12,0,"chart, limits",all,2000,2000,21.7,19.9,23.5,20.9,39.2,37.1,41.4
+simulated,correlation 0.5,26+12,0,"chart, limits",read,859,859,17.9,15.4,20.5,18.2,33.6,30.5,36.8
+simulated,correlation 0.5,26+12,0,"chart, limits and run",all,2000,2000,27.1,25.2,29.0,24.9,48.1,45.9,50.3
+simulated,correlation 0.5,26+12,0,"chart, limits and run",read,859,859,23.3,20.5,26.1,21.8,42.3,39.0,45.6
+simulated,correlation 0.5,26+12,0,"chart, all four",all,2000,2000,38.9,36.8,41.0,37.1,68.0,65.9,70.0
+simulated,correlation 0.5,26+12,0,"chart, all four",read,859,859,35.5,32.3,38.7,34.7,63.6,60.3,66.8
+simulated,correlation 0.5,12+8,0,"4 weeks against 4, sign",all,2000,2000,49.0,46.9,51.2,50.9,100.0,100.0,100
+simulated,correlation 0.5,12+8,0,"4 weeks against 4, sign",read,1486,1486,47.5,45.0,50.0,52.5,100.0,100.0,100
+simulated,correlation 0.5,12+8,0,"all weeks, sign",all,2000,2000,49.5,47.4,51.7,50.4,100.0,100.0,100
+simulated,correlation 0.5,12+8,0,"all weeks, sign",read,1486,1486,50.1,47.5,52.6,49.9,100.0,100.0,100
+simulated,correlation 0.5,12+8,0,two-line rule,all,2000,2000,3.5,2.7,4.4,4.7,8.2,7.0,9.4
+simulated,correlation 0.5,12+8,0,two-line rule,read,1486,1486,4.8,3.7,5.9,6.3,11.0,9.4,12.6
+simulated,correlation 0.5,12+8,0,"chart, limits",all,2000,2000,17.2,15.5,18.8,18.6,33.9,31.8,36.0
+simulated,correlation 0.5,12+8,0,"chart, limits",read,1486,1486,15.9,14.1,17.8,16.8,31.0,28.7,33.4
+simulated,correlation 0.5,12+8,0,"chart, limits and run",all,2000,2000,20.2,18.4,21.9,21.6,39.9,37.7,42.0
+simulated,correlation 0.5,12+8,0,"chart, limits and run",read,1486,1486,19.0,17.0,21.0,20.3,37.5,35.0,39.9
+simulated,correlation 0.5,12+8,0,"chart, all four",all,2000,2000,28.7,26.7,30.7,29.3,54.8,52.6,57.0
+simulated,correlation 0.5,12+8,0,"chart, all four",read,1486,1486,27.5,25.2,29.7,28.1,52.6,50.1,55.2
+simulated,correlation 0.8,26+12,0,"4 weeks against 4, sign",all,2000,2000,52.4,50.2,54.6,47.6,100.0,100.0,100
+simulated,correlation 0.8,26+12,0,"4 weeks against 4, sign",read,234,234,53.0,46.6,59.4,47.0,100.0,100.0,100
+simulated,correlation 0.8,26+12,0,"all weeks, sign",all,2000,2000,51.4,49.2,53.6,48.6,100.0,100.0,100
+simulated,correlation 0.8,26+12,0,"all weeks, sign",read,234,234,47.4,41.0,53.8,52.6,100.0,100.0,100
+simulated,correlation 0.8,26+12,0,two-line rule,all,2000,2000,1.0,0.6,1.4,1.3,2.3,1.6,3.0
+simulated,correlation 0.8,26+12,0,two-line rule,read,234,234,8.5,5.0,12.1,11.1,19.7,14.6,24.8
+simulated,correlation 0.8,26+12,0,"chart, limits",all,2000,2000,42.1,39.9,44.3,40.4,74.7,72.7,76.6
+simulated,correlation 0.8,26+12,0,"chart, limits",read,234,234,39.3,33.1,45.6,40.2,70.5,64.7,76.4
+simulated,correlation 0.8,26+12,0,"chart, limits and run",all,2000,2000,45.7,43.5,47.9,44.0,81.3,79.6,83.0
+simulated,correlation 0.8,26+12,0,"chart, limits and run",read,234,234,43.2,36.8,49.5,45.3,78.6,73.4,83.9
+simulated,correlation 0.8,26+12,0,"chart, all four",all,2000,2000,53.2,51.0,55.4,51.9,90.2,88.9,91.6
+simulated,correlation 0.8,26+12,0,"chart, all four",read,234,234,48.7,42.3,55.1,55.1,88.9,84.9,92.9
+simulated,correlation 0.8,12+8,0,"4 weeks against 4, sign",all,2000,2000,49.6,47.5,51.8,50.3,100.0,100.0,100
+simulated,correlation 0.8,12+8,0,"4 weeks against 4, sign",read,1132,1132,48.2,45.3,51.1,51.8,100.0,100.0,100
+simulated,correlation 0.8,12+8,0,"all weeks, sign",all,2000,2000,49.9,47.7,52.0,50.1,100.0,100.0,100
+simulated,correlation 0.8,12+8,0,"all weeks, sign",read,1132,1132,49.9,47.0,52.8,50.1,100.0,100.0,100
+simulated,correlation 0.8,12+8,0,two-line rule,all,2000,2000,5.5,4.5,6.4,5.5,11.0,9.6,12.4
+simulated,correlation 0.8,12+8,0,two-line rule,read,1132,1132,9.6,7.9,11.3,9.8,19.4,17.1,21.7
+simulated,correlation 0.8,12+8,0,"chart, limits",all,2000,2000,32.4,30.3,34.4,32.2,60.7,58.6,62.8
+simulated,correlation 0.8,12+8,0,"chart, limits",read,1132,1132,30.9,28.2,33.6,31.0,57.7,54.8,60.6
+simulated,correlation 0.8,12+8,0,"chart, limits and run",all,2000,2000,34.8,32.7,36.9,34.8,65.8,63.7,67.8
+simulated,correlation 0.8,12+8,0,"chart, limits and run",read,1132,1132,33.8,31.1,36.6,33.7,63.3,60.4,66.1
+simulated,correlation 0.8,12+8,0,"chart, all four",all,2000,2000,41.8,39.6,44.0,41.3,78.0,76.2,79.8
+simulated,correlation 0.8,12+8,0,"chart, all four",read,1132,1132,40.9,38.0,43.8,40.3,75.9,73.4,78.4
+"New York requests, share closed in 7 days",,26+12,0,"4 weeks against 4, sign",all,73,1460,49.9,49.8,50.0,49.9,99.9,99.6,100.0
+"New York requests, share closed in 7 days",,26+12,0,"4 weeks against 4, sign",read,69,914,49.9,49.5,50.0,49.9,99.8,99.3,100.0
+"New York requests, share closed in 7 days",,26+12,0,"all weeks, sign",all,73,1460,50.0,50.0,50.0,50.0,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,26+12,0,"all weeks, sign",read,69,914,50.0,50.0,50.0,50.0,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,26+12,0,two-line rule,all,73,1460,4.6,3.4,5.8,4.6,9.2,6.6,11.5
+"New York requests, share closed in 7 days",,26+12,0,two-line rule,read,69,914,8.4,6.0,10.8,8.4,16.8,12.0,21.7
+"New York requests, share closed in 7 days",,26+12,0,"chart, limits",all,73,1460,26.4,23.2,30.4,26.4,49.5,43.2,55.6
+"New York requests, share closed in 7 days",,26+12,0,"chart, limits",read,69,914,24.2,19.9,28.8,24.2,46.1,38.0,54.6
+"New York requests, share closed in 7 days",,26+12,0,"chart, limits and run",all,73,1460,33.7,30.5,37.0,33.7,63.8,58.2,69.5
+"New York requests, share closed in 7 days",,26+12,0,"chart, limits and run",read,69,914,32.6,28.3,36.7,32.6,62.8,55.3,69.7
+"New York requests, share closed in 7 days",,26+12,0,"chart, all four",all,73,1460,40.1,36.8,43.6,40.1,73.7,68.6,79.0
+"New York requests, share closed in 7 days",,26+12,0,"chart, all four",read,69,914,39.0,34.8,43.1,39.0,72.7,66.3,78.2
+"New York requests, share closed in 7 days",,26+12,1.5,"4 weeks against 4, sign",all,73,1460,94.7,93.1,96.0,5.3,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,26+12,1.5,"4 weeks against 4, sign",read,69,914,94.9,93.3,96.4,5.1,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,26+12,1.5,"all weeks, sign",all,73,1460,93.2,91.0,95.3,6.8,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,26+12,1.5,"all weeks, sign",read,69,914,90.9,87.3,93.8,9.1,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,26+12,1.5,two-line rule,all,73,1460,31.7,27.1,36.1,0.1,31.8,27.7,36.2
+"New York requests, share closed in 7 days",,26+12,1.5,two-line rule,read,69,914,50.0,46.9,53.7,0.3,50.3,47.2,53.3
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, limits",all,73,1460,71.2,67.8,75.0,7.3,74.4,70.7,78.0
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, limits",read,69,914,65.4,61.8,69.3,8.5,69.7,65.6,74.0
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, limits and run",all,73,1460,83.2,81.1,85.3,8.3,87.1,84.8,89.3
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, limits and run",read,69,914,78.3,75.1,81.7,9.7,83.9,81.4,86.5
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, all four",all,73,1460,89.2,87.1,91.1,9.7,93.2,91.2,95.0
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, all four",read,69,914,86.3,83.2,89.2,12.0,92.5,90.1,94.8
+"New York requests, share closed in 7 days",,12+8,0,"4 weeks against 4, sign",all,73,1460,49.9,49.8,50.0,49.9,99.9,99.6,100.0
+"New York requests, share closed in 7 days",,12+8,0,"4 weeks against 4, sign",read,73,1240,49.9,49.7,50.0,49.9,99.8,99.5,100.0
+"New York requests, share closed in 7 days",,12+8,0,"all weeks, sign",all,73,1460,50.0,50.0,50.0,50.0,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,12+8,0,"all weeks, sign",read,73,1240,50.0,50.0,50.0,50.0,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,12+8,0,two-line rule,all,73,1460,6.6,5.3,7.8,6.6,13.2,10.7,15.6
+"New York requests, share closed in 7 days",,12+8,0,two-line rule,read,73,1240,8.2,6.6,10.0,8.2,16.5,13.1,19.9
+"New York requests, share closed in 7 days",,12+8,0,"chart, limits",all,73,1460,20.4,17.9,23.0,20.4,39.9,34.1,45.1
+"New York requests, share closed in 7 days",,12+8,0,"chart, limits",read,73,1240,19.8,17.1,22.6,19.8,39.0,34.2,44.3
+"New York requests, share closed in 7 days",,12+8,0,"chart, limits and run",all,73,1460,24.7,21.8,27.1,24.7,48.4,43.3,53.7
+"New York requests, share closed in 7 days",,12+8,0,"chart, limits and run",read,73,1240,24.0,21.1,26.9,24.0,47.4,41.6,52.8
+"New York requests, share closed in 7 days",,12+8,0,"chart, all four",all,73,1460,30.3,27.7,32.7,30.3,58.8,54.0,64.1
+"New York requests, share closed in 7 days",,12+8,0,"chart, all four",read,73,1240,29.2,26.7,32.0,29.2,57.2,50.7,62.3
+"New York requests, share closed in 7 days",,12+8,1.5,"4 weeks against 4, sign",all,73,1460,93.1,91.8,94.4,6.9,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,12+8,1.5,"4 weeks against 4, sign",read,73,1240,92.9,91.3,94.3,7.1,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,12+8,1.5,"all weeks, sign",all,73,1460,91.4,89.2,93.4,8.6,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,12+8,1.5,"all weeks, sign",read,73,1240,90.8,88.1,93.1,9.2,100.0,100.0,100.0
+"New York requests, share closed in 7 days",,12+8,1.5,two-line rule,all,73,1460,37.7,35.6,39.8,0.4,38.2,35.7,40.3
+"New York requests, share closed in 7 days",,12+8,1.5,two-line rule,read,73,1240,44.5,42.4,46.9,0.5,45.0,42.8,47.2
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, limits",all,73,1460,59.0,55.5,62.4,4.7,61.2,57.9,64.8
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, limits",read,73,1240,57.5,53.5,61.0,4.4,59.7,55.7,63.1
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, limits and run",all,73,1460,72.6,70.2,75.3,5.0,75.1,72.9,78.0
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, limits and run",read,73,1240,72.0,69.4,74.3,4.6,74.3,71.8,76.8
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, all four",all,73,1460,80.3,78.1,82.5,6.4,83.7,81.4,85.8
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, all four",read,73,1240,79.7,77.3,82.3,6.0,83.3,80.8,85.8
+"Sales, items a week",,26+12,0,"4 weeks against 4, sign",all,547,10940,47.7,47.3,48.1,47.7,95.3,94.6,96.1
+"Sales, items a week",,26+12,0,"4 weeks against 4, sign",read,545,10032,47.7,47.2,48.1,47.7,95.3,94.5,96.2
+"Sales, items a week",,26+12,0,"all weeks, sign",all,547,10940,49.9,49.8,50.0,49.9,99.8,99.6,99.9
+"Sales, items a week",,26+12,0,"all weeks, sign",read,545,10032,49.9,49.8,50.0,49.9,99.8,99.6,99.9
+"Sales, items a week",,26+12,0,two-line rule,all,547,10940,2.4,2.0,2.9,2.4,4.8,4.0,5.8
+"Sales, items a week",,26+12,0,two-line rule,read,545,10032,3.7,2.8,4.4,3.7,7.3,5.9,9.1
+"Sales, items a week",,26+12,0,"chart, limits",all,547,10940,5.6,4.7,6.5,5.6,11.0,9.3,12.8
+"Sales, items a week",,26+12,0,"chart, limits",read,545,10032,5.2,4.2,6.1,5.2,10.2,8.5,12.1
+"Sales, items a week",,26+12,0,"chart, limits and run",all,547,10940,12.3,11.0,13.6,12.3,24.4,22.3,26.9
+"Sales, items a week",,26+12,0,"chart, limits and run",read,545,10032,12.7,11.3,13.9,12.7,25.0,22.6,27.5
+"Sales, items a week",,26+12,0,"chart, all four",all,547,10940,18.7,17.2,20.2,18.7,36.5,33.7,39.4
+"Sales, items a week",,26+12,0,"chart, all four",read,545,10032,19.1,17.8,20.7,19.1,37.4,35.0,40.1
+"Sales, items a week",,26+12,1.5,"4 weeks against 4, sign",all,547,10940,97.6,97.2,97.9,2.4,100.0,100.0,100.0
+"Sales, items a week",,26+12,1.5,"4 weeks against 4, sign",read,545,10032,96.7,96.1,97.4,3.3,100.0,100.0,100.0
+"Sales, items a week",,26+12,1.5,"all weeks, sign",all,547,10940,99.8,99.6,99.9,0.2,100.0,100.0,100.0
+"Sales, items a week",,26+12,1.5,"all weeks, sign",read,545,10032,99.8,99.6,99.9,0.2,100.0,100.0,100.0
+"Sales, items a week",,26+12,1.5,two-line rule,all,547,10940,52.6,50.8,54.5,0.0,52.6,50.9,54.5
+"Sales, items a week",,26+12,1.5,two-line rule,read,545,10032,57.0,55.5,58.5,0.0,57.0,55.2,58.6
+"Sales, items a week",,26+12,1.5,"chart, limits",all,547,10940,52.6,50.3,55.0,0.4,52.8,50.5,54.9
+"Sales, items a week",,26+12,1.5,"chart, limits",read,545,10032,51.4,49.3,53.4,0.4,51.6,49.5,53.7
+"Sales, items a week",,26+12,1.5,"chart, limits and run",all,547,10940,81.6,80.3,82.8,0.4,81.7,80.4,83.0
+"Sales, items a week",,26+12,1.5,"chart, limits and run",read,545,10032,80.8,79.5,82.0,0.4,80.9,79.4,82.2
+"Sales, items a week",,26+12,1.5,"chart, all four",all,547,10940,90.0,88.8,90.9,0.4,90.0,88.9,91.0
+"Sales, items a week",,26+12,1.5,"chart, all four",read,545,10032,89.1,88.0,90.3,0.4,89.2,87.9,90.3
+"Sales, items a week",,12+8,0,"4 weeks against 4, sign",all,547,10940,47.6,47.3,48.0,47.6,95.3,94.6,95.9
+"Sales, items a week",,12+8,0,"4 weeks against 4, sign",read,547,10328,47.7,47.3,48.0,47.7,95.4,94.6,96.0
+"Sales, items a week",,12+8,0,"all weeks, sign",all,547,10940,49.5,49.4,49.7,49.5,99.0,98.7,99.3
+"Sales, items a week",,12+8,0,"all weeks, sign",read,547,10328,49.5,49.3,49.6,49.5,99.0,98.7,99.3
+"Sales, items a week",,12+8,0,two-line rule,all,547,10940,3.2,2.8,3.7,3.2,6.4,5.6,7.3
+"Sales, items a week",,12+8,0,two-line rule,read,547,10328,3.5,3.1,4.0,3.5,7.0,6.1,7.9
+"Sales, items a week",,12+8,0,"chart, limits",all,547,10940,9.9,9.1,10.7,9.9,18.6,16.9,20.2
+"Sales, items a week",,12+8,0,"chart, limits",read,547,10328,9.4,8.5,10.3,9.4,17.6,16.2,19.4
+"Sales, items a week",,12+8,0,"chart, limits and run",all,547,10940,12.8,11.9,13.8,12.8,24.5,22.7,26.4
+"Sales, items a week",,12+8,0,"chart, limits and run",read,547,10328,12.2,11.3,13.2,12.2,23.4,21.5,25.2
+"Sales, items a week",,12+8,0,"chart, all four",all,547,10940,18.2,17.1,19.2,18.2,34.1,32.0,36.3
+"Sales, items a week",,12+8,0,"chart, all four",read,547,10328,17.5,16.4,18.6,17.5,32.9,30.6,35.2
+"Sales, items a week",,12+8,1.5,"4 weeks against 4, sign",all,547,10940,97.1,96.7,97.4,2.9,100.0,100.0,100.0
+"Sales, items a week",,12+8,1.5,"4 weeks against 4, sign",read,547,10328,97.0,96.6,97.4,3.0,100.0,100.0,100.0
+"Sales, items a week",,12+8,1.5,"all weeks, sign",all,547,10940,98.6,98.2,98.9,1.4,100.0,100.0,100.0
+"Sales, items a week",,12+8,1.5,"all weeks, sign",read,547,10328,98.5,98.2,98.8,1.5,100.0,100.0,100.0
+"Sales, items a week",,12+8,1.5,two-line rule,all,547,10940,46.3,45.3,47.5,0.0,46.3,45.3,47.4
+"Sales, items a week",,12+8,1.5,two-line rule,read,547,10328,49.0,48.0,49.9,0.0,49.0,48.0,50.0
+"Sales, items a week",,12+8,1.5,"chart, limits",all,547,10940,46.9,45.3,48.4,0.8,47.0,45.7,48.6
+"Sales, items a week",,12+8,1.5,"chart, limits",read,547,10328,45.6,44.1,47.0,0.8,45.8,44.2,47.2
+"Sales, items a week",,12+8,1.5,"chart, limits and run",all,547,10940,71.4,70.4,72.3,0.8,71.5,70.5,72.5
+"Sales, items a week",,12+8,1.5,"chart, limits and run",read,547,10328,70.6,69.7,71.6,0.8,70.8,69.9,71.8
+"Sales, items a week",,12+8,1.5,"chart, all four",all,547,10940,82.8,81.9,83.6,1.0,83.0,82.1,84.0
+"Sales, items a week",,12+8,1.5,"chart, all four",read,547,10328,82.4,81.4,83.4,1.0,82.7,81.7,83.5

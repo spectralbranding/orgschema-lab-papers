@@ -1,0 +1,25 @@
+data,case,weeks,rule,series,better,better_lo,better_hi,worse,read
+simulated,correlation 0,26+12,"two-line rule, 4 weeks left out",2000,0.5,0.2,0.9,0.5,98.2
+simulated,correlation 0,26+12,"two-line rule, 4 weeks left in",2000,1.8,1.2,2.3,0.0,96.4
+simulated,correlation 0,16+8,"two-line rule, 4 weeks left out",2000,0.9,0.5,1.4,0.7,98.1
+simulated,correlation 0,16+8,"two-line rule, 4 weeks left in",2000,4.3,3.5,5.2,0.0,95.1
+simulated,correlation 0.2,26+12,"two-line rule, 4 weeks left out",2000,0.8,0.4,1.1,1.1,90.8
+simulated,correlation 0.2,26+12,"two-line rule, 4 weeks left in",2000,3.1,2.4,3.9,0.0,81.5
+simulated,correlation 0.2,16+8,"two-line rule, 4 weeks left out",2000,1.4,0.9,1.9,1.6,93.0
+simulated,correlation 0.2,16+8,"two-line rule, 4 weeks left in",2000,7.1,6.0,8.3,0.0,85.7
+simulated,correlation 0.5,26+12,"two-line rule, 4 weeks left out",2000,1.9,1.3,2.5,1.7,57.3
+simulated,correlation 0.5,26+12,"two-line rule, 4 weeks left in",2000,3.2,2.4,4.0,0.1,35.0
+simulated,correlation 0.5,16+8,"two-line rule, 4 weeks left out",2000,4.1,3.2,5.0,3.9,80.4
+simulated,correlation 0.5,16+8,"two-line rule, 4 weeks left in",2000,9.8,8.4,11.1,0.0,59.4
+simulated,correlation 0.8,26+12,"two-line rule, 4 weeks left out",2000,1.9,1.3,2.5,1.3,21.1
+simulated,correlation 0.8,26+12,"two-line rule, 4 weeks left in",2000,2.6,1.9,3.3,0.1,10.8
+simulated,correlation 0.8,16+8,"two-line rule, 4 weeks left out",2000,6.4,5.3,7.5,3.9,62.3
+simulated,correlation 0.8,16+8,"two-line rule, 4 weeks left in",2000,9.6,8.3,10.9,0.0,40.0
+"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left out",73,4.4,1.6,7.8,6.2,74.9
+"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left in",73,7.8,4.7,12.7,0.7,64.0
+"New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left out",73,4.9,2.5,7.8,5.6,87.0
+"New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left in",73,12.6,8.2,17.9,0.1,74.4
+"Sales, items a week",,26+12,"two-line rule, 4 weeks left out",547,8.3,6.8,10.0,4.6,96.1
+"Sales, items a week",,26+12,"two-line rule, 4 weeks left in",547,11.5,9.8,13.2,0.3,92.2
+"Sales, items a week",,16+8,"two-line rule, 4 weeks left out",547,6.1,4.7,7.7,4.6,96.5
+"Sales, items a week",,16+8,"two-line rule, 4 weeks left in",547,14.0,12.0,15.9,0.1,93.5

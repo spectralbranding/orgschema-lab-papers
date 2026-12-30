@@ -122,14 +122,21 @@ HEADER = (
 ).split(",")
 
 
+def wilson(p, n):
+    """The 95% Wilson score interval (low, high) for a share p observed on n series."""
+    z = 1.96
+    centre = (p + z * z / (2 * n)) / (1 + z * z / n)
+    half = z * (p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5 / (1 + z * z / n)
+    return max(0.0, centre - half), min(1.0, centre + half)
+
+
 def rates(per, rng):
     """per: one [better, worse, either, read] list of rates per series. Returns four (rate, low, high)."""
     out = []
     for k in range(4):
         v = [p[k] for p in per]
         if len(v) >= 1000:  # simulated series: one window each
-            half = 1.96 * (mean(v) * (1 - mean(v)) / len(v)) ** 0.5
-            out.append((mean(v), max(0, mean(v) - half), mean(v) + half))
+            out.append((mean(v), *wilson(mean(v), len(v))))
         else:
             b = sorted(mean(rng.choices(v, k=len(v))) for _ in range(500))
             out.append((mean(v), b[12], b[487]))

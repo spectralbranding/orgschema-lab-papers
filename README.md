@@ -1,6 +1,6 @@
 [![MIT License](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![CC-BY 4.0](https://img.shields.io/badge/Data-CC--BY_4.0-lightgrey.svg)](LICENSE-data)
-![Last Updated](https://img.shields.io/badge/updated-2026--12--29-success)
+![Last Updated](https://img.shields.io/badge/updated-2026--12--30-success)
 
 # orgschema-lab-papers
 
@@ -18,7 +18,9 @@ Orgschema Lab applies Organizational Schema Theory in practice. The notes here a
 - Data of record and result tables: [10.57967/hf/12875](https://doi.org/10.57967/hf/12875) (dataset `spectralbranding/before-after-readings` on Hugging Face)
 - Licence: CC BY 4.0 (paper and tables) + MIT (code)
 
-A manager who changes a process and compares a weekly figure before and after meets three readings: the sign of two averages, a control chart read as a verdict, and a two-line rule from single-case research. The note sets them side by side on simulated and public weekly series, names the published source of each column, and adds four rows declared before they were run. It shows by a counting argument that four weeks after the worst month look better than the four before whatever the series. It ranks no reading above another and claims no novelty beyond an open-source search.
+A manager who changes a process and compares a weekly figure before and after meets three readings: the sign of two averages, a control chart read as a verdict, and a two-line rule from single-case research. The note sets them side by side on simulated and public weekly series, names the published source of each column, and adds four rows declared before they were run. It shows by a counting argument that four weeks after the worst month of a record look better than the four before whatever the series. It ranks no reading above another and claims no novelty beyond an open-source search.
+
+The text was revised on 30 December 2026 and the Zenodo record carries the revised text under the same DOI. No rate in any table changed. The intervals of simulated rows are now Wilson intervals, so three result files here (`rates.csv`, `added_r1.csv`, `added_r2.csv`) differ in their interval columns from the copies in the dataset, which holds the first files until its next snapshot.
 
 ## Related programmes
 
@@ -103,4 +105,4 @@ Data follows one rule: **one canonical home per artifact, chosen by type and not
 
 ---
 
-*Last updated: 2026-12-29*
+*Last updated: 2026-12-30*

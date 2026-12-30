@@ -33,11 +33,11 @@ def pct(x):
 
 
 def interval(values, is_simulated, rng):
-    """(rate, low, high) in percent: normal approximation for simulated series, whole series resampled otherwise."""
+    """(rate, low, high) in percent: Wilson score interval for simulated series, whole series resampled otherwise."""
     m = mean(values)
     if is_simulated:
-        half = 1.96 * (m * (1 - m) / len(values)) ** 0.5
-        return pct(m), pct(max(0, m - half)), pct(min(1, m + half))
+        low, high = st.wilson(m, len(values))
+        return pct(m), pct(low), pct(high)
     b = sorted(mean(rng.choices(values, k=len(values))) for _ in range(500))
     return pct(m), pct(b[12]), pct(b[487])
 

@@ -32,14 +32,14 @@ meta:
     the two-line rule claims a change in 0.7% to 4.6% of the simulated series it reads when neighbouring
     weeks correlate at .2 or less, and in 6.5% to 19.7% at .5 or more. Its screen against autocorrelation
     passes 74.3% of series with a true correlation of .5 when the record has 12 weeks. That four weeks
-    after the worst month look better than the four before is shown to follow from the selection alone.
-    With 26 weeks before, the smallest change the rule finds stops falling after about 18 weeks. The note
-    ranks no reading above another and claims no novelty beyond an open-source search.'
+    after the worst month of a record look better than the four before is shown to follow from the selection
+    alone. With 26 weeks before, the smallest change the rule finds stops falling after about 18 weeks.
+    The note ranks no reading above another and claims no novelty beyond an open-source search.'
 claims:
 - id: P1
   type: proposition
-  statement: The rate at which four weeks against four say better after the worst month is a property
-    of the selection and not an estimate about the series.
+  statement: The rate at which four weeks against four say better after the worst month of a record is
+    a property of the selection and not an estimate about the series.
   testable: true
   tested_in_paper: true
   status: not_tested
@@ -61,8 +61,9 @@ claims:
 - id: P4
   type: proposition
   statement: Leaving the four weeks before the start out of the rule's lines lowers its rate of false
-    better after the worst month in every case; with them left in the rule stays within 10% on simulated
-    series and exceeds it on the public sets at the shorter length and on sales.
+    better after the worst month in every case; with them left in the rule, counted over all windows,
+    stays within 10% on simulated series and is above it on the public sets at the shorter length and
+    on sales. At a correlation of .5 or more the low rates with the weeks left in rest largely on refusals.
   testable: true
   tested_in_paper: true
   status: not_tested
@@ -77,9 +78,10 @@ claims:
 - id: P6
   type: proposition
   statement: Read as a verdict from one week beyond a limit, an individuals chart with limits from 12
-    or 26 weeks claims a change in at least one case in ten with nothing changed; this is the published
-    effect of estimated limits and of autocorrelation on the moving range, and the reading is a misuse
-    of the chart.
+    or 26 weeks claims a change in at least one case in ten with nothing changed; at no autocorrelation
+    this agrees with the false-alarm risks the chart's own literature gives for short baselines, and at
+    a lag-1 correlation of .5 the rate is three to four times higher. The reading stops at the signal;
+    the chart's tradition goes on to the cause and the persistence of the change.
   testable: true
   tested_in_paper: true
   status: not_tested
@@ -97,8 +99,8 @@ methodology:
     over four weeks against four.'
 acceptance:
 - claim_id: P1
-  criterion: Holds if the rate at which four weeks against four say better after the worst month is a
-    property of the selection and not an estimate about the series.
+  criterion: Holds if the rate at which four weeks against four say better after the worst month of a
+    record is a property of the selection and not an estimate about the series.
   falsification: A window away from the edge in which the four weeks after are worse.
 - claim_id: P2
   criterion: Holds if on simulated series with a lag-1 correlation of at most .2 the two-line rule stays
@@ -112,8 +114,9 @@ acceptance:
   falsification: A pass rate under one in ten for a true correlation of .5 at 12 weeks.
 - claim_id: P4
   criterion: Holds if leaving the four weeks before the start out of the rule's lines lowers its rate
-    of false better after the worst month in every case; with them left in the rule stays within 10% on
-    simulated series and exceeds it on the public sets at the shorter length and on sales.
+    of false better after the worst month in every case; with them left in the rule, counted over all
+    windows, stays within 10% on simulated series and is above it on the public sets at the shorter length
+    and on sales.
   falsification: Rates with the weeks left in no higher than with them left out.
 - claim_id: P5
   criterion: Holds if for the two-line rule, weeks after beyond about 18 stop lowering the smallest change
@@ -122,9 +125,9 @@ acceptance:
     26 weeks before.
 - claim_id: P6
   criterion: Holds if read as a verdict from one week beyond a limit, an individuals chart with limits
-    from 12 or 26 weeks claims a change in at least one case in ten with nothing changed; this is the
-    published effect of estimated limits and of autocorrelation on the moving range, and the reading is
-    a misuse of the chart.
+    from 12 or 26 weeks claims a change in at least one case in ten with nothing changed; at no autocorrelation
+    this agrees with the false-alarm risks the chart's own literature gives for short baselines, and at
+    a lag-1 correlation of .5 the rate is three to four times higher.
   falsification: Rates at the known-limits figure of 3.2% with limits estimated from 12 or 26 weeks.
 dependencies:
 - relationship: extends
@@ -241,6 +244,27 @@ dependencies:
 - relationship: extends
   claim: 'anchor: turner-2023-interrupted-time-series'
   doi: 10.26180/24287338
+- relationship: extends
+  claim: 'anchor: wheeler-2012-when-should-we'
+  reference: wheeler-2012-when-should-we
+- relationship: extends
+  claim: 'anchor: wheeler-2012-exact-answers-wrong'
+  reference: wheeler-2012-exact-answers-wrong
+- relationship: extends
+  claim: 'anchor: wheeler-2017-autocorrelated-data'
+  reference: wheeler-2017-autocorrelated-data
+- relationship: extends
+  claim: 'anchor: deming-1986-out-of-the'
+  reference: deming-1986-out-of-the
+- relationship: extends
+  claim: 'anchor: anhj-2015-diagnostic-value-run'
+  doi: 10.1371/journal.pone.0121349
+- relationship: extends
+  claim: 'anchor: box-1975-intervention-analysis-applications'
+  doi: 10.1080/01621459.1975.10480264
+- relationship: extends
+  claim: 'anchor: brodersen-2015-inferring-causal-impact'
+  doi: 10.1214/14-AOAS788
 contradictions: []
 limitations:
 - description: No plant or company record was used; city requests and product sales are stand-ins.
@@ -266,7 +290,7 @@ limitations:
   severity: moderate
   addressable: true
 - description: A public set of 430 interrupted series was not used because its file host could not be
-    reached.
+    reached during the first work; it answered on 30 December 2026.
   severity: moderate
   addressable: true
 - description: Rates are for one reading at a number of weeks fixed in advance; a reading repeated each
@@ -277,8 +301,10 @@ limitations:
     change is a permanent step; delayed, fading or spread-changing changes were not run.
   severity: moderate
   addressable: true
-- description: The single-week chart reading is a misuse; the run rule alone, cumulative-sum and moving-average
-    charts and a regression test were not run, so no reading is ranked above another.
+- description: The chart is read as a verdict from its signal alone; the practice its tradition teaches,
+    with a search for the cause and a check that the change lasts, was not simulated. The run rule alone,
+    cumulative-sum and moving-average charts, a regression test and methods that fit a time-series model
+    were not run, so no reading is ranked above another.
   severity: moderate
   addressable: true
 - description: The readings are compared at different false-claim rates; no comparison at matched rates
@@ -287,6 +313,11 @@ limitations:
   addressable: true
 - description: The rule is used in the author's own advisory practice, which is an interest to declare;
     the note is not evidence for any other claim of that practice.
+  severity: moderate
+  addressable: true
+- description: 'The start after the worst month looks both ways: it is the worst four weeks of the whole
+    stretch. A start chosen from the past alone, by the worst month so far or by a month over a threshold,
+    is weaker and was not run.'
   severity: moderate
   addressable: true
 repositories:

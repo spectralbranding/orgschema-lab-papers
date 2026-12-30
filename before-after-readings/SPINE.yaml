@@ -25,6 +25,8 @@ boundary_conditions:
     statement: "The rules and the limit of 10% were written into the first program before its first run; nothing was registered publicly."
   - id: C6
     statement: "Lower is better throughout; the public sets are read both ways round and averaged."
+  - id: C7
+    statement: "The start after the worst month is the worst four weeks of the whole stretch, chosen with the weeks after it in view; a start chosen from the past alone is not run."
 
 assumption_atoms:
   - id: AA1
@@ -87,7 +89,7 @@ methods:
     provenance:
       created_by: "author"
       created_at: "2026-12-28"
-      under_conditions: "the single-week reading is a common misuse and is labelled as one"
+      under_conditions: "the chart's tradition takes a point beyond baseline limits as a signal of change and then asks for its cause and its persistence; the readings here stop at the signal and are labelled read as a verdict"
     body_sections: ["Method - The chart readings and the sign reading"]
   - id: M3
     statement: "The sign reading: the average of the weeks after against the average of the weeks before, over all weeks and over four weeks against four."
@@ -140,7 +142,7 @@ findings:
     statement: "On simulated series with a lag-1 correlation of 0 or .2 the two-line rule claims a change in 0.7% to 4.2% of cases, and in 0.7% to 4.6% of the cases it agrees to read."
     source_observations: [O1]
     generating_method: M1
-    statistical_strength: "2,000 series per cell; the second program gives 0.9%, 2.0%, 2.9% and 4.6% on 40,000"
+    statistical_strength: "2,000 series per cell; the second program gives 0.9%, 2.0%, 2.9% and 4.6% on 40,000, and its figures are the better estimates: the first program's eight cases start from one seed and its 1.1% [0.7, 1.6] at .2 with 26 + 12 weeks lies below the larger run"
     conditions: "C1, C2"
     antecedents: [O1, M1]
     falsifier: "A cell at these correlations above the 10% limit."
@@ -153,7 +155,7 @@ findings:
     statement: "At a lag-1 correlation of .5 or .8 the rule's rate over all series stays low only because it refuses most of them; on the series it reads it claims a change in 6.5% to 19.7% of cases."
     source_observations: [O1]
     generating_method: M6
-    statistical_strength: "read: 6.5% and 11.0% at .5, 19.7% and 19.4% at .8; all: 2.8%, 8.2%, 2.3%, 11.0%"
+    statistical_strength: "read: 6.5% [5.1, 8.4] and 11.0% [9.5, 12.7] at .5, 19.7% [15.1, 25.2] and 19.4% [17.2, 21.8] at .8, on 859, 1,486, 234 and 1,132 series; all: 2.8%, 8.2%, 2.3%, 11.0%"
     conditions: "C1, C2"
     antecedents: [O1, M1, M6]
     falsifier: "Rates on the read windows at these correlations within the 10% limit at both lengths."
@@ -219,7 +221,7 @@ findings:
     source_observations: [O1, O2, O3]
     generating_method: M6
     statistical_strength: "away from the edge: better in 100.0% of simulated windows, 99.2% of city windows and 98.9% to 99.2% of sales windows, the remainder equal"
-    conditions: "C6"
+    conditions: "C6, C7"
     antecedents: [O1, O2, O3, M4, M6, D1]
     falsifier: "One window away from the edge in which the four weeks after are worse than the four before."
     provenance:
@@ -231,8 +233,8 @@ findings:
     statement: "After the worst month the two-line rule says better in 0.5% to 6.4% of simulated cases with the four weeks left out of its lines and in 1.8% to 9.8% with them left in; on the public sets in 4.4% to 8.3% and in 7.8% to 14.0%."
     source_observations: [O1, O2, O3]
     generating_method: M6
-    statistical_strength: "left in, above the 10% limit: city 16 + 8 at 12.6% [8.2, 17.9], sales at 11.5% [9.8, 13.2] and 14.0% [12.0, 15.9]"
-    conditions: "C1, C2, C3"
+    statistical_strength: "left in, above the 10% limit: city 16 + 8 at 12.6% [8.2, 17.9], sales at 11.5% [9.8, 13.2] and 14.0% [12.0, 15.9], one interval clear of 10%; rates count a refusal as no claim and the two versions read different shares of series: at .5, 35.0% and 59.4% with the weeks left in against 57.3% and 80.4% left out; at .8, 10.8% and 40.0% against 21.1% and 62.3%"
+    conditions: "C1, C2, C3, C7"
     antecedents: [O1, O2, O3, M1, M4, M6]
     falsifier: "Rates with the weeks left in no higher than with them left out."
     provenance:
@@ -325,14 +327,14 @@ derivations:
     provenance:
       created_by: "author"
       created_at: "2026-12-29"
-      under_conditions: "an identity of the selection; no assumption about the series"
+      under_conditions: "an identity of the selection; no assumption about the series; it needs the later starts to be on the list, so it gives no bound for a start chosen from the past alone"
     body_sections: ["Results - After the worst month, a counting argument"]
 
 propositions:
   - id: P1
-    statement: "The rate at which four weeks against four say better after the worst month is a property of the selection and not an estimate about the series."
+    statement: "The rate at which four weeks against four say better after the worst month of a record is a property of the selection and not an estimate about the series."
     type: analytic
-    conditions: "C6"
+    conditions: "C6, C7"
     antecedents: [D1, F8]
     assumptions: []
     falsifier: "A window away from the edge in which the four weeks after are worse."
@@ -393,9 +395,9 @@ propositions:
       under_conditions: "the limit of .3 was chosen after its effect was seen"
     body_sections: ["Results - How large a change, and how long to wait", "Discussion - Limits"]
   - id: P4
-    statement: "Leaving the four weeks before the start out of the rule's lines lowers its rate of false better after the worst month in every case; with them left in the rule stays within 10% on simulated series and exceeds it on the public sets at the shorter length and on sales."
+    statement: "Leaving the four weeks before the start out of the rule's lines lowers its rate of false better after the worst month in every case; with them left in the rule, counted over all windows, stays within 10% on simulated series and is above it on the public sets at the shorter length and on sales. At a correlation of .5 or more the low rates with the weeks left in rest largely on refusals."
     type: empirical_finding
-    conditions: "C1, C2, C3"
+    conditions: "C1, C2, C3, C7"
     antecedents: [F9]
     assumptions: [AA1]
     falsifier: "Rates with the weeks left in no higher than with them left out."
@@ -443,7 +445,7 @@ propositions:
       under_conditions: "lag-1 correlation .2 assumed by the planning function"
     body_sections: ["Results - How large a change, and how long to wait", "Discussion - What the tables do and do not say"]
   - id: P6
-    statement: "Read as a verdict from one week beyond a limit, an individuals chart with limits from 12 or 26 weeks claims a change in at least one case in ten with nothing changed; this is the published effect of estimated limits and of autocorrelation on the moving range, and the reading is a misuse of the chart."
+    statement: "Read as a verdict from one week beyond a limit, an individuals chart with limits from 12 or 26 weeks claims a change in at least one case in ten with nothing changed; at no autocorrelation this agrees with the false-alarm risks the chart's own literature gives for short baselines, and at a lag-1 correlation of .5 the rate is three to four times higher. The reading stops at the signal; the chart's tradition goes on to the cause and the persistence of the change."
     type: empirical_finding
     conditions: "C1, C2"
     antecedents: [F5]
@@ -461,9 +463,21 @@ propositions:
         citation_keys: [cryer-1990-estimation-sigma-x, alwan-1992-effects-autocorrelation-control, maragah-1992-effect-autocorrelation-retrospective]
         citation_role: canonical_reference
       - type: citation
-        anchor: "Whether a chart is a test of a hypothesis at all is disputed in the field."
-        citation_keys: [woodall-2000-controversies-contradictions-statistical]
+        anchor: "Whether a chart is a test of a hypothesis at all is disputed in the field; Deming, as quoted by Woodall, held that its rules are not tests of a hypothesis."
+        citation_keys: [woodall-2000-controversies-contradictions-statistical, deming-1986-out-of-the]
         citation_role: boundary_anchor
+      - type: citation
+        anchor: "From a simulation by Neave: average risk of a false alarm on a later value of 2% or less with limits from at least 10 values and less than 1.0% from at least 20."
+        citation_keys: [wheeler-2012-exact-answers-wrong]
+        citation_role: replication_anchor
+      - type: citation
+        anchor: "A point outside baseline limits is a signal of a process change, and with a known deliberate change the chart characterizes its effect; 20 to 30 baseline points are asked for."
+        citation_keys: [wheeler-2012-when-should-we, benneyan-2003-statistical-process-control]
+        citation_role: boundary_anchor
+      - type: citation
+        anchor: "Autocorrelations between -.6 and .6 are said not to affect the chart's computations appreciably."
+        citation_keys: [wheeler-2017-autocorrelated-data]
+        citation_role: contrast_case
     provenance:
       created_by: "author"
       created_at: "2026-12-29"
@@ -490,7 +504,7 @@ limitations:
     statement: "Only open sources were searched; nobody outside the author's practice reviewed the text; no novelty is claimed beyond that search."
     body_sections: ["Discussion - Limits"]
   - id: L7
-    statement: "A public set of 430 interrupted series was not used because its file host could not be reached."
+    statement: "A public set of 430 interrupted series was not used because its file host could not be reached during the first work; it answered on 30 December 2026."
     body_sections: ["Discussion - Limits"]
   - id: L8
     statement: "Rates are for one reading at a number of weeks fixed in advance; a reading repeated each week was not run."
@@ -499,13 +513,16 @@ limitations:
     statement: "Simulated series have no season and, outside two planning rows, no trend, and the simulated change is a permanent step; delayed, fading or spread-changing changes were not run."
     body_sections: ["Discussion - Limits"]
   - id: L10
-    statement: "The single-week chart reading is a misuse; the run rule alone, cumulative-sum and moving-average charts and a regression test were not run, so no reading is ranked above another."
+    statement: "The chart is read as a verdict from its signal alone; the practice its tradition teaches, with a search for the cause and a check that the change lasts, was not simulated. The run rule alone, cumulative-sum and moving-average charts, a regression test and methods that fit a time-series model were not run, so no reading is ranked above another."
     body_sections: ["Discussion - Limits"]
   - id: L11
     statement: "The readings are compared at different false-claim rates; no comparison at matched rates is made."
     body_sections: ["Discussion - Limits"]
   - id: L12
     statement: "The rule is used in the author's own advisory practice, which is an interest to declare; the note is not evidence for any other claim of that practice."
+    body_sections: ["Discussion - Limits"]
+  - id: L13
+    statement: "The start after the worst month looks both ways: it is the worst four weeks of the whole stretch. A start chosen from the past alone, by the worst month so far or by a month over a threshold, is weaker and was not run."
     body_sections: ["Discussion - Limits"]
 
 corpus_precedents: []
@@ -625,4 +642,25 @@ external_anchors:
   - citation_key: turner-2023-interrupted-time-series
     role: data_source
     spine_nodes: [L7]
+  - citation_key: wheeler-2012-when-should-we
+    role: incumbent_class
+    spine_nodes: [M2, P6]
+  - citation_key: wheeler-2012-exact-answers-wrong
+    role: replication_anchor
+    spine_nodes: [P6]
+  - citation_key: wheeler-2017-autocorrelated-data
+    role: contrast_case
+    spine_nodes: [P6]
+  - citation_key: deming-1986-out-of-the
+    role: boundary_anchor
+    spine_nodes: [P6]
+  - citation_key: anhj-2015-diagnostic-value-run
+    role: incumbent_class
+    spine_nodes: [NF1, L10]
+  - citation_key: box-1975-intervention-analysis-applications
+    role: incumbent_class
+    spine_nodes: [L10]
+  - citation_key: brodersen-2015-inferring-causal-impact
+    role: incumbent_class
+    spine_nodes: [L10]
 

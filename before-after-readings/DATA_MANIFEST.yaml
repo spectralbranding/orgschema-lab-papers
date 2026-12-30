@@ -4,14 +4,14 @@
 # fixed copy; the sales set stays at its own DOI and is downloaded by reproduce.sh.
 paper_key: "2026br"
 canonical_number: "2026br"
-zenodo_concept_doi: "pending"
-zenodo_version_doi: "pending"
+zenodo_concept_doi: "10.5281/zenodo.25778376"
+zenodo_version_doi: "10.5281/zenodo.25778377"
 
 dataset_of_record:
   repo_id: spectralbranding/before-after-readings
   repo_type: dataset
   url: https://huggingface.co/datasets/spectralbranding/before-after-readings
-  doi: "pending"
+  doi: "10.57967/hf/12875"
   license: CC-BY-4.0
   category: >-
     Primary data of record for one file, and a fixed copy of regenerable outputs

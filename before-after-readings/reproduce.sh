@@ -2,7 +2,8 @@
 #
 # Reproduce every computed number in "Three Readings of One Weekly Figure Before and After a Change".
 #
-#   ./reproduce.sh              run everything on the fixed city extract in data/ (about five minutes)
+#   ./reproduce.sh              run everything on the fixed city extract (about five minutes);
+#                               the extract is downloaded from its dataset record and its checksum compared
 #   ./reproduce.sh --fresh      download the city file anew first; it is live, so figures for the
 #                               city set may then differ a little from the paper
 #   DATA=/some/folder ./reproduce.sh     keep the downloaded files somewhere else
@@ -19,11 +20,15 @@ DATA="${DATA:-$HERE/data}"
 TABLES="$HERE/output/tables"
 LOGS="$HERE/output/logs"
 SALES_MD5="8b2fbb5c7afb2ce52474383d2124c03d"
+EXTRACT_MD5="7ce8cd538f5edc971cffe2f5ef3e3c78"
+EXTRACT_URL="https://huggingface.co/datasets/spectralbranding/before-after-readings/resolve/main/nyc_weekly.csv"
+FRESH_RUN=0
 mkdir -p "$DATA" "$TABLES" "$LOGS"
 
 md5_of() { if command -v md5sum >/dev/null 2>&1; then md5sum "$1" | cut -d' ' -f1; else md5 -q "$1"; fi; }
 
 if [[ "${1:-}" == "--fresh" ]]; then
+    FRESH_RUN=1
     FRESH="$(mktemp -d)"
     sh "$CODE/fetch.sh" "$FRESH"
     python3 -I "$CODE/extract.py" "$FRESH" "$DATA"
@@ -31,7 +36,11 @@ if [[ "${1:-}" == "--fresh" ]]; then
 fi
 
 if [[ ! -f "$DATA/nyc_weekly.csv" ]]; then
-    cp "$HERE/data/nyc_weekly.csv" "$DATA/"
+    curl -fsSL -m 120 -o "$DATA/nyc_weekly.csv" "$EXTRACT_URL"
+fi
+if [[ "$FRESH_RUN" == 0 && "$(md5_of "$DATA/nyc_weekly.csv")" != "$EXTRACT_MD5" ]]; then
+    echo "the city extract does not have the checksum the paper was run on" >&2
+    exit 1
 fi
 if [[ ! -f "$DATA/Sales_Transactions_Dataset_Weekly.csv" ]]; then
     curl -fsS -m 120 -o "$DATA/sales.zip" https://archive.ics.uci.edu/static/public/396/sales+transactions+dataset+weekly.zip

@@ -1,0 +1,6 @@
+reading,published,source,runs,estimate,standard_error,allowed_distance,within
+"chart, limits",370.4,"Champ and Woodall 1987, Table 1",400000,370.11,0.58,1.76,yes
+"chart, limits and run",152.73,"Champ and Woodall 1987, Table 1",400000,152.87,0.24,0.71,yes
+"chart, all four",91.75,"Champ and Woodall 1987, Table 1",400000,91.89,0.14,0.42,yes
+"cusum one-sided, k 0.5, h 4",336.0,NIST/SEMATECH handbook 6.3.2.3.1,400000,335.94,0.53,2.08,yes
+"cusum one-sided, k 0.5, h 5",930.0,NIST/SEMATECH handbook 6.3.2.3.1,400000,929.85,1.46,4.89,yes

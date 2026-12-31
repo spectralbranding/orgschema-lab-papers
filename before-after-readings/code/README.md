@@ -23,9 +23,20 @@ each program's printed output to `../output/logs/`. All seeds are fixed in the c
 | `planning.py` | `planning.csv`: the smallest step found 8 times in 10, by weeks before and after (Table 6). | `python3 -I code/planning.py output/tables` |
 | `check.py` | A second program, written apart with numpy and another seed, 40,000 series per case: the main simulated rates and three sizes of the planning function. Prints; writes nothing. | `uv run --no-project --with numpy python code/check.py` |
 | `emit_tables.py` | `paper_tables.md`: Tables 2 to 8 as Markdown, cell for cell from the files above. Computes nothing. | `python3 -I code/emit_tables.py output/tables` |
+| `repeated.py` | Row B2 of the second declaration (`../DECLARATION_2026-12-30.md`): the two-line rule read after each week from the 8th to the 26th. `declared_b2.csv`. Standard library. | `python3 -I code/repeated.py DATA output/tables` |
+| `readings.py` | The readings of rows B3 to B7 on many series at once: the two-line rule and the note's chart, the run of eight, run-chart rules, cumulative sum, exponentially weighted average, segmented regression by three estimations. Imported by the next three; its header lists every choice the declaration left open. | none |
+| `other_readings.py` | Rows B4, B3 and B5: `declared_b4.csv`, `declared_b3.csv`, `declared_b3_steps.csv`, `declared_b5.csv`. | `uv run --no-project --with numpy python code/other_readings.py DATA output/tables` |
+| `past_start.py` | Rows B7 and B8: `declared_b7.csv`, `declared_b8.csv`. The files `declared_b7_first_run.csv` and `declared_b8_first_run.csv` are its output before a correction made under rule 5 of the declaration; the header says what changed. | `uv run --no-project --with numpy python code/past_start.py DATA output/tables` |
+| `run_lengths.py`, `test_readings.py` | The tests the declaration asks for before row B4: run lengths with known limits against Champ and Woodall (1987) and the NIST handbook, `declared_run_lengths.csv`; and 41 tests of the readings. | `uv run --no-project --with numpy python code/run_lengths.py output/tables` |
+| `check_declared.py` | The second program for the simulated rows of B2 and B4, written apart from the declaration alone: `check_declared.csv`. | `uv run --no-project --with numpy --with scipy python code/check_declared.py output/tables` |
+| `compare_programs.py` | Sets the two programs side by side, `declared_check.csv`, and prints the rates on which they disagree. Computes nothing else. | `python3 -I code/compare_programs.py output/tables` |
+| `emit_declared.py` | `declared_tables.md`: Tables D1 to D29 from the files above, cell for cell. The results are reported in `../RESULTS_DECLARATION_2026-12-30.md`. | `python3 -I code/emit_declared.py output/tables` |
 | `fetch.sh`, `extract.py` | The download of the two public sets, and the program that wrote the fixed weekly extract of the city set. Only needed for `./reproduce.sh --fresh`. | see `reproduce.sh` |
 
-## Three notes that affect reproduction
+The rows of the second declaration are run by `./reproduce.sh --declared` (about fifteen minutes; it
+needs `uv`, which fetches numpy and scipy). Rows B1 and B6 of that declaration have no program yet.
+
+## Four notes that affect reproduction
 
 - **The city file is live.** Closing dates can be corrected after the fact, so a new download may
   give slightly different figures for the city set. The extract of 2026-12-29 the paper was run on is
@@ -34,6 +45,13 @@ each program's printed output to `../output/logs/`. All seeds are fixed in the c
 - **Order matters.** Each series draws its start weeks from one seeded generator in turn, so the
   city figures depend on the order of the request types. The extract keeps the order in which the
   daily files first name them; sorting it changes the figures by a point or two.
+- **The Python version matters for one request type.** The start after the worst month compares
+  totals of four weeks, and for one city series two possible starts have equal totals in exact
+  arithmetic. Python's built-in `sum()` rounds differently from version 3.12 on, and the other start
+  is then taken for 5 city windows of 730. The paper's files were made with Python 3.9.6; under 3.12
+  or later `study.py` and `added.py` give 5.1, 8.5 and 13.3 where Table 5 has 4.4, 7.8 and 12.6
+  (one line of `rates.csv`, three of `added_r1.csv`). `past_start.py` adds those totals left to
+  right and reproduces the paper's starts on any version.
 - **`added_r2.csv` repeats some rows of `rates.csv`** (those marked `all`) with a different
   resampling seed, so the ends of an interval can differ by a few tenths. The paper takes rows
   for all windows from `rates.csv` and rows for the windows the rule reads from `added_r2.csv`.

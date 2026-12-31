@@ -6,7 +6,8 @@ file host of the set of interrupted series did not answer on 30 and 31 December 
 item 1). Nothing of that set has been downloaded or opened, the data dictionary included, and no
 program for those two rows exists. They will be added to this file when they are run.
 
-The note itself (`paper.md`) is unchanged. Every figure below is in a result file in
+When the rows were run the note itself (`paper.md`) was unchanged. It was revised on 31 December
+2026, and section 7 says what that changed here. Every figure below is in a result file in
 `output/tables/`; the tables are written from those files by `code/emit_declared.py` into
 `output/tables/declared_tables.md` (Tables D1 to D29), which this file cites and does not repeat.
 `./reproduce.sh --declared` runs the programs. Rates are percentages. Lower is better throughout.
@@ -293,6 +294,94 @@ examined.
 
 ## 6. What is owed
 
-- Rows B1 and B6, when the file host answers.
-- The note is not revised here. Its Limits 3, 4, 7 to 11 and 13, and the defect of item 2 in
-  section 3, are for its next revision.
+- Rows B1 and B6, when the file host answers. A further attempt on 31 December 2026 was not
+  answered either.
+- As written on 31 December 2026 at 00:43 UTC: "The note is not revised here. Its Limits 3, 4, 7
+  to 11 and 13, and the defect of item 2 in section 3, are for its next revision." That revision
+  was made later the same day (section 7).
+
+## 7. Added on 31 December 2026: the note's start corrected, B7 and B8 on the corrected starts, and three corrections of wording
+
+**The correction of the note.** Item 2 of section 3 reports a defect of the note as posted: for
+one city series its start after the worst month depended on the version of Python. The author
+decided to correct the note. `code/study.py` now compares exactly rounded totals and takes the
+earlier of two starts whose totals are equal, which is the start Python 3.12 and later took.
+Rerun under Python 3.9.6 and under 3.14.9, the note's programs give identical files. One line of
+`rates.csv` and three of `added_r1.csv` differ from the first posting: for the two-line rule on
+the city set Table 5 has 5.1, 8.5 and 13.3 where it had 4.4, 7.8 and 12.6. The files
+`added_d1.csv`, `added_r2.csv`, `added_r4.csv`, `planning.csv` and `plan_found.csv` are unchanged
+byte for byte.
+
+**What it changes in the rows.** B8 is declared on the series, seeds and starts of Table 5, and
+the reference rows of B7 must equal Tables 4 and 5. `code/past_start.py` therefore takes the
+note's start in the same way (reading 8 in its header; its left-to-right totals are gone), and it
+was run once more, at 04:25 UTC on 31 December 2026. Nothing else in the program was changed.
+Selections (a) and (b) and every simulated line are identical to the run of record. Six lines
+differ in each of `declared_b7.csv` and `declared_b8.csv`, all on the city set under the note's
+selection, all in the rate of "better":
+
+| Row | Weeks | Line (city set, the note's selection) | As reported in section 4 | On the corrected starts |
+|---|---|---|---|---|
+| B7, reference | 26+12 | two-line rule, 4 weeks left out, all windows | 4.38 [1.64, 7.26] | 5.07 [2.19, 8.49] |
+| B7, reference | 26+12 | two-line rule, 4 weeks left out, read windows | 6.03 [2.06, 11.47] | 6.76 [2.21, 11.91] |
+| B7, reference | 26+12 | two-line rule, 4 weeks left in, all windows | 7.81 [4.38, 11.51] | 8.49 [4.93, 12.33] |
+| B7, reference | 26+12 | two-line rule, 4 weeks left in, read windows | 12.44 [6.4, 19.16] | 13.24 [7.2, 20.07] |
+| B7, reference | 16+8 | two-line rule, 4 weeks left in, all windows | 12.6 [8.49, 17.12] | 13.29 [8.9, 17.67] |
+| B7, reference | 16+8 | two-line rule, 4 weeks left in, read windows | 17.57 [11.13, 24.7] | 18.27 [12.09, 25.06] |
+| B8 | 26+12 | two-line rule, 4 weeks left out, windows it reads | 6.03 [2.35, 10.59] | 6.76 [2.65, 11.32] |
+| B8 | 26+12 | two-line rule, 4 weeks left out, windows both read | 6.34 [2.3, 12.02] | 7.16 [3.11, 12.84] |
+| B8 | 26+12 | two-line rule, 4 weeks left in, windows it reads | 12.44 [7.17, 19.32] | 13.24 [7.76, 19.78] |
+| B8 | 26+12 | two-line rule, 4 weeks left in, windows both read | 12.64 [6.81, 19.27] | 13.46 [7.36, 19.98] |
+| B8 | 16+8 | two-line rule, 4 weeks left in, windows it reads | 17.57 [11.07, 24.95] | 18.27 [11.73, 25.87] |
+| B8 | 16+8 | two-line rule, 4 weeks left in, windows both read | 16.36 [10.32, 23.6] | 17.07 [10.87, 24.32] |
+
+All 32 reference lines equal the corrected files of the note. `declared_b8.csv` is now identical
+to `declared_b8_first_run.csv`, and `declared_b7.csv` differs from `declared_b7_first_run.csv` only
+in the column that compares with the note: the first run of the program, under Python 3.14, had
+taken these starts.
+
+**No reading against the yardstick changes.** In B8 the rule with the four weeks left out is
+within the yardstick in the same eleven of twelve rows, and with them left in it is outside in
+the same seven, the four public rows among them (now 13.2, 18.3, 14.7 and 16.3). The ranges that
+section 4 gives for B7 are for selections (a) and (b) and do not move.
+
+**What is kept.** Section 4 is left as it was reported. The files behind it are kept as
+`declared_b7_as_reported.csv` and `declared_b8_as_reported.csv`, and the program that made them is
+at commit `4ac54fc` of this repository. Tables D26, D27 and D29 of `declared_tables.md` are written
+from the present files and show the corrected city lines. The other programs of the declared rows
+do not use the start after the worst month, and their result files are unchanged. As a check of
+reproduction and nothing else, `./reproduce.sh --declared` was run once on 31 December 2026 in a
+copy of this folder: all ten result files it writes came out identical, byte for byte, to those
+published here, and nothing was taken from that run.
+
+**Three sentences of section 4 that a later read found wrong or incomplete.** On 31 December 2026
+a session of the AI assistant that had written none of this read every table against the
+programs. No cell differs from its result file. Section 4 is left as reported; these are its
+corrections:
+
+- *B5b, the screen.* Section 4 says that at a height of 0.5 the screen "refuses 2.5% and 3.0%,
+  which is no more than without a season". That pools two lengths. The expectation named the 2.7%
+  and 3.3% of Table 8, and 2.5% and 3.0% are below those, so the expectation failed in part as
+  reported. But against the same program without a season (1.88% and 2.92%) the screen refuses
+  more with 26 + 12 weeks (2.50%) and about as many with 12 + 8 (2.96%).
+- *B8, the windows both versions read.* Section 4 says the picture there "is the same". It is the
+  same with the four weeks left in (outside in seven of twelve rows). With them left out the rule
+  is outside in three rows on those windows and not in one: 12.70 and 13.64 at *r* = .8, and 10.77
+  on product sales with 26 + 12 weeks (Table D29).
+- *B8 at* r *= .5 with 26 + 12 weeks, four weeks left in.* The row is within the yardstick as
+  reported, 9.14 [7.22, 11.51], on the 700 series the rule reads of Table 5's 2,000. The reference
+  row of B7 is the same selection on 20,000 other series, of which the rule reads 7,127, and it
+  gives 10.96 [10.25, 11.70], outside (Table D27). B8 was declared on the series of Table 5 and
+  stays as reported; the larger run is the better estimate of that rate.
+
+Two practices of the programs are stated only in their headers and belong with item 8 of
+section 3: on a public set, a series with no window that the rule reads, or with no start under a
+selection of B7, is left out of that line (the declaration says so for B8 only); and the single
+possible start of a sales series at 26 + 26 weeks in B2 is drawn ten times, so its 20 windows are
+two distinct windows.
+
+**The note.** `paper.md` was revised on 31 December 2026. Its Tables 9 to 17 are a selection from
+the tables here, written from the same result files by `code/emit_tables.py`; its Method names
+the declaration, the rows not run and the choices of section 3; its Limits 3, 4, 7 to 11 and 13
+say what was run. The note gives no figure for these rows that is not in this file or in the
+result files.

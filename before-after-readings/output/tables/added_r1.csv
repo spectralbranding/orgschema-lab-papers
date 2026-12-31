@@ -15,10 +15,10 @@ simulated,correlation 0.8,26+12,"two-line rule, 4 weeks left out",2000,1.9,1.4,2
 simulated,correlation 0.8,26+12,"two-line rule, 4 weeks left in",2000,2.6,2.0,3.4,0.1,10.8
 simulated,correlation 0.8,16+8,"two-line rule, 4 weeks left out",2000,6.4,5.4,7.6,3.9,62.3
 simulated,correlation 0.8,16+8,"two-line rule, 4 weeks left in",2000,9.6,8.4,11.0,0.0,40.0
-"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left out",73,4.4,1.6,7.8,6.2,74.9
-"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left in",73,7.8,4.7,12.7,0.7,64.0
+"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left out",73,5.1,2.1,8.6,6.2,74.9
+"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left in",73,8.5,4.8,13.2,0.7,64.0
 "New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left out",73,4.9,2.5,7.8,5.6,87.0
-"New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left in",73,12.6,8.2,17.9,0.1,74.4
+"New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left in",73,13.3,9.0,18.6,0.1,74.4
 "Sales, items a week",,26+12,"two-line rule, 4 weeks left out",547,8.3,6.8,10.0,4.6,96.1
 "Sales, items a week",,26+12,"two-line rule, 4 weeks left in",547,11.5,9.8,13.2,0.3,92.2
 "Sales, items a week",,16+8,"two-line rule, 4 weeks left out",547,6.1,4.7,7.7,4.6,96.5

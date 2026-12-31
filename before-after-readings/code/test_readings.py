@@ -417,18 +417,22 @@ def test_a_window_the_model_fits_exactly_is_not_converged_and_claims_nothing():
         assert not rd.regression(exact, 12, method)["converged"].any(), method
 
 
-# 5. Totals that are equal in exact arithmetic (found after the first run; rule 5 of the declaration)
-def test_the_note_s_start_adds_left_to_right_and_the_other_selections_add_exactly():
-    import past_start as ps
+# 5. Totals that are equal in exact arithmetic (found after the first run; rule 5 of the declaration).
+#    The note's selection was corrected on 31 December 2026: exact totals, the earlier of two equal starts.
+def test_equal_totals_give_the_earlier_start_in_the_note_and_here():
+    from random import Random
 
-    # left to right, 0.1 + 0.2 + 0.3 is 0.6000000000000001 and 0.3 + 0.2 + 0.1 is 0.6
-    assert ps.plain_total([0.1, 0.2, 0.3]) > ps.plain_total([0.3, 0.2, 0.1])
+    import past_start as ps
+    import study as st
+
     # the same three values early and late: the late run is not worse, so (a) finds no start
     stretch = [0.0] * 75
     stretch[0:3], stretch[20:23] = [0.3, 0.2, 0.1], [0.1, 0.2, 0.3]
     assert ps.starts_of(stretch, 16, 8)[0] is None
-    # two possible starts with equal totals: the note's program, adding left to right, takes the later
+    # two possible starts with totals equal in exact arithmetic and unequal when added left to right
+    # (0.1 + 0.2 + 0.3 is then 0.6000000000000001 and 0.3 + 0.2 + 0.1 is 0.6): the earlier is taken
     stretch = [0.0] * 75
     stretch[20:23], stretch[40:43] = [0.3, 0.2, 0.1], [0.1, 0.2, 0.3]
-    assert ps.note_start(stretch, 16, 8) == 43
-    assert ps.starts_of(stretch, 16, 8)[2] == 43
+    assert ps.note_start(stretch, 16, 8) == 23
+    assert ps.starts_of(stretch, 16, 8)[2] == 23
+    assert st.worst_start(stretch, 16, 8, Random(0))[1] == 23

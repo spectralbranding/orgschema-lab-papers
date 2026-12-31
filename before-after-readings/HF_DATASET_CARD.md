@@ -171,4 +171,4 @@ the note ranks no reading above another.
 Zharnikov, Dmitry (2026). *Three Readings of One Weekly Figure Before and After a Change: A Note on
 False Claims*. Zenodo. <https://doi.org/10.5281/zenodo.25778376> (concept DOI, resolving to the latest version).
 
-Cite this dataset by its own DOI: <https://doi.org/10.57967/hf/12875>.
+Cite this dataset by its own DOI: <https://doi.org/10.57967/hf/12965>.

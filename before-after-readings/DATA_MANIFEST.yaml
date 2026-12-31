@@ -11,7 +11,7 @@ dataset_of_record:
   repo_id: spectralbranding/before-after-readings
   repo_type: dataset
   url: https://huggingface.co/datasets/spectralbranding/before-after-readings
-  doi: "10.57967/hf/12875"
+  doi: "10.57967/hf/12965"
   license: CC-BY-4.0
   category: >-
     Primary data of record for one file, and a fixed copy of regenerable outputs

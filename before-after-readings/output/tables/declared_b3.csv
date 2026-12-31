@@ -1,0 +1,1561 @@
+case,weeks,reading,setting,step,series,better,better_lo,better_hi
+correlation 0,26+12,two-line rule,matched,0.00,19613,2.67,2.45,2.9
+correlation 0,26+12,two-line rule,matched,0.25,19613,8.34,7.96,8.73
+correlation 0,26+12,two-line rule,matched,0.50,19613,19.46,18.91,20.02
+correlation 0,26+12,two-line rule,matched,0.75,19613,36.14,35.47,36.81
+correlation 0,26+12,two-line rule,matched,1.00,19613,54.81,54.11,55.5
+correlation 0,26+12,two-line rule,matched,1.25,19613,71.66,71.03,72.29
+correlation 0,26+12,two-line rule,matched,1.50,19613,84.05,83.53,84.55
+correlation 0,26+12,two-line rule,matched,1.75,19613,92.29,91.9,92.65
+correlation 0,26+12,two-line rule,matched,2.00,19613,96.4,96.13,96.65
+correlation 0,26+12,two-line rule,matched,2.25,19613,98.43,98.25,98.59
+correlation 0,26+12,two-line rule,matched,2.50,19613,99.41,99.29,99.51
+correlation 0,26+12,two-line rule,matched,2.75,19613,99.81,99.74,99.86
+correlation 0,26+12,two-line rule,matched,3.00,19613,99.94,99.9,99.97
+correlation 0,26+12,two-line rule,own,0.00,19613,0.48,0.39,0.59
+correlation 0,26+12,two-line rule,own,0.25,19613,2.24,2.05,2.46
+correlation 0,26+12,two-line rule,own,0.50,19613,7.46,7.1,7.84
+correlation 0,26+12,two-line rule,own,0.75,19613,17.89,17.36,18.43
+correlation 0,26+12,two-line rule,own,1.00,19613,33.77,33.11,34.44
+correlation 0,26+12,two-line rule,own,1.25,19613,52.65,51.95,53.35
+correlation 0,26+12,two-line rule,own,1.50,19613,69.65,69.0,70.29
+correlation 0,26+12,two-line rule,own,1.75,19613,82.77,82.23,83.29
+correlation 0,26+12,two-line rule,own,2.00,19613,91.33,90.93,91.72
+correlation 0,26+12,two-line rule,own,2.25,19613,95.82,95.53,96.09
+correlation 0,26+12,two-line rule,own,2.50,19613,98.21,98.02,98.39
+correlation 0,26+12,two-line rule,own,2.75,19613,99.26,99.13,99.37
+correlation 0,26+12,two-line rule,own,3.00,19613,99.77,99.69,99.82
+correlation 0,26+12,"chart, limits",matched,0.00,19613,2.82,2.6,3.06
+correlation 0,26+12,"chart, limits",matched,0.25,19613,5.08,4.78,5.4
+correlation 0,26+12,"chart, limits",matched,0.50,19613,8.83,8.44,9.23
+correlation 0,26+12,"chart, limits",matched,0.75,19613,14.22,13.73,14.71
+correlation 0,26+12,"chart, limits",matched,1.00,19613,21.97,21.39,22.55
+correlation 0,26+12,"chart, limits",matched,1.25,19613,31.44,30.79,32.09
+correlation 0,26+12,"chart, limits",matched,1.50,19613,42.77,42.08,43.46
+correlation 0,26+12,"chart, limits",matched,1.75,19613,55.01,54.32,55.71
+correlation 0,26+12,"chart, limits",matched,2.00,19613,66.87,66.21,67.53
+correlation 0,26+12,"chart, limits",matched,2.25,19613,76.78,76.18,77.37
+correlation 0,26+12,"chart, limits",matched,2.50,19613,85.17,84.67,85.66
+correlation 0,26+12,"chart, limits",matched,2.75,19613,91.07,90.66,91.46
+correlation 0,26+12,"chart, limits",matched,3.00,19613,95.04,94.73,95.33
+correlation 0,26+12,"chart, limits",own,0.00,19613,4.61,4.32,4.91
+correlation 0,26+12,"chart, limits",own,0.25,19613,8.16,7.78,8.55
+correlation 0,26+12,"chart, limits",own,0.50,19613,13.37,12.9,13.86
+correlation 0,26+12,"chart, limits",own,0.75,19613,21.17,20.6,21.75
+correlation 0,26+12,"chart, limits",own,1.00,19613,30.86,30.21,31.51
+correlation 0,26+12,"chart, limits",own,1.25,19613,42.31,41.62,43.01
+correlation 0,26+12,"chart, limits",own,1.50,19613,55.17,54.48,55.87
+correlation 0,26+12,"chart, limits",own,1.75,19613,67.54,66.88,68.19
+correlation 0,26+12,"chart, limits",own,2.00,19613,77.77,77.18,78.35
+correlation 0,26+12,"chart, limits",own,2.25,19613,86.23,85.74,86.71
+correlation 0,26+12,"chart, limits",own,2.50,19613,91.94,91.55,92.31
+correlation 0,26+12,"chart, limits",own,2.75,19613,95.88,95.59,96.15
+correlation 0,26+12,"chart, limits",own,3.00,19613,97.91,97.7,98.1
+correlation 0,26+12,cusum,matched,0.00,19613,2.68,2.46,2.91
+correlation 0,26+12,cusum,matched,0.25,19613,8.52,8.14,8.92
+correlation 0,26+12,cusum,matched,0.50,19613,21.48,20.91,22.06
+correlation 0,26+12,cusum,matched,0.75,19613,41.86,41.17,42.55
+correlation 0,26+12,cusum,matched,1.00,19613,65.45,64.78,66.11
+correlation 0,26+12,cusum,matched,1.25,19613,83.99,83.47,84.5
+correlation 0,26+12,cusum,matched,1.50,19613,94.42,94.09,94.73
+correlation 0,26+12,cusum,matched,1.75,19613,98.59,98.42,98.75
+correlation 0,26+12,cusum,matched,2.00,19613,99.72,99.64,99.79
+correlation 0,26+12,cusum,matched,2.25,19613,99.96,99.93,99.98
+correlation 0,26+12,cusum,matched,2.50,19613,99.99,99.97,100.0
+correlation 0,26+12,cusum,matched,2.75,19613,100.0,99.98,100.0
+correlation 0,26+12,cusum,matched,3.00,19613,100.0,99.98,100.0
+correlation 0,26+12,"cusum, h 4",own,0.00,19613,6.31,5.98,6.66
+correlation 0,26+12,"cusum, h 4",own,0.25,19613,16.15,15.64,16.67
+correlation 0,26+12,"cusum, h 4",own,0.50,19613,33.99,33.33,34.65
+correlation 0,26+12,"cusum, h 4",own,0.75,19613,56.39,55.69,57.08
+correlation 0,26+12,"cusum, h 4",own,1.00,19613,77.76,77.18,78.34
+correlation 0,26+12,"cusum, h 4",own,1.25,19613,91.25,90.84,91.63
+correlation 0,26+12,"cusum, h 4",own,1.50,19613,97.55,97.32,97.75
+correlation 0,26+12,"cusum, h 4",own,1.75,19613,99.45,99.34,99.54
+correlation 0,26+12,"cusum, h 4",own,2.00,19613,99.92,99.87,99.95
+correlation 0,26+12,"cusum, h 4",own,2.25,19613,99.99,99.97,100.0
+correlation 0,26+12,"cusum, h 4",own,2.50,19613,100.0,99.98,100.0
+correlation 0,26+12,"cusum, h 4",own,2.75,19613,100.0,99.98,100.0
+correlation 0,26+12,"cusum, h 4",own,3.00,19613,100.0,99.98,100.0
+correlation 0,26+12,"cusum, h 5",own,0.00,19613,3.09,2.86,3.34
+correlation 0,26+12,"cusum, h 5",own,0.25,19613,9.71,9.3,10.13
+correlation 0,26+12,"cusum, h 5",own,0.50,19613,23.48,22.89,24.08
+correlation 0,26+12,"cusum, h 5",own,0.75,19613,44.32,43.63,45.02
+correlation 0,26+12,"cusum, h 5",own,1.00,19613,67.71,67.05,68.36
+correlation 0,26+12,"cusum, h 5",own,1.25,19613,85.49,84.99,85.98
+correlation 0,26+12,"cusum, h 5",own,1.50,19613,95.14,94.83,95.43
+correlation 0,26+12,"cusum, h 5",own,1.75,19613,98.81,98.65,98.95
+correlation 0,26+12,"cusum, h 5",own,2.00,19613,99.81,99.74,99.86
+correlation 0,26+12,"cusum, h 5",own,2.25,19613,99.97,99.93,99.99
+correlation 0,26+12,"cusum, h 5",own,2.50,19613,99.99,99.97,100.0
+correlation 0,26+12,"cusum, h 5",own,2.75,19613,100.0,99.98,100.0
+correlation 0,26+12,"cusum, h 5",own,3.00,19613,100.0,99.98,100.0
+correlation 0,26+12,"ewma, lambda 0.2",matched,0.00,19613,2.62,2.4,2.85
+correlation 0,26+12,"ewma, lambda 0.2",matched,0.25,19613,8.18,7.81,8.58
+correlation 0,26+12,"ewma, lambda 0.2",matched,0.50,19613,20.65,20.09,21.22
+correlation 0,26+12,"ewma, lambda 0.2",matched,0.75,19613,39.87,39.19,40.56
+correlation 0,26+12,"ewma, lambda 0.2",matched,1.00,19613,62.35,61.67,63.03
+correlation 0,26+12,"ewma, lambda 0.2",matched,1.25,19613,81.03,80.48,81.58
+correlation 0,26+12,"ewma, lambda 0.2",matched,1.50,19613,92.45,92.08,92.82
+correlation 0,26+12,"ewma, lambda 0.2",matched,1.75,19613,97.78,97.56,97.97
+correlation 0,26+12,"ewma, lambda 0.2",matched,2.00,19613,99.46,99.35,99.55
+correlation 0,26+12,"ewma, lambda 0.2",matched,2.25,19613,99.9,99.84,99.93
+correlation 0,26+12,"ewma, lambda 0.2",matched,2.50,19613,99.98,99.96,99.99
+correlation 0,26+12,"ewma, lambda 0.2",matched,2.75,19613,100.0,99.98,100.0
+correlation 0,26+12,"ewma, lambda 0.2",matched,3.00,19613,100.0,99.98,100.0
+correlation 0,26+12,"ewma, lambda 0.2",own,0.00,19613,3.05,2.82,3.3
+correlation 0,26+12,"ewma, lambda 0.2",own,0.25,19613,9.4,9.0,9.82
+correlation 0,26+12,"ewma, lambda 0.2",own,0.50,19613,22.71,22.13,23.3
+correlation 0,26+12,"ewma, lambda 0.2",own,0.75,19613,42.56,41.87,43.26
+correlation 0,26+12,"ewma, lambda 0.2",own,1.00,19613,65.35,64.69,66.02
+correlation 0,26+12,"ewma, lambda 0.2",own,1.25,19613,83.14,82.61,83.66
+correlation 0,26+12,"ewma, lambda 0.2",own,1.50,19613,93.68,93.33,94.01
+correlation 0,26+12,"ewma, lambda 0.2",own,1.75,19613,98.22,98.03,98.4
+correlation 0,26+12,"ewma, lambda 0.2",own,2.00,19613,99.58,99.48,99.66
+correlation 0,26+12,"ewma, lambda 0.2",own,2.25,19613,99.93,99.89,99.96
+correlation 0,26+12,"ewma, lambda 0.2",own,2.50,19613,100.0,99.98,100.0
+correlation 0,26+12,"ewma, lambda 0.2",own,2.75,19613,100.0,99.98,100.0
+correlation 0,26+12,"ewma, lambda 0.2",own,3.00,19613,100.0,99.98,100.0
+correlation 0,26+12,"ewma, lambda 0.3",matched,0.00,19613,2.71,2.49,2.95
+correlation 0,26+12,"ewma, lambda 0.3",matched,0.25,19613,7.55,7.19,7.93
+correlation 0,26+12,"ewma, lambda 0.3",matched,0.50,19613,18.1,17.57,18.65
+correlation 0,26+12,"ewma, lambda 0.3",matched,0.75,19613,34.67,34.01,35.34
+correlation 0,26+12,"ewma, lambda 0.3",matched,1.00,19613,54.87,54.17,55.57
+correlation 0,26+12,"ewma, lambda 0.3",matched,1.25,19613,74.43,73.81,75.03
+correlation 0,26+12,"ewma, lambda 0.3",matched,1.50,19613,87.86,87.4,88.31
+correlation 0,26+12,"ewma, lambda 0.3",matched,1.75,19613,95.49,95.19,95.77
+correlation 0,26+12,"ewma, lambda 0.3",matched,2.00,19613,98.53,98.35,98.69
+correlation 0,26+12,"ewma, lambda 0.3",matched,2.25,19613,99.68,99.59,99.75
+correlation 0,26+12,"ewma, lambda 0.3",matched,2.50,19613,99.94,99.9,99.97
+correlation 0,26+12,"ewma, lambda 0.3",matched,2.75,19613,99.99,99.97,100.0
+correlation 0,26+12,"ewma, lambda 0.3",matched,3.00,19613,100.0,99.98,100.0
+correlation 0,26+12,"ewma, lambda 0.3",own,0.00,19613,3.77,3.51,4.04
+correlation 0,26+12,"ewma, lambda 0.3",own,0.25,19613,9.98,9.57,10.41
+correlation 0,26+12,"ewma, lambda 0.3",own,0.50,19613,22.45,21.88,23.04
+correlation 0,26+12,"ewma, lambda 0.3",own,0.75,19613,40.96,40.27,41.65
+correlation 0,26+12,"ewma, lambda 0.3",own,1.00,19613,61.96,61.28,62.64
+correlation 0,26+12,"ewma, lambda 0.3",own,1.25,19613,79.8,79.23,80.36
+correlation 0,26+12,"ewma, lambda 0.3",own,1.50,19613,91.33,90.93,91.72
+correlation 0,26+12,"ewma, lambda 0.3",own,1.75,19613,97.19,96.94,97.41
+correlation 0,26+12,"ewma, lambda 0.3",own,2.00,19613,99.16,99.02,99.28
+correlation 0,26+12,"ewma, lambda 0.3",own,2.25,19613,99.81,99.73,99.86
+correlation 0,26+12,"ewma, lambda 0.3",own,2.50,19613,99.97,99.93,99.99
+correlation 0,26+12,"ewma, lambda 0.3",own,2.75,19613,100.0,99.98,100.0
+correlation 0,26+12,"ewma, lambda 0.3",own,3.00,19613,100.0,99.98,100.0
+correlation 0,26+12,"regression, ols",matched,0.00,19613,2.37,2.17,2.59
+correlation 0,26+12,"regression, ols",matched,0.25,19613,5.19,4.89,5.51
+correlation 0,26+12,"regression, ols",matched,0.50,19613,10.53,10.11,10.97
+correlation 0,26+12,"regression, ols",matched,0.75,19613,18.56,18.02,19.11
+correlation 0,26+12,"regression, ols",matched,1.00,19613,29.54,28.91,30.18
+correlation 0,26+12,"regression, ols",matched,1.25,19613,42.68,41.99,43.37
+correlation 0,26+12,"regression, ols",matched,1.50,19613,56.9,56.21,57.59
+correlation 0,26+12,"regression, ols",matched,1.75,19613,70.18,69.54,70.82
+correlation 0,26+12,"regression, ols",matched,2.00,19613,81.18,80.63,81.72
+correlation 0,26+12,"regression, ols",matched,2.25,19613,89.24,88.8,89.67
+correlation 0,26+12,"regression, ols",matched,2.50,19613,94.55,94.22,94.86
+correlation 0,26+12,"regression, ols",matched,2.75,19613,97.37,97.14,97.59
+correlation 0,26+12,"regression, ols",matched,3.00,19613,98.96,98.81,99.1
+correlation 0,26+12,"regression, ols",own,0.00,19613,2.39,2.19,2.61
+correlation 0,26+12,"regression, ols",own,0.25,19613,5.26,4.95,5.58
+correlation 0,26+12,"regression, ols",own,0.50,19613,10.59,10.17,11.03
+correlation 0,26+12,"regression, ols",own,0.75,19613,18.66,18.12,19.21
+correlation 0,26+12,"regression, ols",own,1.00,19613,29.71,29.07,30.35
+correlation 0,26+12,"regression, ols",own,1.25,19613,42.83,42.14,43.52
+correlation 0,26+12,"regression, ols",own,1.50,19613,57.04,56.34,57.73
+correlation 0,26+12,"regression, ols",own,1.75,19613,70.33,69.69,70.97
+correlation 0,26+12,"regression, ols",own,2.00,19613,81.26,80.71,81.8
+correlation 0,26+12,"regression, ols",own,2.25,19613,89.29,88.85,89.71
+correlation 0,26+12,"regression, ols",own,2.50,19613,94.6,94.27,94.9
+correlation 0,26+12,"regression, ols",own,2.75,19613,97.38,97.15,97.6
+correlation 0,26+12,"regression, ols",own,3.00,19613,98.98,98.82,99.11
+correlation 0,26+12,"regression, reml",matched,0.00,19613,2.36,2.16,2.58
+correlation 0,26+12,"regression, reml",matched,0.25,19613,4.97,4.68,5.28
+correlation 0,26+12,"regression, reml",matched,0.50,19613,9.86,9.45,10.29
+correlation 0,26+12,"regression, reml",matched,0.75,19613,17.49,16.96,18.03
+correlation 0,26+12,"regression, reml",matched,1.00,19613,27.24,26.62,27.86
+correlation 0,26+12,"regression, reml",matched,1.25,19613,39.22,38.54,39.9
+correlation 0,26+12,"regression, reml",matched,1.50,19613,52.9,52.2,53.6
+correlation 0,26+12,"regression, reml",matched,1.75,19613,66.1,65.44,66.76
+correlation 0,26+12,"regression, reml",matched,2.00,19613,77.21,76.62,77.79
+correlation 0,26+12,"regression, reml",matched,2.25,19613,85.98,85.49,86.46
+correlation 0,26+12,"regression, reml",matched,2.50,19613,92.01,91.62,92.38
+correlation 0,26+12,"regression, reml",matched,2.75,19613,95.75,95.46,96.02
+correlation 0,26+12,"regression, reml",matched,3.00,19613,97.94,97.73,98.13
+correlation 0,26+12,"regression, reml",own,0.00,19613,2.97,2.74,3.21
+correlation 0,26+12,"regression, reml",own,0.25,19613,6.13,5.8,6.47
+correlation 0,26+12,"regression, reml",own,0.50,19613,11.81,11.37,12.27
+correlation 0,26+12,"regression, reml",own,0.75,19613,20.28,19.73,20.85
+correlation 0,26+12,"regression, reml",own,1.00,19613,30.58,29.94,31.23
+correlation 0,26+12,"regression, reml",own,1.25,19613,43.42,42.73,44.12
+correlation 0,26+12,"regression, reml",own,1.50,19613,57.32,56.63,58.01
+correlation 0,26+12,"regression, reml",own,1.75,19613,69.88,69.24,70.52
+correlation 0,26+12,"regression, reml",own,2.00,19613,80.67,80.11,81.22
+correlation 0,26+12,"regression, reml",own,2.25,19613,88.28,87.82,88.72
+correlation 0,26+12,"regression, reml",own,2.50,19613,93.54,93.19,93.88
+correlation 0,26+12,"regression, reml",own,2.75,19613,96.71,96.45,96.95
+correlation 0,26+12,"regression, reml",own,3.00,19613,98.48,98.3,98.64
+correlation 0,26+12,"regression, reml, end value kept",matched,0.00,19613,2.36,2.16,2.58
+correlation 0,26+12,"regression, reml, end value kept",matched,0.25,19613,4.97,4.68,5.28
+correlation 0,26+12,"regression, reml, end value kept",matched,0.50,19613,9.86,9.45,10.29
+correlation 0,26+12,"regression, reml, end value kept",matched,0.75,19613,17.49,16.96,18.03
+correlation 0,26+12,"regression, reml, end value kept",matched,1.00,19613,27.24,26.62,27.86
+correlation 0,26+12,"regression, reml, end value kept",matched,1.25,19613,39.22,38.54,39.9
+correlation 0,26+12,"regression, reml, end value kept",matched,1.50,19613,52.9,52.2,53.6
+correlation 0,26+12,"regression, reml, end value kept",matched,1.75,19613,66.1,65.44,66.76
+correlation 0,26+12,"regression, reml, end value kept",matched,2.00,19613,77.21,76.62,77.79
+correlation 0,26+12,"regression, reml, end value kept",matched,2.25,19613,85.98,85.49,86.46
+correlation 0,26+12,"regression, reml, end value kept",matched,2.50,19613,92.01,91.62,92.38
+correlation 0,26+12,"regression, reml, end value kept",matched,2.75,19613,95.75,95.46,96.02
+correlation 0,26+12,"regression, reml, end value kept",matched,3.00,19613,97.94,97.73,98.13
+correlation 0,26+12,"regression, reml, end value kept",own,0.00,19613,2.97,2.74,3.21
+correlation 0,26+12,"regression, reml, end value kept",own,0.25,19613,6.13,5.8,6.47
+correlation 0,26+12,"regression, reml, end value kept",own,0.50,19613,11.81,11.37,12.27
+correlation 0,26+12,"regression, reml, end value kept",own,0.75,19613,20.28,19.73,20.85
+correlation 0,26+12,"regression, reml, end value kept",own,1.00,19613,30.58,29.94,31.23
+correlation 0,26+12,"regression, reml, end value kept",own,1.25,19613,43.42,42.73,44.12
+correlation 0,26+12,"regression, reml, end value kept",own,1.50,19613,57.32,56.63,58.01
+correlation 0,26+12,"regression, reml, end value kept",own,1.75,19613,69.88,69.24,70.52
+correlation 0,26+12,"regression, reml, end value kept",own,2.00,19613,80.67,80.11,81.22
+correlation 0,26+12,"regression, reml, end value kept",own,2.25,19613,88.28,87.82,88.72
+correlation 0,26+12,"regression, reml, end value kept",own,2.50,19613,93.54,93.19,93.88
+correlation 0,26+12,"regression, reml, end value kept",own,2.75,19613,96.71,96.45,96.95
+correlation 0,26+12,"regression, reml, end value kept",own,3.00,19613,98.48,98.3,98.64
+correlation 0,26+12,"chart, limits and run",own,0.00,19613,6.42,6.08,6.77
+correlation 0,26+12,"chart, limits and run",own,0.25,19613,12.96,12.49,13.43
+correlation 0,26+12,"chart, limits and run",own,0.50,19613,24.02,23.43,24.62
+correlation 0,26+12,"chart, limits and run",own,0.75,19613,39.69,39.01,40.37
+correlation 0,26+12,"chart, limits and run",own,1.00,19613,57.09,56.4,57.78
+correlation 0,26+12,"chart, limits and run",own,1.25,19613,73.07,72.45,73.69
+correlation 0,26+12,"chart, limits and run",own,1.50,19613,85.29,84.79,85.78
+correlation 0,26+12,"chart, limits and run",own,1.75,19613,92.79,92.42,93.14
+correlation 0,26+12,"chart, limits and run",own,2.00,19613,97.12,96.88,97.35
+correlation 0,26+12,"chart, limits and run",own,2.25,19613,98.99,98.84,99.12
+correlation 0,26+12,"chart, limits and run",own,2.50,19613,99.65,99.56,99.73
+correlation 0,26+12,"chart, limits and run",own,2.75,19613,99.9,99.85,99.94
+correlation 0,26+12,"chart, limits and run",own,3.00,19613,99.97,99.94,99.99
+correlation 0,26+12,run alone,own,0.00,19613,2.01,1.83,2.22
+correlation 0,26+12,run alone,own,0.25,19613,5.57,5.26,5.9
+correlation 0,26+12,run alone,own,0.50,19613,13.15,12.68,13.63
+correlation 0,26+12,run alone,own,0.75,19613,25.16,24.56,25.77
+correlation 0,26+12,run alone,own,1.00,19613,40.95,40.27,41.64
+correlation 0,26+12,run alone,own,1.25,19613,57.16,56.46,57.85
+correlation 0,26+12,run alone,own,1.50,19613,71.18,70.54,71.81
+correlation 0,26+12,run alone,own,1.75,19613,82.12,81.58,82.65
+correlation 0,26+12,run alone,own,2.00,19613,89.77,89.34,90.19
+correlation 0,26+12,run alone,own,2.25,19613,94.3,93.97,94.62
+correlation 0,26+12,run alone,own,2.50,19613,97.0,96.75,97.23
+correlation 0,26+12,run alone,own,2.75,19613,98.61,98.43,98.76
+correlation 0,26+12,run alone,own,3.00,19613,99.35,99.22,99.45
+correlation 0,26+12,run-chart rules,own,0.00,19613,3.04,2.81,3.29
+correlation 0,26+12,run-chart rules,own,0.25,19613,7.3,6.95,7.67
+correlation 0,26+12,run-chart rules,own,0.50,19613,14.7,14.22,15.21
+correlation 0,26+12,run-chart rules,own,0.75,19613,25.96,25.35,26.58
+correlation 0,26+12,run-chart rules,own,1.00,19613,40.95,40.27,41.64
+correlation 0,26+12,run-chart rules,own,1.25,19613,56.46,55.77,57.16
+correlation 0,26+12,run-chart rules,own,1.50,19613,70.59,69.95,71.22
+correlation 0,26+12,run-chart rules,own,1.75,19613,81.38,80.83,81.92
+correlation 0,26+12,run-chart rules,own,2.00,19613,89.08,88.63,89.51
+correlation 0,26+12,run-chart rules,own,2.25,19613,93.74,93.39,94.07
+correlation 0,26+12,run-chart rules,own,2.50,19613,96.67,96.4,96.91
+correlation 0,26+12,run-chart rules,own,2.75,19613,98.3,98.11,98.47
+correlation 0,26+12,run-chart rules,own,3.00,19613,99.25,99.12,99.36
+correlation 0,12+8,two-line rule,matched,0.00,19399,2.45,2.25,2.68
+correlation 0,12+8,two-line rule,matched,0.25,19399,6.43,6.1,6.79
+correlation 0,12+8,two-line rule,matched,0.50,19399,13.61,13.14,14.1
+correlation 0,12+8,two-line rule,matched,0.75,19399,23.67,23.08,24.27
+correlation 0,12+8,two-line rule,matched,1.00,19399,36.49,35.81,37.17
+correlation 0,12+8,two-line rule,matched,1.25,19399,50.52,49.81,51.22
+correlation 0,12+8,two-line rule,matched,1.50,19399,63.38,62.7,64.05
+correlation 0,12+8,two-line rule,matched,1.75,19399,74.02,73.4,74.64
+correlation 0,12+8,two-line rule,matched,2.00,19399,82.27,81.73,82.8
+correlation 0,12+8,two-line rule,matched,2.25,19399,88.3,87.84,88.75
+correlation 0,12+8,two-line rule,matched,2.50,19399,92.61,92.23,92.97
+correlation 0,12+8,two-line rule,matched,2.75,19399,95.43,95.13,95.72
+correlation 0,12+8,two-line rule,matched,3.00,19399,97.34,97.1,97.56
+correlation 0,12+8,two-line rule,own,0.00,19399,1.45,1.29,1.63
+correlation 0,12+8,two-line rule,own,0.25,19399,4.11,3.84,4.4
+correlation 0,12+8,two-line rule,own,0.50,19399,9.43,9.03,9.85
+correlation 0,12+8,two-line rule,own,0.75,19399,18.12,17.58,18.67
+correlation 0,12+8,two-line rule,own,1.00,19399,29.58,28.95,30.23
+correlation 0,12+8,two-line rule,own,1.25,19399,43.19,42.5,43.89
+correlation 0,12+8,two-line rule,own,1.50,19399,56.73,56.03,57.43
+correlation 0,12+8,two-line rule,own,1.75,19399,68.41,67.75,69.06
+correlation 0,12+8,two-line rule,own,2.00,19399,78.12,77.53,78.69
+correlation 0,12+8,two-line rule,own,2.25,19399,85.24,84.73,85.73
+correlation 0,12+8,two-line rule,own,2.50,19399,90.59,90.17,90.99
+correlation 0,12+8,two-line rule,own,2.75,19399,94.05,93.7,94.37
+correlation 0,12+8,two-line rule,own,3.00,19399,96.37,96.09,96.62
+correlation 0,12+8,"chart, limits",matched,0.00,19399,2.95,2.72,3.2
+correlation 0,12+8,"chart, limits",matched,0.25,19399,4.94,4.64,5.25
+correlation 0,12+8,"chart, limits",matched,0.50,19399,7.8,7.43,8.19
+correlation 0,12+8,"chart, limits",matched,0.75,19399,11.56,11.11,12.01
+correlation 0,12+8,"chart, limits",matched,1.00,19399,16.65,16.13,17.18
+correlation 0,12+8,"chart, limits",matched,1.25,19399,22.9,22.32,23.5
+correlation 0,12+8,"chart, limits",matched,1.50,19399,30.4,29.76,31.05
+correlation 0,12+8,"chart, limits",matched,1.75,19399,38.23,37.55,38.91
+correlation 0,12+8,"chart, limits",matched,2.00,19399,46.83,46.13,47.54
+correlation 0,12+8,"chart, limits",matched,2.25,19399,55.39,54.69,56.09
+correlation 0,12+8,"chart, limits",matched,2.50,19399,63.82,63.14,64.5
+correlation 0,12+8,"chart, limits",matched,2.75,19399,71.23,70.59,71.86
+correlation 0,12+8,"chart, limits",matched,3.00,19399,77.92,77.33,78.5
+correlation 0,12+8,"chart, limits",own,0.00,19399,6.24,5.91,6.59
+correlation 0,12+8,"chart, limits",own,0.25,19399,9.88,9.46,10.3
+correlation 0,12+8,"chart, limits",own,0.50,19399,14.77,14.28,15.28
+correlation 0,12+8,"chart, limits",own,0.75,19399,21.16,20.59,21.74
+correlation 0,12+8,"chart, limits",own,1.00,19399,28.96,28.32,29.6
+correlation 0,12+8,"chart, limits",own,1.25,19399,37.43,36.75,38.11
+correlation 0,12+8,"chart, limits",own,1.50,19399,46.8,46.1,47.5
+correlation 0,12+8,"chart, limits",own,1.75,19399,56.34,55.64,57.04
+correlation 0,12+8,"chart, limits",own,2.00,19399,65.69,65.02,66.35
+correlation 0,12+8,"chart, limits",own,2.25,19399,73.73,73.11,74.35
+correlation 0,12+8,"chart, limits",own,2.50,19399,80.68,80.12,81.23
+correlation 0,12+8,"chart, limits",own,2.75,19399,86.26,85.77,86.74
+correlation 0,12+8,"chart, limits",own,3.00,19399,90.77,90.36,91.17
+correlation 0,12+8,cusum,matched,0.00,19399,2.94,2.71,3.19
+correlation 0,12+8,cusum,matched,0.25,19399,6.75,6.41,7.11
+correlation 0,12+8,cusum,matched,0.50,19399,14.14,13.66,14.64
+correlation 0,12+8,cusum,matched,0.75,19399,25.5,24.89,26.11
+correlation 0,12+8,cusum,matched,1.00,19399,40.63,39.94,41.32
+correlation 0,12+8,cusum,matched,1.25,19399,57.42,56.72,58.11
+correlation 0,12+8,cusum,matched,1.50,19399,72.78,72.15,73.4
+correlation 0,12+8,cusum,matched,1.75,19399,85.11,84.6,85.61
+correlation 0,12+8,cusum,matched,2.00,19399,92.75,92.38,93.11
+correlation 0,12+8,cusum,matched,2.25,19399,96.96,96.71,97.19
+correlation 0,12+8,cusum,matched,2.50,19399,98.83,98.67,98.97
+correlation 0,12+8,cusum,matched,2.75,19399,99.65,99.56,99.73
+correlation 0,12+8,cusum,matched,3.00,19399,99.89,99.83,99.93
+correlation 0,12+8,"cusum, h 4",own,0.00,19399,6.74,6.4,7.1
+correlation 0,12+8,"cusum, h 4",own,0.25,19399,13.89,13.41,14.38
+correlation 0,12+8,"cusum, h 4",own,0.50,19399,25.81,25.19,26.43
+correlation 0,12+8,"cusum, h 4",own,0.75,19399,40.98,40.29,41.67
+correlation 0,12+8,"cusum, h 4",own,1.00,19399,57.84,57.14,58.53
+correlation 0,12+8,"cusum, h 4",own,1.25,19399,73.55,72.92,74.16
+correlation 0,12+8,"cusum, h 4",own,1.50,19399,85.88,85.38,86.36
+correlation 0,12+8,"cusum, h 4",own,1.75,19399,93.49,93.13,93.83
+correlation 0,12+8,"cusum, h 4",own,2.00,19399,97.44,97.21,97.66
+correlation 0,12+8,"cusum, h 4",own,2.25,19399,99.14,99.0,99.26
+correlation 0,12+8,"cusum, h 4",own,2.50,19399,99.74,99.65,99.8
+correlation 0,12+8,"cusum, h 4",own,2.75,19399,99.93,99.89,99.96
+correlation 0,12+8,"cusum, h 4",own,3.00,19399,99.99,99.97,100.0
+correlation 0,12+8,"cusum, h 5",own,0.00,19399,3.95,3.69,4.24
+correlation 0,12+8,"cusum, h 5",own,0.25,19399,8.68,8.29,9.09
+correlation 0,12+8,"cusum, h 5",own,0.50,19399,17.41,16.89,17.95
+correlation 0,12+8,"cusum, h 5",own,0.75,19399,30.72,30.08,31.38
+correlation 0,12+8,"cusum, h 5",own,1.00,19399,46.84,46.14,47.55
+correlation 0,12+8,"cusum, h 5",own,1.25,19399,63.49,62.81,64.17
+correlation 0,12+8,"cusum, h 5",own,1.50,19399,77.84,77.25,78.42
+correlation 0,12+8,"cusum, h 5",own,1.75,19399,88.56,88.11,89.0
+correlation 0,12+8,"cusum, h 5",own,2.00,19399,94.92,94.6,95.22
+correlation 0,12+8,"cusum, h 5",own,2.25,19399,97.98,97.77,98.17
+correlation 0,12+8,"cusum, h 5",own,2.50,19399,99.36,99.24,99.46
+correlation 0,12+8,"cusum, h 5",own,2.75,19399,99.79,99.72,99.85
+correlation 0,12+8,"cusum, h 5",own,3.00,19399,99.94,99.9,99.97
+correlation 0,12+8,"ewma, lambda 0.2",matched,0.00,19399,2.82,2.6,3.07
+correlation 0,12+8,"ewma, lambda 0.2",matched,0.25,19399,6.6,6.26,6.96
+correlation 0,12+8,"ewma, lambda 0.2",matched,0.50,19399,13.75,13.28,14.25
+correlation 0,12+8,"ewma, lambda 0.2",matched,0.75,19399,25.15,24.54,25.76
+correlation 0,12+8,"ewma, lambda 0.2",matched,1.00,19399,39.36,38.67,40.05
+correlation 0,12+8,"ewma, lambda 0.2",matched,1.25,19399,55.35,54.65,56.05
+correlation 0,12+8,"ewma, lambda 0.2",matched,1.50,19399,70.41,69.76,71.05
+correlation 0,12+8,"ewma, lambda 0.2",matched,1.75,19399,82.58,82.04,83.1
+correlation 0,12+8,"ewma, lambda 0.2",matched,2.00,19399,91.03,90.61,91.42
+correlation 0,12+8,"ewma, lambda 0.2",matched,2.25,19399,95.93,95.65,96.2
+correlation 0,12+8,"ewma, lambda 0.2",matched,2.50,19399,98.25,98.06,98.43
+correlation 0,12+8,"ewma, lambda 0.2",matched,2.75,19399,99.36,99.23,99.46
+correlation 0,12+8,"ewma, lambda 0.2",matched,3.00,19399,99.79,99.71,99.84
+correlation 0,12+8,"ewma, lambda 0.2",own,0.00,19399,4.0,3.73,4.29
+correlation 0,12+8,"ewma, lambda 0.2",own,0.25,19399,8.92,8.53,9.33
+correlation 0,12+8,"ewma, lambda 0.2",own,0.50,19399,18.11,17.57,18.66
+correlation 0,12+8,"ewma, lambda 0.2",own,0.75,19399,31.11,30.46,31.77
+correlation 0,12+8,"ewma, lambda 0.2",own,1.00,19399,46.75,46.05,47.45
+correlation 0,12+8,"ewma, lambda 0.2",own,1.25,19399,63.19,62.51,63.86
+correlation 0,12+8,"ewma, lambda 0.2",own,1.50,19399,77.36,76.77,77.95
+correlation 0,12+8,"ewma, lambda 0.2",own,1.75,19399,87.88,87.41,88.33
+correlation 0,12+8,"ewma, lambda 0.2",own,2.00,19399,94.36,94.02,94.67
+correlation 0,12+8,"ewma, lambda 0.2",own,2.25,19399,97.59,97.37,97.8
+correlation 0,12+8,"ewma, lambda 0.2",own,2.50,19399,99.05,98.91,99.18
+correlation 0,12+8,"ewma, lambda 0.2",own,2.75,19399,99.71,99.63,99.78
+correlation 0,12+8,"ewma, lambda 0.2",own,3.00,19399,99.91,99.85,99.94
+correlation 0,12+8,"ewma, lambda 0.3",matched,0.00,19399,2.91,2.68,3.15
+correlation 0,12+8,"ewma, lambda 0.3",matched,0.25,19399,6.15,5.83,6.5
+correlation 0,12+8,"ewma, lambda 0.3",matched,0.50,19399,12.25,11.79,12.72
+correlation 0,12+8,"ewma, lambda 0.3",matched,0.75,19399,22.49,21.91,23.08
+correlation 0,12+8,"ewma, lambda 0.3",matched,1.00,19399,34.91,34.25,35.59
+correlation 0,12+8,"ewma, lambda 0.3",matched,1.25,19399,49.12,48.41,49.82
+correlation 0,12+8,"ewma, lambda 0.3",matched,1.50,19399,63.99,63.31,64.66
+correlation 0,12+8,"ewma, lambda 0.3",matched,1.75,19399,76.5,75.9,77.09
+correlation 0,12+8,"ewma, lambda 0.3",matched,2.00,19399,86.38,85.89,86.85
+correlation 0,12+8,"ewma, lambda 0.3",matched,2.25,19399,92.66,92.29,93.02
+correlation 0,12+8,"ewma, lambda 0.3",matched,2.50,19399,96.58,96.31,96.82
+correlation 0,12+8,"ewma, lambda 0.3",matched,2.75,19399,98.38,98.19,98.54
+correlation 0,12+8,"ewma, lambda 0.3",matched,3.00,19399,99.38,99.26,99.48
+correlation 0,12+8,"ewma, lambda 0.3",own,0.00,19399,4.79,4.5,5.1
+correlation 0,12+8,"ewma, lambda 0.3",own,0.25,19399,10.25,9.83,10.69
+correlation 0,12+8,"ewma, lambda 0.3",own,0.50,19399,19.58,19.03,20.15
+correlation 0,12+8,"ewma, lambda 0.3",own,0.75,19399,32.04,31.38,32.7
+correlation 0,12+8,"ewma, lambda 0.3",own,1.00,19399,46.81,46.11,47.51
+correlation 0,12+8,"ewma, lambda 0.3",own,1.25,19399,62.44,61.76,63.12
+correlation 0,12+8,"ewma, lambda 0.3",own,1.50,19399,76.0,75.4,76.6
+correlation 0,12+8,"ewma, lambda 0.3",own,1.75,19399,86.4,85.91,86.88
+correlation 0,12+8,"ewma, lambda 0.3",own,2.00,19399,92.95,92.58,93.3
+correlation 0,12+8,"ewma, lambda 0.3",own,2.25,19399,96.93,96.68,97.17
+correlation 0,12+8,"ewma, lambda 0.3",own,2.50,19399,98.65,98.48,98.8
+correlation 0,12+8,"ewma, lambda 0.3",own,2.75,19399,99.53,99.42,99.61
+correlation 0,12+8,"ewma, lambda 0.3",own,3.00,19399,99.84,99.77,99.89
+correlation 0,12+8,"regression, ols",matched,0.00,19399,2.74,2.52,2.98
+correlation 0,12+8,"regression, ols",matched,0.25,19399,4.69,4.4,5.0
+correlation 0,12+8,"regression, ols",matched,0.50,19399,7.9,7.53,8.29
+correlation 0,12+8,"regression, ols",matched,0.75,19399,12.48,12.02,12.95
+correlation 0,12+8,"regression, ols",matched,1.00,19399,18.8,18.26,19.36
+correlation 0,12+8,"regression, ols",matched,1.25,19399,26.45,25.83,27.08
+correlation 0,12+8,"regression, ols",matched,1.50,19399,35.22,34.55,35.9
+correlation 0,12+8,"regression, ols",matched,1.75,19399,45.44,44.74,46.14
+correlation 0,12+8,"regression, ols",matched,2.00,19399,55.73,55.03,56.43
+correlation 0,12+8,"regression, ols",matched,2.25,19399,65.57,64.9,66.24
+correlation 0,12+8,"regression, ols",matched,2.50,19399,74.65,74.04,75.26
+correlation 0,12+8,"regression, ols",matched,2.75,19399,82.31,81.76,82.84
+correlation 0,12+8,"regression, ols",matched,3.00,19399,88.2,87.73,88.64
+correlation 0,12+8,"regression, ols",own,0.00,19399,2.7,2.48,2.93
+correlation 0,12+8,"regression, ols",own,0.25,19399,4.6,4.31,4.9
+correlation 0,12+8,"regression, ols",own,0.50,19399,7.81,7.44,8.2
+correlation 0,12+8,"regression, ols",own,0.75,19399,12.28,11.82,12.75
+correlation 0,12+8,"regression, ols",own,1.00,19399,18.58,18.04,19.14
+correlation 0,12+8,"regression, ols",own,1.25,19399,26.14,25.53,26.76
+correlation 0,12+8,"regression, ols",own,1.50,19399,34.94,34.27,35.61
+correlation 0,12+8,"regression, ols",own,1.75,19399,45.14,44.44,45.84
+correlation 0,12+8,"regression, ols",own,2.00,19399,55.34,54.64,56.04
+correlation 0,12+8,"regression, ols",own,2.25,19399,65.28,64.6,65.94
+correlation 0,12+8,"regression, ols",own,2.50,19399,74.27,73.65,74.88
+correlation 0,12+8,"regression, ols",own,2.75,19399,81.98,81.44,82.52
+correlation 0,12+8,"regression, ols",own,3.00,19399,87.98,87.52,88.43
+correlation 0,12+8,"regression, reml",matched,0.00,19399,2.67,2.45,2.91
+correlation 0,12+8,"regression, reml",matched,0.25,19399,4.56,4.27,4.86
+correlation 0,12+8,"regression, reml",matched,0.50,19399,7.09,6.74,7.46
+correlation 0,12+8,"regression, reml",matched,0.75,19399,10.87,10.44,11.32
+correlation 0,12+8,"regression, reml",matched,1.00,19399,15.95,15.45,16.48
+correlation 0,12+8,"regression, reml",matched,1.25,19399,22.36,21.78,22.95
+correlation 0,12+8,"regression, reml",matched,1.50,19399,30.11,29.47,30.76
+correlation 0,12+8,"regression, reml",matched,1.75,19399,38.64,37.96,39.33
+correlation 0,12+8,"regression, reml",matched,2.00,19399,47.52,46.82,48.22
+correlation 0,12+8,"regression, reml",matched,2.25,19399,56.33,55.63,57.02
+correlation 0,12+8,"regression, reml",matched,2.50,19399,64.8,64.12,65.47
+correlation 0,12+8,"regression, reml",matched,2.75,19399,72.73,72.1,73.35
+correlation 0,12+8,"regression, reml",matched,3.00,19399,79.47,78.89,80.03
+correlation 0,12+8,"regression, reml",own,0.00,19399,4.22,3.94,4.51
+correlation 0,12+8,"regression, reml",own,0.25,19399,6.77,6.42,7.13
+correlation 0,12+8,"regression, reml",own,0.50,19399,10.37,9.95,10.81
+correlation 0,12+8,"regression, reml",own,0.75,19399,15.58,15.08,16.1
+correlation 0,12+8,"regression, reml",own,1.00,19399,21.92,21.35,22.51
+correlation 0,12+8,"regression, reml",own,1.25,19399,29.74,29.1,30.39
+correlation 0,12+8,"regression, reml",own,1.50,19399,38.42,37.74,39.11
+correlation 0,12+8,"regression, reml",own,1.75,19399,47.69,46.99,48.39
+correlation 0,12+8,"regression, reml",own,2.00,19399,56.53,55.84,57.23
+correlation 0,12+8,"regression, reml",own,2.25,19399,65.63,64.96,66.29
+correlation 0,12+8,"regression, reml",own,2.50,19399,73.48,72.86,74.1
+correlation 0,12+8,"regression, reml",own,2.75,19399,80.32,79.76,80.88
+correlation 0,12+8,"regression, reml",own,3.00,19399,85.55,85.05,86.04
+correlation 0,12+8,"regression, reml, end value kept",matched,0.00,19399,2.68,2.46,2.92
+correlation 0,12+8,"regression, reml, end value kept",matched,0.25,19399,4.57,4.28,4.87
+correlation 0,12+8,"regression, reml, end value kept",matched,0.50,19399,7.09,6.74,7.46
+correlation 0,12+8,"regression, reml, end value kept",matched,0.75,19399,10.72,10.29,11.17
+correlation 0,12+8,"regression, reml, end value kept",matched,1.00,19399,15.76,15.25,16.28
+correlation 0,12+8,"regression, reml, end value kept",matched,1.25,19399,22.16,21.58,22.75
+correlation 0,12+8,"regression, reml, end value kept",matched,1.50,19399,29.73,29.09,30.38
+correlation 0,12+8,"regression, reml, end value kept",matched,1.75,19399,38.34,37.66,39.03
+correlation 0,12+8,"regression, reml, end value kept",matched,2.00,19399,47.16,46.46,47.86
+correlation 0,12+8,"regression, reml, end value kept",matched,2.25,19399,55.89,55.19,56.59
+correlation 0,12+8,"regression, reml, end value kept",matched,2.50,19399,64.49,63.81,65.16
+correlation 0,12+8,"regression, reml, end value kept",matched,2.75,19399,72.45,71.81,73.07
+correlation 0,12+8,"regression, reml, end value kept",matched,3.00,19399,79.34,78.77,79.91
+correlation 0,12+8,"regression, reml, end value kept",own,0.00,19399,4.38,4.1,4.67
+correlation 0,12+8,"regression, reml, end value kept",own,0.25,19399,6.96,6.61,7.33
+correlation 0,12+8,"regression, reml, end value kept",own,0.50,19399,10.57,10.15,11.01
+correlation 0,12+8,"regression, reml, end value kept",own,0.75,19399,15.8,15.3,16.33
+correlation 0,12+8,"regression, reml, end value kept",own,1.00,19399,22.19,21.61,22.78
+correlation 0,12+8,"regression, reml, end value kept",own,1.25,19399,30.06,29.42,30.71
+correlation 0,12+8,"regression, reml, end value kept",own,1.50,19399,38.77,38.09,39.46
+correlation 0,12+8,"regression, reml, end value kept",own,1.75,19399,48.07,47.37,48.77
+correlation 0,12+8,"regression, reml, end value kept",own,2.00,19399,56.95,56.25,57.65
+correlation 0,12+8,"regression, reml, end value kept",own,2.25,19399,66.1,65.43,66.76
+correlation 0,12+8,"regression, reml, end value kept",own,2.50,19399,73.97,73.35,74.59
+correlation 0,12+8,"regression, reml, end value kept",own,2.75,19399,80.83,80.27,81.38
+correlation 0,12+8,"regression, reml, end value kept",own,3.00,19399,86.1,85.6,86.58
+correlation 0,12+8,"chart, limits and run",own,0.00,19399,7.07,6.72,7.44
+correlation 0,12+8,"chart, limits and run",own,0.25,19399,12.38,11.92,12.85
+correlation 0,12+8,"chart, limits and run",own,0.50,19399,20.66,20.09,21.23
+correlation 0,12+8,"chart, limits and run",own,0.75,19399,31.93,31.28,32.59
+correlation 0,12+8,"chart, limits and run",own,1.00,19399,46.15,45.45,46.85
+correlation 0,12+8,"chart, limits and run",own,1.25,19399,60.79,60.1,61.47
+correlation 0,12+8,"chart, limits and run",own,1.50,19399,74.05,73.43,74.66
+correlation 0,12+8,"chart, limits and run",own,1.75,19399,84.6,84.09,85.1
+correlation 0,12+8,"chart, limits and run",own,2.00,19399,91.93,91.54,92.3
+correlation 0,12+8,"chart, limits and run",own,2.25,19399,96.08,95.8,96.35
+correlation 0,12+8,"chart, limits and run",own,2.50,19399,98.3,98.11,98.47
+correlation 0,12+8,"chart, limits and run",own,2.75,19399,99.42,99.3,99.52
+correlation 0,12+8,"chart, limits and run",own,3.00,19399,99.76,99.68,99.82
+correlation 0,12+8,run alone,own,0.00,19399,1.07,0.94,1.23
+correlation 0,12+8,run alone,own,0.25,19399,3.2,2.96,3.46
+correlation 0,12+8,run alone,own,0.50,19399,7.85,7.48,8.23
+correlation 0,12+8,run alone,own,0.75,19399,15.54,15.04,16.06
+correlation 0,12+8,run alone,own,1.00,19399,27.26,26.64,27.9
+correlation 0,12+8,run alone,own,1.25,19399,41.38,40.69,42.08
+correlation 0,12+8,run alone,own,1.50,19399,56.14,55.44,56.84
+correlation 0,12+8,run alone,own,1.75,19399,69.51,68.86,70.16
+correlation 0,12+8,run alone,own,2.00,19399,80.72,80.16,81.27
+correlation 0,12+8,run alone,own,2.25,19399,88.63,88.18,89.07
+correlation 0,12+8,run alone,own,2.50,19399,93.93,93.59,94.26
+correlation 0,12+8,run alone,own,2.75,19399,96.96,96.71,97.19
+correlation 0,12+8,run alone,own,3.00,19399,98.59,98.42,98.75
+correlation 0,12+8,run-chart rules,own,0.00,19399,2.8,2.58,3.05
+correlation 0,12+8,run-chart rules,own,0.25,19399,6.47,6.14,6.83
+correlation 0,12+8,run-chart rules,own,0.50,19399,12.68,12.22,13.15
+correlation 0,12+8,run-chart rules,own,0.75,19399,21.91,21.33,22.5
+correlation 0,12+8,run-chart rules,own,1.00,19399,33.63,32.97,34.3
+correlation 0,12+8,run-chart rules,own,1.25,19399,47.15,46.45,47.85
+correlation 0,12+8,run-chart rules,own,1.50,19399,60.71,60.03,61.4
+correlation 0,12+8,run-chart rules,own,1.75,19399,72.77,72.14,73.39
+correlation 0,12+8,run-chart rules,own,2.00,19399,82.55,82.01,83.08
+correlation 0,12+8,run-chart rules,own,2.25,19399,89.68,89.24,90.1
+correlation 0,12+8,run-chart rules,own,2.50,19399,94.35,94.02,94.67
+correlation 0,12+8,run-chart rules,own,2.75,19399,97.15,96.91,97.38
+correlation 0,12+8,run-chart rules,own,3.00,19399,98.63,98.46,98.78
+correlation 0.2,26+12,two-line rule,matched,0.00,17549,2.3,2.09,2.53
+correlation 0.2,26+12,two-line rule,matched,0.25,17549,6.66,6.3,7.04
+correlation 0.2,26+12,two-line rule,matched,0.50,17549,15.41,14.89,15.96
+correlation 0.2,26+12,two-line rule,matched,0.75,17549,29.57,28.9,30.25
+correlation 0.2,26+12,two-line rule,matched,1.00,17549,45.98,45.24,46.72
+correlation 0.2,26+12,two-line rule,matched,1.25,17549,62.43,61.71,63.14
+correlation 0.2,26+12,two-line rule,matched,1.50,17549,76.03,75.4,76.66
+correlation 0.2,26+12,two-line rule,matched,1.75,17549,86.1,85.58,86.6
+correlation 0.2,26+12,two-line rule,matched,2.00,17549,92.47,92.07,92.85
+correlation 0.2,26+12,two-line rule,matched,2.25,17549,96.01,95.71,96.29
+correlation 0.2,26+12,two-line rule,matched,2.50,17549,98.05,97.84,98.25
+correlation 0.2,26+12,two-line rule,matched,2.75,17549,99.09,98.94,99.22
+correlation 0.2,26+12,two-line rule,matched,3.00,17549,99.65,99.55,99.72
+correlation 0.2,26+12,two-line rule,own,0.00,17549,1.09,0.95,1.25
+correlation 0.2,26+12,two-line rule,own,0.25,17549,3.45,3.19,3.73
+correlation 0.2,26+12,two-line rule,own,0.50,17549,9.11,8.69,9.54
+correlation 0.2,26+12,two-line rule,own,0.75,17549,19.61,19.03,20.2
+correlation 0.2,26+12,two-line rule,own,1.00,17549,34.9,34.19,35.61
+correlation 0.2,26+12,two-line rule,own,1.25,17549,51.58,50.84,52.31
+correlation 0.2,26+12,two-line rule,own,1.50,17549,67.38,66.68,68.07
+correlation 0.2,26+12,two-line rule,own,1.75,17549,79.59,78.99,80.18
+correlation 0.2,26+12,two-line rule,own,2.00,17549,88.52,88.04,88.98
+correlation 0.2,26+12,two-line rule,own,2.25,17549,93.7,93.33,94.05
+correlation 0.2,26+12,two-line rule,own,2.50,17549,96.74,96.47,96.99
+correlation 0.2,26+12,two-line rule,own,2.75,17549,98.41,98.21,98.58
+correlation 0.2,26+12,two-line rule,own,3.00,17549,99.25,99.11,99.37
+correlation 0.2,26+12,"chart, limits",matched,0.00,17549,2.46,2.24,2.7
+correlation 0.2,26+12,"chart, limits",matched,0.25,17549,4.78,4.47,5.1
+correlation 0.2,26+12,"chart, limits",matched,0.50,17549,8.46,8.06,8.88
+correlation 0.2,26+12,"chart, limits",matched,0.75,17549,13.82,13.32,14.34
+correlation 0.2,26+12,"chart, limits",matched,1.00,17549,21.03,20.43,21.64
+correlation 0.2,26+12,"chart, limits",matched,1.25,17549,30.78,30.1,31.47
+correlation 0.2,26+12,"chart, limits",matched,1.50,17549,42.1,41.38,42.84
+correlation 0.2,26+12,"chart, limits",matched,1.75,17549,54.58,53.84,55.31
+correlation 0.2,26+12,"chart, limits",matched,2.00,17549,66.21,65.51,66.91
+correlation 0.2,26+12,"chart, limits",matched,2.25,17549,76.51,75.87,77.13
+correlation 0.2,26+12,"chart, limits",matched,2.50,17549,84.71,84.17,85.23
+correlation 0.2,26+12,"chart, limits",matched,2.75,17549,90.69,90.26,91.12
+correlation 0.2,26+12,"chart, limits",matched,3.00,17549,94.88,94.55,95.2
+correlation 0.2,26+12,"chart, limits",own,0.00,17549,7.42,7.04,7.82
+correlation 0.2,26+12,"chart, limits",own,0.25,17549,12.5,12.02,13.0
+correlation 0.2,26+12,"chart, limits",own,0.50,17549,19.8,19.22,20.4
+correlation 0.2,26+12,"chart, limits",own,0.75,17549,29.77,29.1,30.45
+correlation 0.2,26+12,"chart, limits",own,1.00,17549,41.54,40.81,42.27
+correlation 0.2,26+12,"chart, limits",own,1.25,17549,54.73,53.99,55.46
+correlation 0.2,26+12,"chart, limits",own,1.50,17549,67.17,66.47,67.86
+correlation 0.2,26+12,"chart, limits",own,1.75,17549,78.06,77.44,78.67
+correlation 0.2,26+12,"chart, limits",own,2.00,17549,86.35,85.83,86.85
+correlation 0.2,26+12,"chart, limits",own,2.25,17549,92.09,91.68,92.48
+correlation 0.2,26+12,"chart, limits",own,2.50,17549,96.02,95.72,96.3
+correlation 0.2,26+12,"chart, limits",own,2.75,17549,98.13,97.92,98.32
+correlation 0.2,26+12,"chart, limits",own,3.00,17549,99.16,99.01,99.28
+correlation 0.2,26+12,cusum,matched,0.00,17549,2.42,2.2,2.65
+correlation 0.2,26+12,cusum,matched,0.25,17549,6.92,6.56,7.31
+correlation 0.2,26+12,cusum,matched,0.50,17549,16.83,16.29,17.39
+correlation 0.2,26+12,cusum,matched,0.75,17549,33.06,32.36,33.76
+correlation 0.2,26+12,cusum,matched,1.00,17549,54.0,53.26,54.74
+correlation 0.2,26+12,cusum,matched,1.25,17549,73.6,72.94,74.25
+correlation 0.2,26+12,cusum,matched,1.50,17549,87.62,87.13,88.1
+correlation 0.2,26+12,cusum,matched,1.75,17549,95.33,95.01,95.64
+correlation 0.2,26+12,cusum,matched,2.00,17549,98.69,98.51,98.85
+correlation 0.2,26+12,cusum,matched,2.25,17549,99.69,99.59,99.76
+correlation 0.2,26+12,cusum,matched,2.50,17549,99.92,99.87,99.95
+correlation 0.2,26+12,cusum,matched,2.75,17549,99.99,99.96,100.0
+correlation 0.2,26+12,cusum,matched,3.00,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"cusum, h 4",own,0.00,17549,14.29,13.78,14.81
+correlation 0.2,26+12,"cusum, h 4",own,0.25,17549,27.84,27.18,28.51
+correlation 0.2,26+12,"cusum, h 4",own,0.50,17549,46.7,45.96,47.44
+correlation 0.2,26+12,"cusum, h 4",own,0.75,17549,66.19,65.48,66.88
+correlation 0.2,26+12,"cusum, h 4",own,1.00,17549,82.8,82.24,83.35
+correlation 0.2,26+12,"cusum, h 4",own,1.25,17549,92.65,92.26,93.03
+correlation 0.2,26+12,"cusum, h 4",own,1.50,17549,97.55,97.31,97.77
+correlation 0.2,26+12,"cusum, h 4",own,1.75,17549,99.4,99.27,99.5
+correlation 0.2,26+12,"cusum, h 4",own,2.00,17549,99.86,99.79,99.9
+correlation 0.2,26+12,"cusum, h 4",own,2.25,17549,99.98,99.94,99.99
+correlation 0.2,26+12,"cusum, h 4",own,2.50,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"cusum, h 4",own,2.75,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"cusum, h 4",own,3.00,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"cusum, h 5",own,0.00,17549,8.53,8.13,8.95
+correlation 0.2,26+12,"cusum, h 5",own,0.25,17549,18.99,18.42,19.58
+correlation 0.2,26+12,"cusum, h 5",own,0.50,17549,35.45,34.74,36.16
+correlation 0.2,26+12,"cusum, h 5",own,0.75,17549,56.0,55.27,56.74
+correlation 0.2,26+12,"cusum, h 5",own,1.00,17549,74.81,74.17,75.45
+correlation 0.2,26+12,"cusum, h 5",own,1.25,17549,88.4,87.92,88.87
+correlation 0.2,26+12,"cusum, h 5",own,1.50,17549,95.66,95.35,95.95
+correlation 0.2,26+12,"cusum, h 5",own,1.75,17549,98.81,98.64,98.96
+correlation 0.2,26+12,"cusum, h 5",own,2.00,17549,99.73,99.64,99.8
+correlation 0.2,26+12,"cusum, h 5",own,2.25,17549,99.94,99.89,99.96
+correlation 0.2,26+12,"cusum, h 5",own,2.50,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"cusum, h 5",own,2.75,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"cusum, h 5",own,3.00,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,0.00,17549,2.36,2.14,2.59
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,0.25,17549,6.74,6.38,7.12
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,0.50,17549,15.79,15.26,16.34
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,0.75,17549,30.16,29.49,30.84
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,1.00,17549,49.62,48.88,50.36
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,1.25,17549,68.33,67.64,69.01
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,1.50,17549,83.65,83.1,84.19
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,1.75,17549,92.51,92.11,92.89
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,2.00,17549,97.4,97.16,97.63
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,2.25,17549,99.27,99.13,99.39
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,2.50,17549,99.79,99.71,99.85
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,2.75,17549,99.95,99.91,99.98
+correlation 0.2,26+12,"ewma, lambda 0.2",matched,3.00,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"ewma, lambda 0.2",own,0.00,17549,7.99,7.6,8.41
+correlation 0.2,26+12,"ewma, lambda 0.2",own,0.25,17549,18.19,17.63,18.77
+correlation 0.2,26+12,"ewma, lambda 0.2",own,0.50,17549,34.56,33.86,35.27
+correlation 0.2,26+12,"ewma, lambda 0.2",own,0.75,17549,54.74,54.0,55.47
+correlation 0.2,26+12,"ewma, lambda 0.2",own,1.00,17549,73.35,72.7,74.0
+correlation 0.2,26+12,"ewma, lambda 0.2",own,1.25,17549,87.34,86.84,87.82
+correlation 0.2,26+12,"ewma, lambda 0.2",own,1.50,17549,94.87,94.54,95.19
+correlation 0.2,26+12,"ewma, lambda 0.2",own,1.75,17549,98.43,98.23,98.6
+correlation 0.2,26+12,"ewma, lambda 0.2",own,2.00,17549,99.62,99.52,99.7
+correlation 0.2,26+12,"ewma, lambda 0.2",own,2.25,17549,99.91,99.85,99.94
+correlation 0.2,26+12,"ewma, lambda 0.2",own,2.50,17549,99.98,99.95,99.99
+correlation 0.2,26+12,"ewma, lambda 0.2",own,2.75,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"ewma, lambda 0.2",own,3.00,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,0.00,17549,2.35,2.14,2.59
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,0.25,17549,6.23,5.88,6.6
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,0.50,17549,13.85,13.35,14.37
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,0.75,17549,26.4,25.75,27.06
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,1.00,17549,43.38,42.64,44.11
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,1.25,17549,61.56,60.84,62.28
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,1.50,17549,77.28,76.65,77.89
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,1.75,17549,88.79,88.32,89.25
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,2.00,17549,95.12,94.79,95.43
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,2.25,17549,98.23,98.03,98.42
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,2.50,17549,99.48,99.36,99.58
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,2.75,17549,99.86,99.8,99.91
+correlation 0.2,26+12,"ewma, lambda 0.3",matched,3.00,17549,99.97,99.93,99.98
+correlation 0.2,26+12,"ewma, lambda 0.3",own,0.00,17549,9.28,8.86,9.72
+correlation 0.2,26+12,"ewma, lambda 0.3",own,0.25,17549,19.62,19.04,20.21
+correlation 0.2,26+12,"ewma, lambda 0.3",own,0.50,17549,35.1,34.4,35.81
+correlation 0.2,26+12,"ewma, lambda 0.3",own,0.75,17549,54.12,53.38,54.85
+correlation 0.2,26+12,"ewma, lambda 0.3",own,1.00,17549,72.04,71.37,72.7
+correlation 0.2,26+12,"ewma, lambda 0.3",own,1.25,17549,86.2,85.68,86.7
+correlation 0.2,26+12,"ewma, lambda 0.3",own,1.50,17549,93.85,93.49,94.2
+correlation 0.2,26+12,"ewma, lambda 0.3",own,1.75,17549,97.84,97.61,98.05
+correlation 0.2,26+12,"ewma, lambda 0.3",own,2.00,17549,99.46,99.35,99.56
+correlation 0.2,26+12,"ewma, lambda 0.3",own,2.25,17549,99.85,99.78,99.9
+correlation 0.2,26+12,"ewma, lambda 0.3",own,2.50,17549,99.97,99.93,99.99
+correlation 0.2,26+12,"ewma, lambda 0.3",own,2.75,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"ewma, lambda 0.3",own,3.00,17549,100.0,99.98,100.0
+correlation 0.2,26+12,"regression, ols",matched,0.00,17549,2.47,2.25,2.71
+correlation 0.2,26+12,"regression, ols",matched,0.25,17549,4.99,4.67,5.32
+correlation 0.2,26+12,"regression, ols",matched,0.50,17549,8.94,8.53,9.37
+correlation 0.2,26+12,"regression, ols",matched,0.75,17549,15.53,15.0,16.07
+correlation 0.2,26+12,"regression, ols",matched,1.00,17549,23.96,23.34,24.6
+correlation 0.2,26+12,"regression, ols",matched,1.25,17549,34.62,33.92,35.33
+correlation 0.2,26+12,"regression, ols",matched,1.50,17549,46.37,45.64,47.11
+correlation 0.2,26+12,"regression, ols",matched,1.75,17549,58.8,58.07,59.53
+correlation 0.2,26+12,"regression, ols",matched,2.00,17549,70.36,69.68,71.03
+correlation 0.2,26+12,"regression, ols",matched,2.25,17549,80.02,79.42,80.6
+correlation 0.2,26+12,"regression, ols",matched,2.50,17549,87.26,86.76,87.74
+correlation 0.2,26+12,"regression, ols",matched,2.75,17549,92.63,92.23,93.0
+correlation 0.2,26+12,"regression, ols",matched,3.00,17549,96.08,95.78,96.36
+correlation 0.2,26+12,"regression, ols",own,0.00,17549,4.95,4.64,5.28
+correlation 0.2,26+12,"regression, ols",own,0.25,17549,8.91,8.49,9.34
+correlation 0.2,26+12,"regression, ols",own,0.50,17549,15.44,14.92,15.98
+correlation 0.2,26+12,"regression, ols",own,0.75,17549,23.85,23.23,24.49
+correlation 0.2,26+12,"regression, ols",own,1.00,17549,34.56,33.86,35.27
+correlation 0.2,26+12,"regression, ols",own,1.25,17549,46.65,45.91,47.39
+correlation 0.2,26+12,"regression, ols",own,1.50,17549,59.01,58.28,59.74
+correlation 0.2,26+12,"regression, ols",own,1.75,17549,70.73,70.06,71.4
+correlation 0.2,26+12,"regression, ols",own,2.00,17549,80.31,79.71,80.89
+correlation 0.2,26+12,"regression, ols",own,2.25,17549,87.46,86.96,87.94
+correlation 0.2,26+12,"regression, ols",own,2.50,17549,92.88,92.49,93.25
+correlation 0.2,26+12,"regression, ols",own,2.75,17549,96.24,95.95,96.51
+correlation 0.2,26+12,"regression, ols",own,3.00,17549,98.17,97.96,98.36
+correlation 0.2,26+12,"regression, reml",matched,0.00,17549,2.36,2.15,2.6
+correlation 0.2,26+12,"regression, reml",matched,0.25,17549,4.8,4.5,5.13
+correlation 0.2,26+12,"regression, reml",matched,0.50,17549,8.47,8.06,8.89
+correlation 0.2,26+12,"regression, reml",matched,0.75,17549,14.05,13.55,14.57
+correlation 0.2,26+12,"regression, reml",matched,1.00,17549,21.79,21.19,22.41
+correlation 0.2,26+12,"regression, reml",matched,1.25,17549,32.13,31.44,32.82
+correlation 0.2,26+12,"regression, reml",matched,1.50,17549,43.22,42.49,43.96
+correlation 0.2,26+12,"regression, reml",matched,1.75,17549,54.65,53.92,55.39
+correlation 0.2,26+12,"regression, reml",matched,2.00,17549,66.05,65.35,66.75
+correlation 0.2,26+12,"regression, reml",matched,2.25,17549,76.46,75.83,77.08
+correlation 0.2,26+12,"regression, reml",matched,2.50,17549,84.72,84.18,85.25
+correlation 0.2,26+12,"regression, reml",matched,2.75,17549,90.63,90.19,91.05
+correlation 0.2,26+12,"regression, reml",matched,3.00,17549,94.43,94.08,94.76
+correlation 0.2,26+12,"regression, reml",own,0.00,17549,3.67,3.4,3.96
+correlation 0.2,26+12,"regression, reml",own,0.25,17549,6.72,6.36,7.1
+correlation 0.2,26+12,"regression, reml",own,0.50,17549,11.69,11.22,12.17
+correlation 0.2,26+12,"regression, reml",own,0.75,17549,18.75,18.18,19.33
+correlation 0.2,26+12,"regression, reml",own,1.00,17549,28.12,27.46,28.79
+correlation 0.2,26+12,"regression, reml",own,1.25,17549,39.1,38.38,39.83
+correlation 0.2,26+12,"regression, reml",own,1.50,17549,50.68,49.94,51.42
+correlation 0.2,26+12,"regression, reml",own,1.75,17549,62.33,61.61,63.04
+correlation 0.2,26+12,"regression, reml",own,2.00,17549,73.45,72.79,74.09
+correlation 0.2,26+12,"regression, reml",own,2.25,17549,82.33,81.76,82.89
+correlation 0.2,26+12,"regression, reml",own,2.50,17549,89.09,88.62,89.55
+correlation 0.2,26+12,"regression, reml",own,2.75,17549,93.43,93.05,93.79
+correlation 0.2,26+12,"regression, reml",own,3.00,17549,96.46,96.17,96.72
+correlation 0.2,26+12,"regression, reml, end value kept",matched,0.00,17549,2.36,2.15,2.6
+correlation 0.2,26+12,"regression, reml, end value kept",matched,0.25,17549,4.8,4.5,5.13
+correlation 0.2,26+12,"regression, reml, end value kept",matched,0.50,17549,8.47,8.06,8.89
+correlation 0.2,26+12,"regression, reml, end value kept",matched,0.75,17549,14.05,13.55,14.57
+correlation 0.2,26+12,"regression, reml, end value kept",matched,1.00,17549,21.79,21.19,22.41
+correlation 0.2,26+12,"regression, reml, end value kept",matched,1.25,17549,32.13,31.44,32.82
+correlation 0.2,26+12,"regression, reml, end value kept",matched,1.50,17549,43.2,42.47,43.94
+correlation 0.2,26+12,"regression, reml, end value kept",matched,1.75,17549,54.64,53.9,55.38
+correlation 0.2,26+12,"regression, reml, end value kept",matched,2.00,17549,66.05,65.35,66.75
+correlation 0.2,26+12,"regression, reml, end value kept",matched,2.25,17549,76.45,75.82,77.07
+correlation 0.2,26+12,"regression, reml, end value kept",matched,2.50,17549,84.72,84.18,85.24
+correlation 0.2,26+12,"regression, reml, end value kept",matched,2.75,17549,90.62,90.18,91.04
+correlation 0.2,26+12,"regression, reml, end value kept",matched,3.00,17549,94.43,94.08,94.76
+correlation 0.2,26+12,"regression, reml, end value kept",own,0.00,17549,3.67,3.4,3.96
+correlation 0.2,26+12,"regression, reml, end value kept",own,0.25,17549,6.72,6.36,7.1
+correlation 0.2,26+12,"regression, reml, end value kept",own,0.50,17549,11.69,11.22,12.17
+correlation 0.2,26+12,"regression, reml, end value kept",own,0.75,17549,18.75,18.18,19.33
+correlation 0.2,26+12,"regression, reml, end value kept",own,1.00,17549,28.12,27.46,28.79
+correlation 0.2,26+12,"regression, reml, end value kept",own,1.25,17549,39.1,38.38,39.83
+correlation 0.2,26+12,"regression, reml, end value kept",own,1.50,17549,50.68,49.94,51.42
+correlation 0.2,26+12,"regression, reml, end value kept",own,1.75,17549,62.33,61.61,63.04
+correlation 0.2,26+12,"regression, reml, end value kept",own,2.00,17549,73.45,72.79,74.09
+correlation 0.2,26+12,"regression, reml, end value kept",own,2.25,17549,82.33,81.76,82.89
+correlation 0.2,26+12,"regression, reml, end value kept",own,2.50,17549,89.09,88.62,89.55
+correlation 0.2,26+12,"regression, reml, end value kept",own,2.75,17549,93.43,93.05,93.79
+correlation 0.2,26+12,"regression, reml, end value kept",own,3.00,17549,96.46,96.17,96.72
+correlation 0.2,26+12,"chart, limits and run",own,0.00,17549,10.33,9.88,10.78
+correlation 0.2,26+12,"chart, limits and run",own,0.25,17549,19.16,18.58,19.75
+correlation 0.2,26+12,"chart, limits and run",own,0.50,17549,31.96,31.28,32.66
+correlation 0.2,26+12,"chart, limits and run",own,0.75,17549,47.79,47.05,48.53
+correlation 0.2,26+12,"chart, limits and run",own,1.00,17549,63.93,63.22,64.64
+correlation 0.2,26+12,"chart, limits and run",own,1.25,17549,78.01,77.39,78.62
+correlation 0.2,26+12,"chart, limits and run",own,1.50,17549,88.28,87.8,88.75
+correlation 0.2,26+12,"chart, limits and run",own,1.75,17549,94.55,94.21,94.88
+correlation 0.2,26+12,"chart, limits and run",own,2.00,17549,97.74,97.51,97.95
+correlation 0.2,26+12,"chart, limits and run",own,2.25,17549,99.21,99.07,99.33
+correlation 0.2,26+12,"chart, limits and run",own,2.50,17549,99.77,99.69,99.83
+correlation 0.2,26+12,"chart, limits and run",own,2.75,17549,99.93,99.87,99.96
+correlation 0.2,26+12,"chart, limits and run",own,3.00,17549,99.98,99.95,99.99
+correlation 0.2,26+12,run alone,own,0.00,17549,3.68,3.41,3.97
+correlation 0.2,26+12,run alone,own,0.25,17549,8.88,8.47,9.31
+correlation 0.2,26+12,run alone,own,0.50,17549,17.56,17.0,18.13
+correlation 0.2,26+12,run alone,own,0.75,17549,29.98,29.31,30.66
+correlation 0.2,26+12,run alone,own,1.00,17549,44.84,44.11,45.58
+correlation 0.2,26+12,run alone,own,1.25,17549,59.6,58.87,60.32
+correlation 0.2,26+12,run alone,own,1.50,17549,72.95,72.29,73.6
+correlation 0.2,26+12,run alone,own,1.75,17549,82.79,82.23,83.34
+correlation 0.2,26+12,run alone,own,2.00,17549,89.7,89.24,90.14
+correlation 0.2,26+12,run alone,own,2.25,17549,94.19,93.84,94.53
+correlation 0.2,26+12,run alone,own,2.50,17549,97.02,96.76,97.26
+correlation 0.2,26+12,run alone,own,2.75,17549,98.58,98.4,98.75
+correlation 0.2,26+12,run alone,own,3.00,17549,99.33,99.2,99.44
+correlation 0.2,26+12,run-chart rules,own,0.00,17549,7.65,7.26,8.05
+correlation 0.2,26+12,run-chart rules,own,0.25,17549,14.47,13.96,15.0
+correlation 0.2,26+12,run-chart rules,own,0.50,17549,24.41,23.78,25.05
+correlation 0.2,26+12,run-chart rules,own,0.75,17549,36.4,35.69,37.12
+correlation 0.2,26+12,run-chart rules,own,1.00,17549,49.85,49.11,50.59
+correlation 0.2,26+12,run-chart rules,own,1.25,17549,64.16,63.44,64.86
+correlation 0.2,26+12,run-chart rules,own,1.50,17549,75.57,74.92,76.2
+correlation 0.2,26+12,run-chart rules,own,1.75,17549,84.43,83.89,84.96
+correlation 0.2,26+12,run-chart rules,own,2.00,17549,90.73,90.3,91.15
+correlation 0.2,26+12,run-chart rules,own,2.25,17549,94.81,94.47,95.13
+correlation 0.2,26+12,run-chart rules,own,2.50,17549,97.25,97.0,97.48
+correlation 0.2,26+12,run-chart rules,own,2.75,17549,98.67,98.49,98.83
+correlation 0.2,26+12,run-chart rules,own,3.00,17549,99.39,99.26,99.5
+correlation 0.2,12+8,two-line rule,matched,0.00,18384,2.28,2.08,2.51
+correlation 0.2,12+8,two-line rule,matched,0.25,18384,5.33,5.01,5.66
+correlation 0.2,12+8,two-line rule,matched,0.50,18384,10.78,10.34,11.23
+correlation 0.2,12+8,two-line rule,matched,0.75,18384,19.15,18.58,19.72
+correlation 0.2,12+8,two-line rule,matched,1.00,18384,29.95,29.29,30.62
+correlation 0.2,12+8,two-line rule,matched,1.25,18384,42.55,41.83,43.26
+correlation 0.2,12+8,two-line rule,matched,1.50,18384,55.21,54.49,55.92
+correlation 0.2,12+8,two-line rule,matched,1.75,18384,66.22,65.53,66.9
+correlation 0.2,12+8,two-line rule,matched,2.00,18384,75.62,74.99,76.24
+correlation 0.2,12+8,two-line rule,matched,2.25,18384,82.64,82.08,83.18
+correlation 0.2,12+8,two-line rule,matched,2.50,18384,87.95,87.47,88.41
+correlation 0.2,12+8,two-line rule,matched,2.75,18384,91.55,91.14,91.94
+correlation 0.2,12+8,two-line rule,matched,3.00,18384,94.37,94.03,94.69
+correlation 0.2,12+8,two-line rule,own,0.00,18384,2.36,2.15,2.58
+correlation 0.2,12+8,two-line rule,own,0.25,18384,5.56,5.24,5.9
+correlation 0.2,12+8,two-line rule,own,0.50,18384,11.1,10.65,11.56
+correlation 0.2,12+8,two-line rule,own,0.75,18384,19.65,19.08,20.23
+correlation 0.2,12+8,two-line rule,own,1.00,18384,30.59,29.92,31.26
+correlation 0.2,12+8,two-line rule,own,1.25,18384,43.22,42.51,43.94
+correlation 0.2,12+8,two-line rule,own,1.50,18384,55.95,55.23,56.66
+correlation 0.2,12+8,two-line rule,own,1.75,18384,66.75,66.06,67.43
+correlation 0.2,12+8,two-line rule,own,2.00,18384,76.0,75.38,76.61
+correlation 0.2,12+8,two-line rule,own,2.25,18384,82.94,82.39,83.47
+correlation 0.2,12+8,two-line rule,own,2.50,18384,88.15,87.67,88.61
+correlation 0.2,12+8,two-line rule,own,2.75,18384,91.74,91.33,92.13
+correlation 0.2,12+8,two-line rule,own,3.00,18384,94.53,94.19,94.85
+correlation 0.2,12+8,"chart, limits",matched,0.00,18384,2.46,2.24,2.69
+correlation 0.2,12+8,"chart, limits",matched,0.25,18384,4.15,3.87,4.45
+correlation 0.2,12+8,"chart, limits",matched,0.50,18384,6.75,6.4,7.12
+correlation 0.2,12+8,"chart, limits",matched,0.75,18384,10.47,10.03,10.92
+correlation 0.2,12+8,"chart, limits",matched,1.00,18384,15.39,14.87,15.92
+correlation 0.2,12+8,"chart, limits",matched,1.25,18384,21.55,20.96,22.15
+correlation 0.2,12+8,"chart, limits",matched,1.50,18384,28.68,28.03,29.34
+correlation 0.2,12+8,"chart, limits",matched,1.75,18384,36.62,35.93,37.32
+correlation 0.2,12+8,"chart, limits",matched,2.00,18384,45.11,44.39,45.83
+correlation 0.2,12+8,"chart, limits",matched,2.25,18384,54.16,53.44,54.88
+correlation 0.2,12+8,"chart, limits",matched,2.50,18384,62.45,61.74,63.14
+correlation 0.2,12+8,"chart, limits",matched,2.75,18384,70.46,69.79,71.11
+correlation 0.2,12+8,"chart, limits",matched,3.00,18384,77.69,77.08,78.28
+correlation 0.2,12+8,"chart, limits",own,0.00,18384,8.35,7.96,8.76
+correlation 0.2,12+8,"chart, limits",own,0.25,18384,13.05,12.58,13.55
+correlation 0.2,12+8,"chart, limits",own,0.50,18384,19.47,18.9,20.05
+correlation 0.2,12+8,"chart, limits",own,0.75,18384,27.38,26.74,28.03
+correlation 0.2,12+8,"chart, limits",own,1.00,18384,35.88,35.19,36.58
+correlation 0.2,12+8,"chart, limits",own,1.25,18384,46.02,45.3,46.74
+correlation 0.2,12+8,"chart, limits",own,1.50,18384,56.28,55.56,56.99
+correlation 0.2,12+8,"chart, limits",own,1.75,18384,65.8,65.11,66.48
+correlation 0.2,12+8,"chart, limits",own,2.00,18384,74.64,74.01,75.26
+correlation 0.2,12+8,"chart, limits",own,2.25,18384,82.21,81.65,82.75
+correlation 0.2,12+8,"chart, limits",own,2.50,18384,87.73,87.25,88.19
+correlation 0.2,12+8,"chart, limits",own,2.75,18384,91.91,91.51,92.3
+correlation 0.2,12+8,"chart, limits",own,3.00,18384,94.95,94.63,95.26
+correlation 0.2,12+8,cusum,matched,0.00,18384,2.38,2.17,2.61
+correlation 0.2,12+8,cusum,matched,0.25,18384,5.58,5.26,5.92
+correlation 0.2,12+8,cusum,matched,0.50,18384,11.31,10.86,11.78
+correlation 0.2,12+8,cusum,matched,0.75,18384,20.33,19.76,20.92
+correlation 0.2,12+8,cusum,matched,1.00,18384,32.73,32.05,33.41
+correlation 0.2,12+8,cusum,matched,1.25,18384,47.17,46.45,47.89
+correlation 0.2,12+8,cusum,matched,1.50,18384,62.12,61.42,62.82
+correlation 0.2,12+8,cusum,matched,1.75,18384,75.79,75.17,76.41
+correlation 0.2,12+8,cusum,matched,2.00,18384,86.01,85.5,86.5
+correlation 0.2,12+8,cusum,matched,2.25,18384,92.81,92.43,93.18
+correlation 0.2,12+8,cusum,matched,2.50,18384,96.76,96.49,97.0
+correlation 0.2,12+8,cusum,matched,2.75,18384,98.63,98.46,98.79
+correlation 0.2,12+8,cusum,matched,3.00,18384,99.47,99.35,99.56
+correlation 0.2,12+8,"cusum, h 4",own,0.00,18384,12.28,11.81,12.76
+correlation 0.2,12+8,"cusum, h 4",own,0.25,18384,21.84,21.25,22.44
+correlation 0.2,12+8,"cusum, h 4",own,0.50,18384,34.69,34.01,35.38
+correlation 0.2,12+8,"cusum, h 4",own,0.75,18384,49.49,48.77,50.22
+correlation 0.2,12+8,"cusum, h 4",own,1.00,18384,64.77,64.07,65.46
+correlation 0.2,12+8,"cusum, h 4",own,1.25,18384,78.26,77.66,78.85
+correlation 0.2,12+8,"cusum, h 4",own,1.50,18384,88.04,87.56,88.5
+correlation 0.2,12+8,"cusum, h 4",own,1.75,18384,94.56,94.22,94.87
+correlation 0.2,12+8,"cusum, h 4",own,2.00,18384,97.75,97.53,97.96
+correlation 0.2,12+8,"cusum, h 4",own,2.25,18384,99.12,98.97,99.24
+correlation 0.2,12+8,"cusum, h 4",own,2.50,18384,99.73,99.64,99.79
+correlation 0.2,12+8,"cusum, h 4",own,2.75,18384,99.92,99.87,99.95
+correlation 0.2,12+8,"cusum, h 4",own,3.00,18384,99.99,99.96,100.0
+correlation 0.2,12+8,"cusum, h 5",own,0.00,18384,7.82,7.44,8.21
+correlation 0.2,12+8,"cusum, h 5",own,0.25,18384,15.18,14.67,15.71
+correlation 0.2,12+8,"cusum, h 5",own,0.50,18384,25.75,25.12,26.39
+correlation 0.2,12+8,"cusum, h 5",own,0.75,18384,39.48,38.78,40.19
+correlation 0.2,12+8,"cusum, h 5",own,1.00,18384,54.93,54.21,55.65
+correlation 0.2,12+8,"cusum, h 5",own,1.25,18384,69.96,69.29,70.62
+correlation 0.2,12+8,"cusum, h 5",own,1.50,18384,82.32,81.76,82.87
+correlation 0.2,12+8,"cusum, h 5",own,1.75,18384,90.68,90.25,91.09
+correlation 0.2,12+8,"cusum, h 5",own,2.00,18384,95.84,95.54,96.12
+correlation 0.2,12+8,"cusum, h 5",own,2.25,18384,98.34,98.15,98.52
+correlation 0.2,12+8,"cusum, h 5",own,2.50,18384,99.38,99.26,99.48
+correlation 0.2,12+8,"cusum, h 5",own,2.75,18384,99.83,99.76,99.88
+correlation 0.2,12+8,"cusum, h 5",own,3.00,18384,99.95,99.9,99.97
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,0.00,18384,2.44,2.22,2.67
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,0.25,18384,5.58,5.26,5.92
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,0.50,18384,11.08,10.63,11.54
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,0.75,18384,19.47,18.9,20.05
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,1.00,18384,30.81,30.15,31.49
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,1.25,18384,44.38,43.66,45.09
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,1.50,18384,58.81,58.09,59.52
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,1.75,18384,71.98,71.32,72.62
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,2.00,18384,82.6,82.05,83.15
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,2.25,18384,90.01,89.57,90.44
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,2.50,18384,94.97,94.65,95.28
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,2.75,18384,97.65,97.42,97.86
+correlation 0.2,12+8,"ewma, lambda 0.2",matched,3.00,18384,99.02,98.86,99.15
+correlation 0.2,12+8,"ewma, lambda 0.2",own,0.00,18384,7.88,7.5,8.28
+correlation 0.2,12+8,"ewma, lambda 0.2",own,0.25,18384,15.4,14.88,15.93
+correlation 0.2,12+8,"ewma, lambda 0.2",own,0.50,18384,26.16,25.53,26.8
+correlation 0.2,12+8,"ewma, lambda 0.2",own,0.75,18384,39.92,39.21,40.63
+correlation 0.2,12+8,"ewma, lambda 0.2",own,1.00,18384,55.34,54.62,56.06
+correlation 0.2,12+8,"ewma, lambda 0.2",own,1.25,18384,70.14,69.47,70.79
+correlation 0.2,12+8,"ewma, lambda 0.2",own,1.50,18384,81.84,81.27,82.39
+correlation 0.2,12+8,"ewma, lambda 0.2",own,1.75,18384,90.33,89.9,90.75
+correlation 0.2,12+8,"ewma, lambda 0.2",own,2.00,18384,95.54,95.23,95.83
+correlation 0.2,12+8,"ewma, lambda 0.2",own,2.25,18384,98.17,97.96,98.35
+correlation 0.2,12+8,"ewma, lambda 0.2",own,2.50,18384,99.29,99.16,99.4
+correlation 0.2,12+8,"ewma, lambda 0.2",own,2.75,18384,99.72,99.64,99.79
+correlation 0.2,12+8,"ewma, lambda 0.2",own,3.00,18384,99.92,99.87,99.95
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,0.00,18384,2.33,2.12,2.56
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,0.25,18384,5.23,4.92,5.56
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,0.50,18384,10.04,9.62,10.48
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,0.75,18384,17.36,16.82,17.91
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,1.00,18384,27.56,26.92,28.21
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,1.25,18384,39.79,39.08,40.5
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,1.50,18384,52.93,52.21,53.65
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,1.75,18384,65.9,65.21,66.58
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,2.00,18384,77.26,76.65,77.86
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,2.25,18384,85.88,85.37,86.38
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,2.50,18384,91.75,91.35,92.14
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,2.75,18384,95.78,95.48,96.07
+correlation 0.2,12+8,"ewma, lambda 0.3",matched,3.00,18384,97.97,97.76,98.17
+correlation 0.2,12+8,"ewma, lambda 0.3",own,0.00,18384,9.26,8.85,9.69
+correlation 0.2,12+8,"ewma, lambda 0.3",own,0.25,18384,16.94,16.41,17.49
+correlation 0.2,12+8,"ewma, lambda 0.3",own,0.50,18384,27.86,27.22,28.51
+correlation 0.2,12+8,"ewma, lambda 0.3",own,0.75,18384,41.26,40.55,41.98
+correlation 0.2,12+8,"ewma, lambda 0.3",own,1.00,18384,55.99,55.28,56.71
+correlation 0.2,12+8,"ewma, lambda 0.3",own,1.25,18384,70.07,69.41,70.73
+correlation 0.2,12+8,"ewma, lambda 0.3",own,1.50,18384,81.33,80.76,81.89
+correlation 0.2,12+8,"ewma, lambda 0.3",own,1.75,18384,89.64,89.19,90.08
+correlation 0.2,12+8,"ewma, lambda 0.3",own,2.00,18384,95.02,94.7,95.33
+correlation 0.2,12+8,"ewma, lambda 0.3",own,2.25,18384,97.76,97.53,97.96
+correlation 0.2,12+8,"ewma, lambda 0.3",own,2.50,18384,99.1,98.95,99.22
+correlation 0.2,12+8,"ewma, lambda 0.3",own,2.75,18384,99.62,99.52,99.7
+correlation 0.2,12+8,"ewma, lambda 0.3",own,3.00,18384,99.89,99.83,99.93
+correlation 0.2,12+8,"regression, ols",matched,0.00,18384,2.27,2.07,2.5
+correlation 0.2,12+8,"regression, ols",matched,0.25,18384,4.17,3.89,4.47
+correlation 0.2,12+8,"regression, ols",matched,0.50,18384,6.77,6.42,7.14
+correlation 0.2,12+8,"regression, ols",matched,0.75,18384,10.32,9.89,10.77
+correlation 0.2,12+8,"regression, ols",matched,1.00,18384,15.3,14.78,15.82
+correlation 0.2,12+8,"regression, ols",matched,1.25,18384,21.28,20.69,21.88
+correlation 0.2,12+8,"regression, ols",matched,1.50,18384,29.22,28.57,29.88
+correlation 0.2,12+8,"regression, ols",matched,1.75,18384,38.11,37.41,38.81
+correlation 0.2,12+8,"regression, ols",matched,2.00,18384,47.19,46.47,47.92
+correlation 0.2,12+8,"regression, ols",matched,2.25,18384,56.52,55.8,57.23
+correlation 0.2,12+8,"regression, ols",matched,2.50,18384,65.61,64.92,66.29
+correlation 0.2,12+8,"regression, ols",matched,2.75,18384,73.9,73.26,74.53
+correlation 0.2,12+8,"regression, ols",matched,3.00,18384,80.75,80.17,81.31
+correlation 0.2,12+8,"regression, ols",own,0.00,18384,4.36,4.07,4.66
+correlation 0.2,12+8,"regression, ols",own,0.25,18384,7.02,6.66,7.4
+correlation 0.2,12+8,"regression, ols",own,0.50,18384,10.86,10.42,11.32
+correlation 0.2,12+8,"regression, ols",own,0.75,18384,15.98,15.46,16.52
+correlation 0.2,12+8,"regression, ols",own,1.00,18384,22.56,21.96,23.17
+correlation 0.2,12+8,"regression, ols",own,1.25,18384,30.91,30.25,31.58
+correlation 0.2,12+8,"regression, ols",own,1.50,18384,39.87,39.16,40.58
+correlation 0.2,12+8,"regression, ols",own,1.75,18384,49.28,48.56,50.0
+correlation 0.2,12+8,"regression, ols",own,2.00,18384,58.82,58.11,59.53
+correlation 0.2,12+8,"regression, ols",own,2.25,18384,68.0,67.33,68.68
+correlation 0.2,12+8,"regression, ols",own,2.50,18384,75.9,75.28,76.52
+correlation 0.2,12+8,"regression, ols",own,2.75,18384,82.63,82.07,83.17
+correlation 0.2,12+8,"regression, ols",own,3.00,18384,87.98,87.51,88.45
+correlation 0.2,12+8,"regression, reml",matched,0.00,18384,2.37,2.16,2.6
+correlation 0.2,12+8,"regression, reml",matched,0.25,18384,3.99,3.72,4.29
+correlation 0.2,12+8,"regression, reml",matched,0.50,18384,6.17,5.84,6.53
+correlation 0.2,12+8,"regression, reml",matched,0.75,18384,9.11,8.7,9.54
+correlation 0.2,12+8,"regression, reml",matched,1.00,18384,12.8,12.33,13.3
+correlation 0.2,12+8,"regression, reml",matched,1.25,18384,17.96,17.41,18.52
+correlation 0.2,12+8,"regression, reml",matched,1.50,18384,24.03,23.41,24.65
+correlation 0.2,12+8,"regression, reml",matched,1.75,18384,31.17,30.5,31.84
+correlation 0.2,12+8,"regression, reml",matched,2.00,18384,38.88,38.17,39.58
+correlation 0.2,12+8,"regression, reml",matched,2.25,18384,47.03,46.31,47.75
+correlation 0.2,12+8,"regression, reml",matched,2.50,18384,55.02,54.3,55.73
+correlation 0.2,12+8,"regression, reml",matched,2.75,18384,63.14,62.44,63.83
+correlation 0.2,12+8,"regression, reml",matched,3.00,18384,70.62,69.96,71.28
+correlation 0.2,12+8,"regression, reml",own,0.00,18384,4.57,4.28,4.89
+correlation 0.2,12+8,"regression, reml",own,0.25,18384,7.18,6.82,7.56
+correlation 0.2,12+8,"regression, reml",own,0.50,18384,10.53,10.09,10.98
+correlation 0.2,12+8,"regression, reml",own,0.75,18384,14.89,14.39,15.42
+correlation 0.2,12+8,"regression, reml",own,1.00,18384,20.65,20.07,21.24
+correlation 0.2,12+8,"regression, reml",own,1.25,18384,27.46,26.82,28.11
+correlation 0.2,12+8,"regression, reml",own,1.50,18384,35.32,34.64,36.02
+correlation 0.2,12+8,"regression, reml",own,1.75,18384,44.04,43.33,44.76
+correlation 0.2,12+8,"regression, reml",own,2.00,18384,52.14,51.42,52.86
+correlation 0.2,12+8,"regression, reml",own,2.25,18384,60.72,60.01,61.42
+correlation 0.2,12+8,"regression, reml",own,2.50,18384,68.53,67.85,69.19
+correlation 0.2,12+8,"regression, reml",own,2.75,18384,75.59,74.97,76.21
+correlation 0.2,12+8,"regression, reml",own,3.00,18384,81.34,80.77,81.9
+correlation 0.2,12+8,"regression, reml, end value kept",matched,0.00,18384,2.44,2.22,2.67
+correlation 0.2,12+8,"regression, reml, end value kept",matched,0.25,18384,4.09,3.81,4.38
+correlation 0.2,12+8,"regression, reml, end value kept",matched,0.50,18384,6.27,5.93,6.63
+correlation 0.2,12+8,"regression, reml, end value kept",matched,0.75,18384,9.18,8.77,9.6
+correlation 0.2,12+8,"regression, reml, end value kept",matched,1.00,18384,12.9,12.42,13.39
+correlation 0.2,12+8,"regression, reml, end value kept",matched,1.25,18384,17.99,17.45,18.56
+correlation 0.2,12+8,"regression, reml, end value kept",matched,1.50,18384,24.15,23.54,24.78
+correlation 0.2,12+8,"regression, reml, end value kept",matched,1.75,18384,31.29,30.62,31.96
+correlation 0.2,12+8,"regression, reml, end value kept",matched,2.00,18384,39.09,38.39,39.8
+correlation 0.2,12+8,"regression, reml, end value kept",matched,2.25,18384,47.32,46.6,48.04
+correlation 0.2,12+8,"regression, reml, end value kept",matched,2.50,18384,55.34,54.62,56.05
+correlation 0.2,12+8,"regression, reml, end value kept",matched,2.75,18384,63.53,62.83,64.23
+correlation 0.2,12+8,"regression, reml, end value kept",matched,3.00,18384,71.17,70.51,71.82
+correlation 0.2,12+8,"regression, reml, end value kept",own,0.00,18384,4.81,4.51,5.13
+correlation 0.2,12+8,"regression, reml, end value kept",own,0.25,18384,7.46,7.09,7.85
+correlation 0.2,12+8,"regression, reml, end value kept",own,0.50,18384,10.87,10.43,11.33
+correlation 0.2,12+8,"regression, reml, end value kept",own,0.75,18384,15.35,14.84,15.88
+correlation 0.2,12+8,"regression, reml, end value kept",own,1.00,18384,21.2,20.61,21.79
+correlation 0.2,12+8,"regression, reml, end value kept",own,1.25,18384,28.12,27.48,28.78
+correlation 0.2,12+8,"regression, reml, end value kept",own,1.50,18384,36.06,35.37,36.76
+correlation 0.2,12+8,"regression, reml, end value kept",own,1.75,18384,44.86,44.14,45.58
+correlation 0.2,12+8,"regression, reml, end value kept",own,2.00,18384,53.02,52.3,53.75
+correlation 0.2,12+8,"regression, reml, end value kept",own,2.25,18384,61.72,61.02,62.42
+correlation 0.2,12+8,"regression, reml, end value kept",own,2.50,18384,69.6,68.94,70.26
+correlation 0.2,12+8,"regression, reml, end value kept",own,2.75,18384,76.76,76.14,77.36
+correlation 0.2,12+8,"regression, reml, end value kept",own,3.00,18384,82.6,82.05,83.15
+correlation 0.2,12+8,"chart, limits and run",own,0.00,18384,9.89,9.47,10.33
+correlation 0.2,12+8,"chart, limits and run",own,0.25,18384,16.48,15.95,17.02
+correlation 0.2,12+8,"chart, limits and run",own,0.50,18384,26.04,25.41,26.68
+correlation 0.2,12+8,"chart, limits and run",own,0.75,18384,38.08,37.38,38.79
+correlation 0.2,12+8,"chart, limits and run",own,1.00,18384,51.45,50.72,52.17
+correlation 0.2,12+8,"chart, limits and run",own,1.25,18384,65.4,64.71,66.08
+correlation 0.2,12+8,"chart, limits and run",own,1.50,18384,77.43,76.82,78.03
+correlation 0.2,12+8,"chart, limits and run",own,1.75,18384,86.42,85.91,86.91
+correlation 0.2,12+8,"chart, limits and run",own,2.00,18384,92.77,92.39,93.14
+correlation 0.2,12+8,"chart, limits and run",own,2.25,18384,96.64,96.37,96.89
+correlation 0.2,12+8,"chart, limits and run",own,2.50,18384,98.52,98.34,98.69
+correlation 0.2,12+8,"chart, limits and run",own,2.75,18384,99.42,99.3,99.52
+correlation 0.2,12+8,"chart, limits and run",own,3.00,18384,99.73,99.65,99.8
+correlation 0.2,12+8,run alone,own,0.00,18384,2.22,2.02,2.44
+correlation 0.2,12+8,run alone,own,0.25,18384,5.15,4.84,5.48
+correlation 0.2,12+8,run alone,own,0.50,18384,10.56,10.13,11.02
+correlation 0.2,12+8,run alone,own,0.75,18384,19.05,18.49,19.62
+correlation 0.2,12+8,run alone,own,1.00,18384,30.53,29.87,31.2
+correlation 0.2,12+8,run alone,own,1.25,18384,44.3,43.59,45.02
+correlation 0.2,12+8,run alone,own,1.50,18384,58.08,57.36,58.79
+correlation 0.2,12+8,run alone,own,1.75,18384,70.39,69.73,71.05
+correlation 0.2,12+8,run alone,own,2.00,18384,80.76,80.18,81.32
+correlation 0.2,12+8,run alone,own,2.25,18384,88.46,87.99,88.92
+correlation 0.2,12+8,run alone,own,2.50,18384,93.39,93.02,93.74
+correlation 0.2,12+8,run alone,own,2.75,18384,96.44,96.16,96.7
+correlation 0.2,12+8,run alone,own,3.00,18384,98.11,97.91,98.3
+correlation 0.2,12+8,run-chart rules,own,0.00,18384,5.7,5.37,6.05
+correlation 0.2,12+8,run-chart rules,own,0.25,18384,10.42,9.98,10.87
+correlation 0.2,12+8,run-chart rules,own,0.50,18384,17.75,17.21,18.31
+correlation 0.2,12+8,run-chart rules,own,0.75,18384,27.27,26.63,27.92
+correlation 0.2,12+8,run-chart rules,own,1.00,18384,38.86,38.16,39.57
+correlation 0.2,12+8,run-chart rules,own,1.25,18384,51.32,50.6,52.04
+correlation 0.2,12+8,run-chart rules,own,1.50,18384,64.06,63.36,64.75
+correlation 0.2,12+8,run-chart rules,own,1.75,18384,74.49,73.85,75.11
+correlation 0.2,12+8,run-chart rules,own,2.00,18384,83.4,82.86,83.93
+correlation 0.2,12+8,run-chart rules,own,2.25,18384,89.67,89.22,90.1
+correlation 0.2,12+8,run-chart rules,own,2.50,18384,93.98,93.63,94.31
+correlation 0.2,12+8,run-chart rules,own,2.75,18384,96.74,96.47,96.98
+correlation 0.2,12+8,run-chart rules,own,3.00,18384,98.31,98.11,98.48
+correlation 0.5,26+12,two-line rule,matched,0.00,8649,2.25,1.96,2.59
+correlation 0.5,26+12,two-line rule,matched,0.25,8649,5.2,4.75,5.69
+correlation 0.5,26+12,two-line rule,matched,0.50,8649,11.34,10.69,12.03
+correlation 0.5,26+12,two-line rule,matched,0.75,8649,20.16,19.33,21.02
+correlation 0.5,26+12,two-line rule,matched,1.00,8649,31.65,30.67,32.63
+correlation 0.5,26+12,two-line rule,matched,1.25,8649,44.88,43.84,45.93
+correlation 0.5,26+12,two-line rule,matched,1.50,8649,57.54,56.5,58.58
+correlation 0.5,26+12,two-line rule,matched,1.75,8649,68.85,67.87,69.82
+correlation 0.5,26+12,two-line rule,matched,2.00,8649,78.85,77.98,79.7
+correlation 0.5,26+12,two-line rule,matched,2.25,8649,85.96,85.22,86.68
+correlation 0.5,26+12,two-line rule,matched,2.50,8649,90.97,90.35,91.56
+correlation 0.5,26+12,two-line rule,matched,2.75,8649,94.42,93.91,94.88
+correlation 0.5,26+12,two-line rule,matched,3.00,8649,96.65,96.25,97.01
+correlation 0.5,26+12,two-line rule,own,0.00,8649,3.45,3.08,3.85
+correlation 0.5,26+12,two-line rule,own,0.25,8649,7.65,7.11,8.23
+correlation 0.5,26+12,two-line rule,own,0.50,8649,15.15,14.41,15.92
+correlation 0.5,26+12,two-line rule,own,0.75,8649,25.44,24.53,26.37
+correlation 0.5,26+12,two-line rule,own,1.00,8649,37.69,36.68,38.72
+correlation 0.5,26+12,two-line rule,own,1.25,8649,51.1,50.05,52.16
+correlation 0.5,26+12,two-line rule,own,1.50,8649,63.12,62.09,64.13
+correlation 0.5,26+12,two-line rule,own,1.75,8649,73.8,72.86,74.72
+correlation 0.5,26+12,two-line rule,own,2.00,8649,82.81,82.0,83.59
+correlation 0.5,26+12,two-line rule,own,2.25,8649,88.81,88.13,89.46
+correlation 0.5,26+12,two-line rule,own,2.50,8649,92.8,92.23,93.32
+correlation 0.5,26+12,two-line rule,own,2.75,8649,95.54,95.08,95.95
+correlation 0.5,26+12,two-line rule,own,3.00,8649,97.51,97.16,97.82
+correlation 0.5,26+12,"chart, limits",matched,0.00,8649,2.75,2.43,3.12
+correlation 0.5,26+12,"chart, limits",matched,0.25,8649,4.95,4.51,5.43
+correlation 0.5,26+12,"chart, limits",matched,0.50,8649,8.23,7.67,8.83
+correlation 0.5,26+12,"chart, limits",matched,0.75,8649,12.89,12.2,13.61
+correlation 0.5,26+12,"chart, limits",matched,1.00,8649,19.64,18.82,20.49
+correlation 0.5,26+12,"chart, limits",matched,1.25,8649,28.21,27.27,29.17
+correlation 0.5,26+12,"chart, limits",matched,1.50,8649,38.04,37.02,39.07
+correlation 0.5,26+12,"chart, limits",matched,1.75,8649,49.73,48.67,50.78
+correlation 0.5,26+12,"chart, limits",matched,2.00,8649,60.94,59.91,61.97
+correlation 0.5,26+12,"chart, limits",matched,2.25,8649,71.6,70.64,72.54
+correlation 0.5,26+12,"chart, limits",matched,2.50,8649,80.45,79.6,81.27
+correlation 0.5,26+12,"chart, limits",matched,2.75,8649,87.7,86.99,88.37
+correlation 0.5,26+12,"chart, limits",matched,3.00,8649,92.8,92.23,93.32
+correlation 0.5,26+12,"chart, limits",own,0.00,8649,17.29,16.5,18.1
+correlation 0.5,26+12,"chart, limits",own,0.25,8649,26.07,25.16,27.01
+correlation 0.5,26+12,"chart, limits",own,0.50,8649,36.95,35.94,37.98
+correlation 0.5,26+12,"chart, limits",own,0.75,8649,49.28,48.22,50.33
+correlation 0.5,26+12,"chart, limits",own,1.00,8649,61.54,60.51,62.56
+correlation 0.5,26+12,"chart, limits",own,1.25,8649,73.33,72.38,74.25
+correlation 0.5,26+12,"chart, limits",own,1.50,8649,82.68,81.87,83.46
+correlation 0.5,26+12,"chart, limits",own,1.75,8649,90.1,89.46,90.71
+correlation 0.5,26+12,"chart, limits",own,2.00,8649,94.81,94.32,95.26
+correlation 0.5,26+12,"chart, limits",own,2.25,8649,97.35,96.99,97.67
+correlation 0.5,26+12,"chart, limits",own,2.50,8649,98.73,98.47,98.94
+correlation 0.5,26+12,"chart, limits",own,2.75,8649,99.49,99.32,99.62
+correlation 0.5,26+12,"chart, limits",own,3.00,8649,99.86,99.76,99.92
+correlation 0.5,26+12,cusum,matched,0.00,8649,2.35,2.05,2.69
+correlation 0.5,26+12,cusum,matched,0.25,8649,5.71,5.24,6.22
+correlation 0.5,26+12,cusum,matched,0.50,8649,12.29,11.62,13.0
+correlation 0.5,26+12,cusum,matched,0.75,8649,22.11,21.24,22.99
+correlation 0.5,26+12,cusum,matched,1.00,8649,35.46,34.46,36.48
+correlation 0.5,26+12,cusum,matched,1.25,8649,51.67,50.62,52.72
+correlation 0.5,26+12,cusum,matched,1.50,8649,67.71,66.71,68.68
+correlation 0.5,26+12,cusum,matched,1.75,8649,81.08,80.25,81.9
+correlation 0.5,26+12,cusum,matched,2.00,8649,89.99,89.34,90.6
+correlation 0.5,26+12,cusum,matched,2.25,8649,95.22,94.76,95.65
+correlation 0.5,26+12,cusum,matched,2.50,8649,98.25,97.96,98.51
+correlation 0.5,26+12,cusum,matched,2.75,8649,99.38,99.19,99.52
+correlation 0.5,26+12,cusum,matched,3.00,8649,99.78,99.66,99.86
+correlation 0.5,26+12,"cusum, h 4",own,0.00,8649,32.79,31.81,33.79
+correlation 0.5,26+12,"cusum, h 4",own,0.25,8649,47.57,46.51,48.62
+correlation 0.5,26+12,"cusum, h 4",own,0.50,8649,62.46,61.43,63.47
+correlation 0.5,26+12,"cusum, h 4",own,0.75,8649,76.66,75.75,77.54
+correlation 0.5,26+12,"cusum, h 4",own,1.00,8649,86.9,86.17,87.59
+correlation 0.5,26+12,"cusum, h 4",own,1.25,8649,93.43,92.89,93.94
+correlation 0.5,26+12,"cusum, h 4",own,1.50,8649,97.06,96.69,97.4
+correlation 0.5,26+12,"cusum, h 4",own,1.75,8649,98.97,98.74,99.16
+correlation 0.5,26+12,"cusum, h 4",own,2.00,8649,99.69,99.55,99.79
+correlation 0.5,26+12,"cusum, h 4",own,2.25,8649,99.94,99.86,99.98
+correlation 0.5,26+12,"cusum, h 4",own,2.50,8649,99.99,99.93,100.0
+correlation 0.5,26+12,"cusum, h 4",own,2.75,8649,99.99,99.93,100.0
+correlation 0.5,26+12,"cusum, h 4",own,3.00,8649,100.0,99.96,100.0
+correlation 0.5,26+12,"cusum, h 5",own,0.00,8649,25.62,24.71,26.55
+correlation 0.5,26+12,"cusum, h 5",own,0.25,8649,39.26,38.24,40.3
+correlation 0.5,26+12,"cusum, h 5",own,0.50,8649,54.35,53.3,55.4
+correlation 0.5,26+12,"cusum, h 5",own,0.75,8649,69.71,68.73,70.67
+correlation 0.5,26+12,"cusum, h 5",own,1.00,8649,82.0,81.17,82.79
+correlation 0.5,26+12,"cusum, h 5",own,1.25,8649,90.5,89.86,91.1
+correlation 0.5,26+12,"cusum, h 5",own,1.50,8649,95.46,95.0,95.88
+correlation 0.5,26+12,"cusum, h 5",own,1.75,8649,98.34,98.04,98.58
+correlation 0.5,26+12,"cusum, h 5",own,2.00,8649,99.36,99.17,99.51
+correlation 0.5,26+12,"cusum, h 5",own,2.25,8649,99.85,99.74,99.91
+correlation 0.5,26+12,"cusum, h 5",own,2.50,8649,99.99,99.93,100.0
+correlation 0.5,26+12,"cusum, h 5",own,2.75,8649,99.99,99.93,100.0
+correlation 0.5,26+12,"cusum, h 5",own,3.00,8649,100.0,99.96,100.0
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,0.00,8649,2.35,2.05,2.69
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,0.25,8649,5.72,5.25,6.23
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,0.50,8649,11.25,10.6,11.93
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,0.75,8649,20.15,19.32,21.01
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,1.00,8649,31.95,30.97,32.94
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,1.25,8649,45.83,44.78,46.88
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,1.50,8649,61.05,60.02,62.07
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,1.75,8649,74.84,73.92,75.74
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,2.00,8649,85.55,84.79,86.27
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,2.25,8649,92.27,91.68,92.81
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,2.50,8649,96.27,95.84,96.64
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,2.75,8649,98.38,98.09,98.63
+correlation 0.5,26+12,"ewma, lambda 0.2",matched,3.00,8649,99.42,99.24,99.56
+correlation 0.5,26+12,"ewma, lambda 0.2",own,0.00,8649,24.12,23.23,25.03
+correlation 0.5,26+12,"ewma, lambda 0.2",own,0.25,8649,37.6,36.58,38.63
+correlation 0.5,26+12,"ewma, lambda 0.2",own,0.50,8649,53.08,52.03,54.13
+correlation 0.5,26+12,"ewma, lambda 0.2",own,0.75,8649,68.56,67.58,69.53
+correlation 0.5,26+12,"ewma, lambda 0.2",own,1.00,8649,81.2,80.36,82.01
+correlation 0.5,26+12,"ewma, lambda 0.2",own,1.25,8649,90.4,89.76,91.01
+correlation 0.5,26+12,"ewma, lambda 0.2",own,1.50,8649,95.38,94.91,95.8
+correlation 0.5,26+12,"ewma, lambda 0.2",own,1.75,8649,98.12,97.81,98.38
+correlation 0.5,26+12,"ewma, lambda 0.2",own,2.00,8649,99.36,99.17,99.51
+correlation 0.5,26+12,"ewma, lambda 0.2",own,2.25,8649,99.84,99.73,99.9
+correlation 0.5,26+12,"ewma, lambda 0.2",own,2.50,8649,99.99,99.93,100.0
+correlation 0.5,26+12,"ewma, lambda 0.2",own,2.75,8649,99.99,99.93,100.0
+correlation 0.5,26+12,"ewma, lambda 0.2",own,3.00,8649,100.0,99.96,100.0
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,0.00,8649,2.39,2.09,2.74
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,0.25,8649,5.55,5.09,6.05
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,0.50,8649,10.45,9.82,11.11
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,0.75,8649,18.13,17.33,18.96
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,1.00,8649,28.66,27.72,29.62
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,1.25,8649,41.63,40.6,42.68
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,1.50,8649,56.18,55.13,57.22
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,1.75,8649,69.37,68.39,70.33
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,2.00,8649,81.0,80.16,81.82
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,2.25,8649,89.4,88.73,90.03
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,2.50,8649,94.57,94.07,95.02
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,2.75,8649,97.33,96.97,97.65
+correlation 0.5,26+12,"ewma, lambda 0.3",matched,3.00,8649,98.92,98.68,99.12
+correlation 0.5,26+12,"ewma, lambda 0.3",own,0.00,8649,26.01,25.1,26.95
+correlation 0.5,26+12,"ewma, lambda 0.3",own,0.25,8649,39.28,38.25,40.31
+correlation 0.5,26+12,"ewma, lambda 0.3",own,0.50,8649,54.45,53.39,55.49
+correlation 0.5,26+12,"ewma, lambda 0.3",own,0.75,8649,69.49,68.51,70.45
+correlation 0.5,26+12,"ewma, lambda 0.3",own,1.00,8649,81.67,80.84,82.48
+correlation 0.5,26+12,"ewma, lambda 0.3",own,1.25,8649,90.24,89.6,90.85
+correlation 0.5,26+12,"ewma, lambda 0.3",own,1.50,8649,95.21,94.74,95.64
+correlation 0.5,26+12,"ewma, lambda 0.3",own,1.75,8649,97.99,97.67,98.26
+correlation 0.5,26+12,"ewma, lambda 0.3",own,2.00,8649,99.34,99.15,99.49
+correlation 0.5,26+12,"ewma, lambda 0.3",own,2.25,8649,99.83,99.71,99.89
+correlation 0.5,26+12,"ewma, lambda 0.3",own,2.50,8649,99.97,99.9,99.99
+correlation 0.5,26+12,"ewma, lambda 0.3",own,2.75,8649,99.99,99.93,100.0
+correlation 0.5,26+12,"ewma, lambda 0.3",own,3.00,8649,100.0,99.96,100.0
+correlation 0.5,26+12,"regression, ols",matched,0.00,8649,2.27,1.97,2.6
+correlation 0.5,26+12,"regression, ols",matched,0.25,8649,4.35,3.94,4.8
+correlation 0.5,26+12,"regression, ols",matched,0.50,8649,7.18,6.65,7.74
+correlation 0.5,26+12,"regression, ols",matched,0.75,8649,11.54,10.88,12.23
+correlation 0.5,26+12,"regression, ols",matched,1.00,8649,17.32,16.54,18.13
+correlation 0.5,26+12,"regression, ols",matched,1.25,8649,24.82,23.92,25.75
+correlation 0.5,26+12,"regression, ols",matched,1.50,8649,33.25,32.27,34.25
+correlation 0.5,26+12,"regression, ols",matched,1.75,8649,42.5,41.46,43.55
+correlation 0.5,26+12,"regression, ols",matched,2.00,8649,53.0,51.95,54.05
+correlation 0.5,26+12,"regression, ols",matched,2.25,8649,62.45,61.42,63.46
+correlation 0.5,26+12,"regression, ols",matched,2.50,8649,71.53,70.57,72.48
+correlation 0.5,26+12,"regression, ols",matched,2.75,8649,79.08,78.21,79.93
+correlation 0.5,26+12,"regression, ols",matched,3.00,8649,85.56,84.8,86.28
+correlation 0.5,26+12,"regression, ols",own,0.00,8649,11.56,10.91,12.25
+correlation 0.5,26+12,"regression, ols",own,0.25,8649,17.62,16.83,18.44
+correlation 0.5,26+12,"regression, ols",own,0.50,8649,25.11,24.21,26.04
+correlation 0.5,26+12,"regression, ols",own,0.75,8649,33.88,32.89,34.88
+correlation 0.5,26+12,"regression, ols",own,1.00,8649,43.44,42.4,44.49
+correlation 0.5,26+12,"regression, ols",own,1.25,8649,53.88,52.83,54.93
+correlation 0.5,26+12,"regression, ols",own,1.50,8649,63.74,62.72,64.75
+correlation 0.5,26+12,"regression, ols",own,1.75,8649,72.69,71.74,73.62
+correlation 0.5,26+12,"regression, ols",own,2.00,8649,80.4,79.55,81.23
+correlation 0.5,26+12,"regression, ols",own,2.25,8649,86.76,86.03,87.46
+correlation 0.5,26+12,"regression, ols",own,2.50,8649,91.44,90.84,92.02
+correlation 0.5,26+12,"regression, ols",own,2.75,8649,94.67,94.18,95.12
+correlation 0.5,26+12,"regression, ols",own,3.00,8649,97.04,96.66,97.38
+correlation 0.5,26+12,"regression, reml",matched,0.00,8649,2.49,2.18,2.84
+correlation 0.5,26+12,"regression, reml",matched,0.25,8649,4.43,4.01,4.88
+correlation 0.5,26+12,"regression, reml",matched,0.50,8649,7.37,6.83,7.93
+correlation 0.5,26+12,"regression, reml",matched,0.75,8649,11.93,11.27,12.63
+correlation 0.5,26+12,"regression, reml",matched,1.00,8649,17.66,16.87,18.47
+correlation 0.5,26+12,"regression, reml",matched,1.25,8649,25.45,24.54,26.38
+correlation 0.5,26+12,"regression, reml",matched,1.50,8649,34.47,33.47,35.47
+correlation 0.5,26+12,"regression, reml",matched,1.75,8649,44.76,43.71,45.81
+correlation 0.5,26+12,"regression, reml",matched,2.00,8649,55.27,54.22,56.31
+correlation 0.5,26+12,"regression, reml",matched,2.25,8649,65.57,64.56,66.56
+correlation 0.5,26+12,"regression, reml",matched,2.50,8649,74.96,74.03,75.86
+correlation 0.5,26+12,"regression, reml",matched,2.75,8649,82.47,81.66,83.26
+correlation 0.5,26+12,"regression, reml",matched,3.00,8649,88.89,88.21,89.53
+correlation 0.5,26+12,"regression, reml",own,0.00,8649,5.92,5.44,6.44
+correlation 0.5,26+12,"regression, reml",own,0.25,8649,9.58,8.98,10.22
+correlation 0.5,26+12,"regression, reml",own,0.50,8649,15.25,14.51,16.02
+correlation 0.5,26+12,"regression, reml",own,0.75,8649,22.55,21.68,23.44
+correlation 0.5,26+12,"regression, reml",own,1.00,8649,31.32,30.35,32.31
+correlation 0.5,26+12,"regression, reml",own,1.25,8649,41.17,40.14,42.21
+correlation 0.5,26+12,"regression, reml",own,1.50,8649,52.51,51.46,53.57
+correlation 0.5,26+12,"regression, reml",own,1.75,8649,63.07,62.05,64.08
+correlation 0.5,26+12,"regression, reml",own,2.00,8649,73.01,72.07,73.94
+correlation 0.5,26+12,"regression, reml",own,2.25,8649,81.07,80.23,81.88
+correlation 0.5,26+12,"regression, reml",own,2.50,8649,87.8,87.1,88.48
+correlation 0.5,26+12,"regression, reml",own,2.75,8649,92.62,92.05,93.16
+correlation 0.5,26+12,"regression, reml",own,3.00,8649,95.72,95.27,96.13
+correlation 0.5,26+12,"regression, reml, end value kept",matched,0.00,8649,2.49,2.18,2.84
+correlation 0.5,26+12,"regression, reml, end value kept",matched,0.25,8649,4.43,4.01,4.88
+correlation 0.5,26+12,"regression, reml, end value kept",matched,0.50,8649,7.37,6.83,7.93
+correlation 0.5,26+12,"regression, reml, end value kept",matched,0.75,8649,11.93,11.27,12.63
+correlation 0.5,26+12,"regression, reml, end value kept",matched,1.00,8649,17.66,16.87,18.47
+correlation 0.5,26+12,"regression, reml, end value kept",matched,1.25,8649,25.46,24.55,26.39
+correlation 0.5,26+12,"regression, reml, end value kept",matched,1.50,8649,34.48,33.48,35.49
+correlation 0.5,26+12,"regression, reml, end value kept",matched,1.75,8649,44.77,43.72,45.82
+correlation 0.5,26+12,"regression, reml, end value kept",matched,2.00,8649,55.28,54.23,56.32
+correlation 0.5,26+12,"regression, reml, end value kept",matched,2.25,8649,65.59,64.58,66.59
+correlation 0.5,26+12,"regression, reml, end value kept",matched,2.50,8649,74.98,74.06,75.88
+correlation 0.5,26+12,"regression, reml, end value kept",matched,2.75,8649,82.5,81.68,83.28
+correlation 0.5,26+12,"regression, reml, end value kept",matched,3.00,8649,88.92,88.24,89.57
+correlation 0.5,26+12,"regression, reml, end value kept",own,0.00,8649,5.92,5.44,6.44
+correlation 0.5,26+12,"regression, reml, end value kept",own,0.25,8649,9.58,8.98,10.22
+correlation 0.5,26+12,"regression, reml, end value kept",own,0.50,8649,15.25,14.51,16.02
+correlation 0.5,26+12,"regression, reml, end value kept",own,0.75,8649,22.56,21.69,23.45
+correlation 0.5,26+12,"regression, reml, end value kept",own,1.00,8649,31.33,30.36,32.32
+correlation 0.5,26+12,"regression, reml, end value kept",own,1.25,8649,41.18,40.15,42.22
+correlation 0.5,26+12,"regression, reml, end value kept",own,1.50,8649,52.53,51.47,53.58
+correlation 0.5,26+12,"regression, reml, end value kept",own,1.75,8649,63.09,62.07,64.1
+correlation 0.5,26+12,"regression, reml, end value kept",own,2.00,8649,73.04,72.09,73.96
+correlation 0.5,26+12,"regression, reml, end value kept",own,2.25,8649,81.11,80.27,81.92
+correlation 0.5,26+12,"regression, reml, end value kept",own,2.50,8649,87.84,87.13,88.51
+correlation 0.5,26+12,"regression, reml, end value kept",own,2.75,8649,92.67,92.1,93.2
+correlation 0.5,26+12,"regression, reml, end value kept",own,3.00,8649,95.77,95.32,96.17
+correlation 0.5,26+12,"chart, limits and run",own,0.00,8649,22.55,21.68,23.44
+correlation 0.5,26+12,"chart, limits and run",own,0.25,8649,33.95,32.96,34.95
+correlation 0.5,26+12,"chart, limits and run",own,0.50,8649,47.77,46.72,48.83
+correlation 0.5,26+12,"chart, limits and run",own,0.75,8649,62.0,60.97,63.01
+correlation 0.5,26+12,"chart, limits and run",own,1.00,8649,74.29,73.35,75.2
+correlation 0.5,26+12,"chart, limits and run",own,1.25,8649,84.95,84.18,85.68
+correlation 0.5,26+12,"chart, limits and run",own,1.50,8649,91.92,91.32,92.47
+correlation 0.5,26+12,"chart, limits and run",own,1.75,8649,96.0,95.57,96.39
+correlation 0.5,26+12,"chart, limits and run",own,2.00,8649,98.24,97.94,98.5
+correlation 0.5,26+12,"chart, limits and run",own,2.25,8649,99.43,99.25,99.57
+correlation 0.5,26+12,"chart, limits and run",own,2.50,8649,99.88,99.79,99.94
+correlation 0.5,26+12,"chart, limits and run",own,2.75,8649,99.94,99.86,99.98
+correlation 0.5,26+12,"chart, limits and run",own,3.00,8649,99.98,99.92,99.99
+correlation 0.5,26+12,run alone,own,0.00,8649,9.94,9.33,10.59
+correlation 0.5,26+12,run alone,own,0.25,8649,17.27,16.49,18.08
+correlation 0.5,26+12,run alone,own,0.50,8649,27.43,26.5,28.38
+correlation 0.5,26+12,run alone,own,0.75,8649,39.81,38.78,40.84
+correlation 0.5,26+12,run alone,own,1.00,8649,52.61,51.55,53.66
+correlation 0.5,26+12,run alone,own,1.25,8649,65.04,64.02,66.03
+correlation 0.5,26+12,run alone,own,1.50,8649,75.96,75.05,76.85
+correlation 0.5,26+12,run alone,own,1.75,8649,84.29,83.51,85.04
+correlation 0.5,26+12,run alone,own,2.00,8649,90.21,89.56,90.82
+correlation 0.5,26+12,run alone,own,2.25,8649,94.46,93.96,94.92
+correlation 0.5,26+12,run alone,own,2.50,8649,96.98,96.6,97.32
+correlation 0.5,26+12,run alone,own,2.75,8649,98.57,98.29,98.8
+correlation 0.5,26+12,run alone,own,3.00,8649,99.25,99.04,99.41
+correlation 0.5,26+12,run-chart rules,own,0.00,8649,20.65,19.81,21.52
+correlation 0.5,26+12,run-chart rules,own,0.25,8649,30.65,29.69,31.63
+correlation 0.5,26+12,run-chart rules,own,0.50,8649,42.55,41.51,43.59
+correlation 0.5,26+12,run-chart rules,own,0.75,8649,55.19,54.14,56.23
+correlation 0.5,26+12,run-chart rules,own,1.00,8649,66.19,65.19,67.18
+correlation 0.5,26+12,run-chart rules,own,1.25,8649,76.06,75.14,76.94
+correlation 0.5,26+12,run-chart rules,own,1.50,8649,83.89,83.1,84.65
+correlation 0.5,26+12,run-chart rules,own,1.75,8649,89.81,89.16,90.43
+correlation 0.5,26+12,run-chart rules,own,2.00,8649,93.7,93.17,94.19
+correlation 0.5,26+12,run-chart rules,own,2.25,8649,96.33,95.92,96.71
+correlation 0.5,26+12,run-chart rules,own,2.50,8649,97.83,97.5,98.11
+correlation 0.5,26+12,run-chart rules,own,2.75,8649,98.98,98.75,99.17
+correlation 0.5,26+12,run-chart rules,own,3.00,8649,99.51,99.34,99.64
+correlation 0.5,12+8,two-line rule,matched,0.00,15167,2.5,2.26,2.76
+correlation 0.5,12+8,two-line rule,matched,0.25,15167,5.06,4.72,5.42
+correlation 0.5,12+8,two-line rule,matched,0.50,15167,9.04,8.59,9.51
+correlation 0.5,12+8,two-line rule,matched,0.75,15167,14.83,14.28,15.41
+correlation 0.5,12+8,two-line rule,matched,1.00,15167,22.46,21.8,23.13
+correlation 0.5,12+8,two-line rule,matched,1.25,15167,31.92,31.18,32.66
+correlation 0.5,12+8,two-line rule,matched,1.50,15167,42.22,41.43,43.0
+correlation 0.5,12+8,two-line rule,matched,1.75,15167,52.42,51.63,53.22
+correlation 0.5,12+8,two-line rule,matched,2.00,15167,61.76,60.98,62.53
+correlation 0.5,12+8,two-line rule,matched,2.25,15167,70.06,69.33,70.78
+correlation 0.5,12+8,two-line rule,matched,2.50,15167,77.21,76.54,77.87
+correlation 0.5,12+8,two-line rule,matched,2.75,15167,82.63,82.02,83.23
+correlation 0.5,12+8,two-line rule,matched,3.00,15167,86.79,86.25,87.32
+correlation 0.5,12+8,two-line rule,own,0.00,15167,5.95,5.59,6.34
+correlation 0.5,12+8,two-line rule,own,0.25,15167,10.33,9.86,10.83
+correlation 0.5,12+8,two-line rule,own,0.50,15167,16.81,16.22,17.41
+correlation 0.5,12+8,two-line rule,own,0.75,15167,25.06,24.38,25.76
+correlation 0.5,12+8,two-line rule,own,1.00,15167,34.82,34.06,35.58
+correlation 0.5,12+8,two-line rule,own,1.25,15167,45.66,44.87,46.45
+correlation 0.5,12+8,two-line rule,own,1.50,15167,55.62,54.83,56.41
+correlation 0.5,12+8,two-line rule,own,1.75,15167,64.8,64.03,65.55
+correlation 0.5,12+8,two-line rule,own,2.00,15167,72.88,72.17,73.58
+correlation 0.5,12+8,two-line rule,own,2.25,15167,79.44,78.78,80.07
+correlation 0.5,12+8,two-line rule,own,2.50,15167,84.53,83.94,85.09
+correlation 0.5,12+8,two-line rule,own,2.75,15167,88.48,87.96,88.98
+correlation 0.5,12+8,two-line rule,own,3.00,15167,91.37,90.91,91.81
+correlation 0.5,12+8,"chart, limits",matched,0.00,15167,2.49,2.26,2.75
+correlation 0.5,12+8,"chart, limits",matched,0.25,15167,4.36,4.05,4.7
+correlation 0.5,12+8,"chart, limits",matched,0.50,15167,6.99,6.59,7.41
+correlation 0.5,12+8,"chart, limits",matched,0.75,15167,10.07,9.61,10.56
+correlation 0.5,12+8,"chart, limits",matched,1.00,15167,14.71,14.15,15.28
+correlation 0.5,12+8,"chart, limits",matched,1.25,15167,20.49,19.85,21.14
+correlation 0.5,12+8,"chart, limits",matched,1.50,15167,26.98,26.28,27.69
+correlation 0.5,12+8,"chart, limits",matched,1.75,15167,34.49,33.74,35.25
+correlation 0.5,12+8,"chart, limits",matched,2.00,15167,42.8,42.01,43.59
+correlation 0.5,12+8,"chart, limits",matched,2.25,15167,51.39,50.6,52.19
+correlation 0.5,12+8,"chart, limits",matched,2.50,15167,59.43,58.64,60.2
+correlation 0.5,12+8,"chart, limits",matched,2.75,15167,67.3,66.55,68.05
+correlation 0.5,12+8,"chart, limits",matched,3.00,15167,74.68,73.98,75.37
+correlation 0.5,12+8,"chart, limits",own,0.00,15167,16.96,16.38,17.57
+correlation 0.5,12+8,"chart, limits",own,0.25,15167,24.4,23.72,25.09
+correlation 0.5,12+8,"chart, limits",own,0.50,15167,32.57,31.83,33.32
+correlation 0.5,12+8,"chart, limits",own,0.75,15167,42.51,41.72,43.3
+correlation 0.5,12+8,"chart, limits",own,1.00,15167,52.59,51.79,53.38
+correlation 0.5,12+8,"chart, limits",own,1.25,15167,62.33,61.56,63.1
+correlation 0.5,12+8,"chart, limits",own,1.50,15167,71.48,70.75,72.19
+correlation 0.5,12+8,"chart, limits",own,1.75,15167,79.65,79.0,80.28
+correlation 0.5,12+8,"chart, limits",own,2.00,15167,86.37,85.82,86.91
+correlation 0.5,12+8,"chart, limits",own,2.25,15167,91.22,90.76,91.66
+correlation 0.5,12+8,"chart, limits",own,2.50,15167,94.73,94.36,95.08
+correlation 0.5,12+8,"chart, limits",own,2.75,15167,96.89,96.61,97.16
+correlation 0.5,12+8,"chart, limits",own,3.00,15167,98.41,98.2,98.6
+correlation 0.5,12+8,cusum,matched,0.00,15167,2.62,2.38,2.88
+correlation 0.5,12+8,cusum,matched,0.25,15167,5.17,4.83,5.53
+correlation 0.5,12+8,cusum,matched,0.50,15167,9.45,9.0,9.93
+correlation 0.5,12+8,cusum,matched,0.75,15167,16.0,15.42,16.59
+correlation 0.5,12+8,cusum,matched,1.00,15167,24.46,23.78,25.15
+correlation 0.5,12+8,cusum,matched,1.25,15167,34.99,34.24,35.75
+correlation 0.5,12+8,cusum,matched,1.50,15167,46.74,45.95,47.53
+correlation 0.5,12+8,cusum,matched,1.75,15167,59.01,58.22,59.79
+correlation 0.5,12+8,cusum,matched,2.00,15167,69.95,69.21,70.67
+correlation 0.5,12+8,cusum,matched,2.25,15167,79.79,79.15,80.42
+correlation 0.5,12+8,cusum,matched,2.50,15167,87.57,87.04,88.09
+correlation 0.5,12+8,cusum,matched,2.75,15167,92.71,92.28,93.11
+correlation 0.5,12+8,cusum,matched,3.00,15167,96.16,95.84,96.45
+correlation 0.5,12+8,"cusum, h 4",own,0.00,15167,26.52,25.83,27.23
+correlation 0.5,12+8,"cusum, h 4",own,0.25,15167,37.99,37.22,38.77
+correlation 0.5,12+8,"cusum, h 4",own,0.50,15167,50.17,49.38,50.97
+correlation 0.5,12+8,"cusum, h 4",own,0.75,15167,62.27,61.5,63.04
+correlation 0.5,12+8,"cusum, h 4",own,1.00,15167,73.75,73.04,74.44
+correlation 0.5,12+8,"cusum, h 4",own,1.25,15167,82.92,82.31,83.51
+correlation 0.5,12+8,"cusum, h 4",own,1.50,15167,89.94,89.45,90.41
+correlation 0.5,12+8,"cusum, h 4",own,1.75,15167,94.59,94.22,94.94
+correlation 0.5,12+8,"cusum, h 4",own,2.00,15167,97.43,97.16,97.67
+correlation 0.5,12+8,"cusum, h 4",own,2.25,15167,98.89,98.71,99.05
+correlation 0.5,12+8,"cusum, h 4",own,2.50,15167,99.62,99.51,99.7
+correlation 0.5,12+8,"cusum, h 4",own,2.75,15167,99.82,99.74,99.88
+correlation 0.5,12+8,"cusum, h 4",own,3.00,15167,99.93,99.88,99.96
+correlation 0.5,12+8,"cusum, h 5",own,0.00,15167,20.99,20.35,21.64
+correlation 0.5,12+8,"cusum, h 5",own,0.25,15167,30.87,30.14,31.61
+correlation 0.5,12+8,"cusum, h 5",own,0.50,15167,42.84,42.05,43.63
+correlation 0.5,12+8,"cusum, h 5",own,0.75,15167,55.26,54.47,56.05
+correlation 0.5,12+8,"cusum, h 5",own,1.00,15167,67.21,66.46,67.95
+correlation 0.5,12+8,"cusum, h 5",own,1.25,15167,77.77,77.1,78.42
+correlation 0.5,12+8,"cusum, h 5",own,1.50,15167,86.13,85.57,86.67
+correlation 0.5,12+8,"cusum, h 5",own,1.75,15167,92.34,91.9,92.75
+correlation 0.5,12+8,"cusum, h 5",own,2.00,15167,96.12,95.8,96.41
+correlation 0.5,12+8,"cusum, h 5",own,2.25,15167,98.21,97.98,98.41
+correlation 0.5,12+8,"cusum, h 5",own,2.50,15167,99.27,99.12,99.39
+correlation 0.5,12+8,"cusum, h 5",own,2.75,15167,99.7,99.6,99.77
+correlation 0.5,12+8,"cusum, h 5",own,3.00,15167,99.89,99.82,99.93
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,0.00,15167,2.57,2.33,2.84
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,0.25,15167,4.99,4.66,5.35
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,0.50,15167,8.9,8.46,9.36
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,0.75,15167,14.61,14.06,15.18
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,1.00,15167,22.58,21.92,23.25
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,1.25,15167,31.94,31.21,32.69
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,1.50,15167,42.66,41.88,43.45
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,1.75,15167,54.37,53.57,55.16
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,2.00,15167,65.08,64.31,65.83
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,2.25,15167,75.06,74.37,75.75
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,2.50,15167,83.01,82.4,83.6
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,2.75,15167,89.35,88.85,89.83
+correlation 0.5,12+8,"ewma, lambda 0.2",matched,3.00,15167,93.71,93.31,94.09
+correlation 0.5,12+8,"ewma, lambda 0.2",own,0.00,15167,20.39,19.75,21.03
+correlation 0.5,12+8,"ewma, lambda 0.2",own,0.25,15167,30.78,30.05,31.52
+correlation 0.5,12+8,"ewma, lambda 0.2",own,0.50,15167,43.01,42.23,43.8
+correlation 0.5,12+8,"ewma, lambda 0.2",own,0.75,15167,55.34,54.55,56.13
+correlation 0.5,12+8,"ewma, lambda 0.2",own,1.00,15167,67.39,66.64,68.13
+correlation 0.5,12+8,"ewma, lambda 0.2",own,1.25,15167,77.95,77.29,78.6
+correlation 0.5,12+8,"ewma, lambda 0.2",own,1.50,15167,86.42,85.86,86.95
+correlation 0.5,12+8,"ewma, lambda 0.2",own,1.75,15167,92.19,91.76,92.61
+correlation 0.5,12+8,"ewma, lambda 0.2",own,2.00,15167,96.05,95.73,96.35
+correlation 0.5,12+8,"ewma, lambda 0.2",own,2.25,15167,98.17,97.95,98.37
+correlation 0.5,12+8,"ewma, lambda 0.2",own,2.50,15167,99.24,99.08,99.36
+correlation 0.5,12+8,"ewma, lambda 0.2",own,2.75,15167,99.7,99.6,99.77
+correlation 0.5,12+8,"ewma, lambda 0.2",own,3.00,15167,99.85,99.78,99.9
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,0.00,15167,2.54,2.3,2.8
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,0.25,15167,4.87,4.53,5.22
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,0.50,15167,8.5,8.07,8.95
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,0.75,15167,13.62,13.08,14.17
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,1.00,15167,20.85,20.22,21.51
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,1.25,15167,29.47,28.75,30.2
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,1.50,15167,39.52,38.74,40.3
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,1.75,15167,50.5,49.71,51.3
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,2.00,15167,60.92,60.14,61.7
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,2.25,15167,70.68,69.95,71.4
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,2.50,15167,79.44,78.79,80.08
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,2.75,15167,86.02,85.46,86.57
+correlation 0.5,12+8,"ewma, lambda 0.3",matched,3.00,15167,91.22,90.76,91.66
+correlation 0.5,12+8,"ewma, lambda 0.3",own,0.00,15167,22.25,21.6,22.92
+correlation 0.5,12+8,"ewma, lambda 0.3",own,0.25,15167,32.99,32.24,33.74
+correlation 0.5,12+8,"ewma, lambda 0.3",own,0.50,15167,44.69,43.9,45.48
+correlation 0.5,12+8,"ewma, lambda 0.3",own,0.75,15167,56.91,56.12,57.7
+correlation 0.5,12+8,"ewma, lambda 0.3",own,1.00,15167,68.46,67.71,69.19
+correlation 0.5,12+8,"ewma, lambda 0.3",own,1.25,15167,78.73,78.07,79.37
+correlation 0.5,12+8,"ewma, lambda 0.3",own,1.50,15167,86.85,86.31,87.38
+correlation 0.5,12+8,"ewma, lambda 0.3",own,1.75,15167,92.11,91.67,92.53
+correlation 0.5,12+8,"ewma, lambda 0.3",own,2.00,15167,96.03,95.71,96.33
+correlation 0.5,12+8,"ewma, lambda 0.3",own,2.25,15167,98.18,97.96,98.38
+correlation 0.5,12+8,"ewma, lambda 0.3",own,2.50,15167,99.18,99.03,99.31
+correlation 0.5,12+8,"ewma, lambda 0.3",own,2.75,15167,99.66,99.56,99.74
+correlation 0.5,12+8,"ewma, lambda 0.3",own,3.00,15167,99.85,99.78,99.9
+correlation 0.5,12+8,"regression, ols",matched,0.00,15167,2.55,2.31,2.81
+correlation 0.5,12+8,"regression, ols",matched,0.25,15167,4.01,3.71,4.33
+correlation 0.5,12+8,"regression, ols",matched,0.50,15167,6.29,5.91,6.69
+correlation 0.5,12+8,"regression, ols",matched,0.75,15167,9.67,9.21,10.15
+correlation 0.5,12+8,"regression, ols",matched,1.00,15167,13.89,13.34,14.44
+correlation 0.5,12+8,"regression, ols",matched,1.25,15167,19.29,18.67,19.93
+correlation 0.5,12+8,"regression, ols",matched,1.50,15167,26.18,25.48,26.88
+correlation 0.5,12+8,"regression, ols",matched,1.75,15167,33.63,32.88,34.39
+correlation 0.5,12+8,"regression, ols",matched,2.00,15167,41.99,41.21,42.78
+correlation 0.5,12+8,"regression, ols",matched,2.25,15167,50.02,49.22,50.81
+correlation 0.5,12+8,"regression, ols",matched,2.50,15167,58.5,57.72,59.28
+correlation 0.5,12+8,"regression, ols",matched,2.75,15167,66.55,65.79,67.29
+correlation 0.5,12+8,"regression, ols",matched,3.00,15167,73.76,73.05,74.45
+correlation 0.5,12+8,"regression, ols",own,0.00,15167,9.2,8.75,9.67
+correlation 0.5,12+8,"regression, ols",own,0.25,15167,13.56,13.02,14.11
+correlation 0.5,12+8,"regression, ols",own,0.50,15167,19.17,18.55,19.81
+correlation 0.5,12+8,"regression, ols",own,0.75,15167,26.0,25.31,26.71
+correlation 0.5,12+8,"regression, ols",own,1.00,15167,33.89,33.14,34.65
+correlation 0.5,12+8,"regression, ols",own,1.25,15167,42.67,41.89,43.46
+correlation 0.5,12+8,"regression, ols",own,1.50,15167,51.4,50.61,52.2
+correlation 0.5,12+8,"regression, ols",own,1.75,15167,59.81,59.03,60.59
+correlation 0.5,12+8,"regression, ols",own,2.00,15167,68.13,67.38,68.87
+correlation 0.5,12+8,"regression, ols",own,2.25,15167,75.39,74.7,76.07
+correlation 0.5,12+8,"regression, ols",own,2.50,15167,81.73,81.11,82.34
+correlation 0.5,12+8,"regression, ols",own,2.75,15167,86.75,86.2,87.28
+correlation 0.5,12+8,"regression, ols",own,3.00,15167,90.51,90.04,90.97
+correlation 0.5,12+8,"regression, reml",matched,0.00,15167,2.43,2.2,2.69
+correlation 0.5,12+8,"regression, reml",matched,0.25,15167,3.73,3.44,4.05
+correlation 0.5,12+8,"regression, reml",matched,0.50,15167,5.78,5.42,6.17
+correlation 0.5,12+8,"regression, reml",matched,0.75,15167,8.43,8.0,8.89
+correlation 0.5,12+8,"regression, reml",matched,1.00,15167,11.89,11.39,12.42
+correlation 0.5,12+8,"regression, reml",matched,1.25,15167,16.4,15.82,17.0
+correlation 0.5,12+8,"regression, reml",matched,1.50,15167,22.21,21.55,22.87
+correlation 0.5,12+8,"regression, reml",matched,1.75,15167,29.07,28.35,29.8
+correlation 0.5,12+8,"regression, reml",matched,2.00,15167,36.56,35.8,37.33
+correlation 0.5,12+8,"regression, reml",matched,2.25,15167,44.21,43.42,45.0
+correlation 0.5,12+8,"regression, reml",matched,2.50,15167,52.34,51.54,53.13
+correlation 0.5,12+8,"regression, reml",matched,2.75,15167,60.32,59.54,61.1
+correlation 0.5,12+8,"regression, reml",matched,3.00,15167,67.24,66.49,67.98
+correlation 0.5,12+8,"regression, reml",own,0.00,15167,5.58,5.22,5.95
+correlation 0.5,12+8,"regression, reml",own,0.25,15167,8.33,7.9,8.78
+correlation 0.5,12+8,"regression, reml",own,0.50,15167,12.11,11.6,12.64
+correlation 0.5,12+8,"regression, reml",own,0.75,15167,17.08,16.49,17.69
+correlation 0.5,12+8,"regression, reml",own,1.00,15167,23.45,22.78,24.13
+correlation 0.5,12+8,"regression, reml",own,1.25,15167,30.88,30.15,31.62
+correlation 0.5,12+8,"regression, reml",own,1.50,15167,39.22,38.44,40.0
+correlation 0.5,12+8,"regression, reml",own,1.75,15167,47.29,46.5,48.09
+correlation 0.5,12+8,"regression, reml",own,2.00,15167,56.01,55.22,56.8
+correlation 0.5,12+8,"regression, reml",own,2.25,15167,63.92,63.15,64.68
+correlation 0.5,12+8,"regression, reml",own,2.50,15167,70.92,70.19,71.63
+correlation 0.5,12+8,"regression, reml",own,2.75,15167,77.19,76.51,77.85
+correlation 0.5,12+8,"regression, reml",own,3.00,15167,81.82,81.2,82.43
+correlation 0.5,12+8,"regression, reml, end value kept",matched,0.00,15167,2.45,2.22,2.71
+correlation 0.5,12+8,"regression, reml, end value kept",matched,0.25,15167,3.76,3.47,4.08
+correlation 0.5,12+8,"regression, reml, end value kept",matched,0.50,15167,5.85,5.49,6.24
+correlation 0.5,12+8,"regression, reml, end value kept",matched,0.75,15167,8.62,8.19,9.08
+correlation 0.5,12+8,"regression, reml, end value kept",matched,1.00,15167,12.15,11.64,12.68
+correlation 0.5,12+8,"regression, reml, end value kept",matched,1.25,15167,16.91,16.32,17.51
+correlation 0.5,12+8,"regression, reml, end value kept",matched,1.50,15167,22.93,22.27,23.61
+correlation 0.5,12+8,"regression, reml, end value kept",matched,1.75,15167,30.0,29.28,30.73
+correlation 0.5,12+8,"regression, reml, end value kept",matched,2.00,15167,37.77,37.0,38.55
+correlation 0.5,12+8,"regression, reml, end value kept",matched,2.25,15167,45.86,45.07,46.66
+correlation 0.5,12+8,"regression, reml, end value kept",matched,2.50,15167,54.32,53.52,55.11
+correlation 0.5,12+8,"regression, reml, end value kept",matched,2.75,15167,62.7,61.92,63.46
+correlation 0.5,12+8,"regression, reml, end value kept",matched,3.00,15167,70.24,69.51,70.97
+correlation 0.5,12+8,"regression, reml, end value kept",own,0.00,15167,5.81,5.45,6.19
+correlation 0.5,12+8,"regression, reml, end value kept",own,0.25,15167,8.72,8.28,9.18
+correlation 0.5,12+8,"regression, reml, end value kept",own,0.50,15167,12.72,12.2,13.26
+correlation 0.5,12+8,"regression, reml, end value kept",own,0.75,15167,17.91,17.31,18.53
+correlation 0.5,12+8,"regression, reml, end value kept",own,1.00,15167,24.63,23.95,25.32
+correlation 0.5,12+8,"regression, reml, end value kept",own,1.25,15167,32.4,31.66,33.15
+correlation 0.5,12+8,"regression, reml, end value kept",own,1.50,15167,41.11,40.33,41.89
+correlation 0.5,12+8,"regression, reml, end value kept",own,1.75,15167,49.58,48.79,50.38
+correlation 0.5,12+8,"regression, reml, end value kept",own,2.00,15167,58.78,57.99,59.56
+correlation 0.5,12+8,"regression, reml, end value kept",own,2.25,15167,67.15,66.4,67.9
+correlation 0.5,12+8,"regression, reml, end value kept",own,2.50,15167,74.67,73.97,75.35
+correlation 0.5,12+8,"regression, reml, end value kept",own,2.75,15167,81.46,80.83,82.07
+correlation 0.5,12+8,"regression, reml, end value kept",own,3.00,15167,86.43,85.88,86.97
+correlation 0.5,12+8,"chart, limits and run",own,0.00,15167,20.11,19.48,20.75
+correlation 0.5,12+8,"chart, limits and run",own,0.25,15167,29.54,28.82,30.28
+correlation 0.5,12+8,"chart, limits and run",own,0.50,15167,39.86,39.09,40.64
+correlation 0.5,12+8,"chart, limits and run",own,0.75,15167,51.82,51.03,52.62
+correlation 0.5,12+8,"chart, limits and run",own,1.00,15167,63.18,62.41,63.95
+correlation 0.5,12+8,"chart, limits and run",own,1.25,15167,73.87,73.17,74.56
+correlation 0.5,12+8,"chart, limits and run",own,1.50,15167,82.73,82.12,83.33
+correlation 0.5,12+8,"chart, limits and run",own,1.75,15167,89.48,88.98,89.96
+correlation 0.5,12+8,"chart, limits and run",own,2.00,15167,94.18,93.8,94.55
+correlation 0.5,12+8,"chart, limits and run",own,2.25,15167,97.05,96.77,97.31
+correlation 0.5,12+8,"chart, limits and run",own,2.50,15167,98.64,98.44,98.81
+correlation 0.5,12+8,"chart, limits and run",own,2.75,15167,99.35,99.21,99.47
+correlation 0.5,12+8,"chart, limits and run",own,3.00,15167,99.8,99.71,99.86
+correlation 0.5,12+8,run alone,own,0.00,15167,6.51,6.13,6.91
+correlation 0.5,12+8,run alone,own,0.25,15167,11.75,11.25,12.27
+correlation 0.5,12+8,run alone,own,0.50,15167,18.94,18.33,19.57
+correlation 0.5,12+8,run alone,own,0.75,15167,28.51,27.8,29.23
+correlation 0.5,12+8,run alone,own,1.00,15167,39.98,39.2,40.76
+correlation 0.5,12+8,run alone,own,1.25,15167,52.3,51.51,53.1
+correlation 0.5,12+8,run alone,own,1.50,15167,63.65,62.88,64.41
+correlation 0.5,12+8,run alone,own,1.75,15167,73.67,72.96,74.36
+correlation 0.5,12+8,run alone,own,2.00,15167,82.46,81.84,83.05
+correlation 0.5,12+8,run alone,own,2.25,15167,88.85,88.34,89.34
+correlation 0.5,12+8,run alone,own,2.50,15167,93.24,92.83,93.63
+correlation 0.5,12+8,run alone,own,2.75,15167,96.06,95.74,96.36
+correlation 0.5,12+8,run alone,own,3.00,15167,97.88,97.64,98.1
+correlation 0.5,12+8,run-chart rules,own,0.00,15167,14.33,13.78,14.89
+correlation 0.5,12+8,run-chart rules,own,0.25,15167,21.72,21.08,22.39
+correlation 0.5,12+8,run-chart rules,own,0.50,15167,30.64,29.91,31.38
+correlation 0.5,12+8,run-chart rules,own,0.75,15167,40.62,39.84,41.4
+correlation 0.5,12+8,run-chart rules,own,1.00,15167,51.28,50.49,52.08
+correlation 0.5,12+8,run-chart rules,own,1.25,15167,61.42,60.64,62.19
+correlation 0.5,12+8,run-chart rules,own,1.50,15167,70.89,70.16,71.61
+correlation 0.5,12+8,run-chart rules,own,1.75,15167,79.13,78.48,79.77
+correlation 0.5,12+8,run-chart rules,own,2.00,15167,85.92,85.35,86.46
+correlation 0.5,12+8,run-chart rules,own,2.25,15167,90.97,90.5,91.41
+correlation 0.5,12+8,run-chart rules,own,2.50,15167,94.53,94.16,94.88
+correlation 0.5,12+8,run-chart rules,own,2.75,15167,96.72,96.43,96.99
+correlation 0.5,12+8,run-chart rules,own,3.00,15167,98.14,97.91,98.34

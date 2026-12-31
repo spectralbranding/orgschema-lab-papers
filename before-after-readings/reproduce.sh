@@ -6,9 +6,12 @@
 #                               the extract is downloaded from its dataset record and its checksum compared
 #   ./reproduce.sh --fresh      download the city file anew first; it is live, so figures for the
 #                               city set may then differ a little from the paper
+#   ./reproduce.sh --declared   run the rows of the second declaration (DECLARATION_2026-12-30.md) in
+#                               place of the paper's tables; about fifteen minutes; needs uv
 #   DATA=/some/folder ./reproduce.sh     keep the downloaded files somewhere else
 #
 # Needs python3 (3.10 or later; standard library only) and, for check.py, uv or any Python with numpy.
+# The rows of the second declaration need numpy, and one of their programs scipy; uv fetches both.
 # The sales set (UCI 396, CC BY 4.0, doi:10.24432/C5XS4Q) is downloaded once and its checksum compared.
 # All seeds are fixed in the code. Output: output/tables/*.csv and output/logs/*.log.
 
@@ -23,10 +26,14 @@ SALES_MD5="8b2fbb5c7afb2ce52474383d2124c03d"
 EXTRACT_MD5="7ce8cd538f5edc971cffe2f5ef3e3c78"
 EXTRACT_URL="https://huggingface.co/datasets/spectralbranding/before-after-readings/resolve/main/nyc_weekly.csv"
 FRESH_RUN=0
+DECLARED=0
 mkdir -p "$DATA" "$TABLES" "$LOGS"
 
 md5_of() { if command -v md5sum >/dev/null 2>&1; then md5sum "$1" | cut -d' ' -f1; else md5 -q "$1"; fi; }
 
+if [[ "${1:-}" == "--declared" ]]; then
+    DECLARED=1
+fi
 if [[ "${1:-}" == "--fresh" ]]; then
     FRESH_RUN=1
     FRESH="$(mktemp -d)"
@@ -49,6 +56,20 @@ fi
 if [[ "$(md5_of "$DATA/Sales_Transactions_Dataset_Weekly.csv")" != "$SALES_MD5" ]]; then
     echo "the sales file does not have the checksum the paper was run on" >&2
     exit 1
+fi
+
+if [[ "$DECLARED" == 1 ]]; then
+    # The rows declared on 30 December 2026. past_start.py compares its reference rows with rates.csv and
+    # added_r1.csv, which the run without --declared writes and which are kept in output/tables.
+    NP=(uv run --no-project --with numpy python)
+    "${NP[@]}" "$CODE/run_lengths.py" "$TABLES" | tee "$LOGS/run_lengths.log"
+    python3 -I "$CODE/repeated.py" "$DATA" "$TABLES" | tee "$LOGS/repeated.log"
+    "${NP[@]}" "$CODE/other_readings.py" "$DATA" "$TABLES" | tee "$LOGS/other_readings.log"
+    "${NP[@]}" "$CODE/past_start.py" "$DATA" "$TABLES" | tee "$LOGS/past_start.log"
+    uv run --no-project --with numpy --with scipy python "$CODE/check_declared.py" "$TABLES" | tee "$LOGS/check_declared.log"
+    python3 -I "$CODE/compare_programs.py" "$TABLES" | tee "$LOGS/compare_programs.log"
+    echo "done: $TABLES"
+    exit 0
 fi
 
 python3 -I "$CODE/study.py" "$DATA" "$TABLES" | tee "$LOGS/study.log"

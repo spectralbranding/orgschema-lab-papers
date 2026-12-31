@@ -1,0 +1,49 @@
+data,case,weeks,rule,windows,series,series_left_out,better,better_lo,better_hi,windows_share
+simulated,correlation 0,26+12,"two-line rule, 4 weeks left out",it reads,1965,35,0.56,0.31,1.0,98.25
+simulated,correlation 0,26+12,"two-line rule, 4 weeks left out",both read,1916,84,0.57,0.32,1.03,95.8
+simulated,correlation 0,26+12,"two-line rule, 4 weeks left in",it reads,1928,72,1.82,1.31,2.51,96.4
+simulated,correlation 0,26+12,"two-line rule, 4 weeks left in",both read,1916,84,1.83,1.32,2.53,95.8
+simulated,correlation 0,16+8,"two-line rule, 4 weeks left out",it reads,1962,38,0.97,0.62,1.51,98.1
+simulated,correlation 0,16+8,"two-line rule, 4 weeks left out",both read,1885,115,1.01,0.65,1.57,94.25
+simulated,correlation 0,16+8,"two-line rule, 4 weeks left in",it reads,1902,98,4.57,3.72,5.61,95.1
+simulated,correlation 0,16+8,"two-line rule, 4 weeks left in",both read,1885,115,4.51,3.66,5.54,94.25
+simulated,correlation 0.2,26+12,"two-line rule, 4 weeks left out",it reads,1817,183,0.83,0.5,1.36,90.85
+simulated,correlation 0.2,26+12,"two-line rule, 4 weeks left out",both read,1597,403,0.94,0.57,1.54,79.85
+simulated,correlation 0.2,26+12,"two-line rule, 4 weeks left in",it reads,1630,370,3.87,3.03,4.91,81.5
+simulated,correlation 0.2,26+12,"two-line rule, 4 weeks left in",both read,1597,403,3.82,2.99,4.88,79.85
+simulated,correlation 0.2,16+8,"two-line rule, 4 weeks left out",it reads,1860,140,1.51,1.04,2.17,93.0
+simulated,correlation 0.2,16+8,"two-line rule, 4 weeks left out",both read,1660,340,1.63,1.12,2.36,83.0
+simulated,correlation 0.2,16+8,"two-line rule, 4 weeks left in",it reads,1713,287,8.35,7.13,9.75,85.65
+simulated,correlation 0.2,16+8,"two-line rule, 4 weeks left in",both read,1660,340,8.43,7.19,9.87,83.0
+simulated,correlation 0.5,26+12,"two-line rule, 4 weeks left out",it reads,1146,854,3.32,2.43,4.52,57.3
+simulated,correlation 0.5,26+12,"two-line rule, 4 weeks left out",both read,659,1341,5.16,3.72,7.12,32.95
+simulated,correlation 0.5,26+12,"two-line rule, 4 weeks left in",it reads,700,1300,9.14,7.22,11.51,35.0
+simulated,correlation 0.5,26+12,"two-line rule, 4 weeks left in",both read,659,1341,9.26,7.27,11.71,32.95
+simulated,correlation 0.5,16+8,"two-line rule, 4 weeks left out",it reads,1608,392,5.1,4.13,6.29,80.4
+simulated,correlation 0.5,16+8,"two-line rule, 4 weeks left out",both read,1121,879,6.42,5.13,8.01,56.05
+simulated,correlation 0.5,16+8,"two-line rule, 4 weeks left in",it reads,1188,812,16.41,14.42,18.63,59.4
+simulated,correlation 0.5,16+8,"two-line rule, 4 weeks left in",both read,1121,879,16.06,14.02,18.32,56.05
+simulated,correlation 0.8,26+12,"two-line rule, 4 weeks left out",it reads,422,1578,9.0,6.63,12.12,21.1
+simulated,correlation 0.8,26+12,"two-line rule, 4 weeks left out",both read,189,1811,12.7,8.68,18.2,9.45
+simulated,correlation 0.8,26+12,"two-line rule, 4 weeks left in",it reads,216,1784,24.07,18.86,30.2,10.8
+simulated,correlation 0.8,26+12,"two-line rule, 4 weeks left in",both read,189,1811,21.69,16.41,28.1,9.45
+simulated,correlation 0.8,16+8,"two-line rule, 4 weeks left out",it reads,1246,754,10.27,8.71,12.08,62.3
+simulated,correlation 0.8,16+8,"two-line rule, 4 weeks left out",both read,733,1267,13.64,11.35,16.32,36.65
+simulated,correlation 0.8,16+8,"two-line rule, 4 weeks left in",it reads,799,1201,24.03,21.2,27.11,39.95
+simulated,correlation 0.8,16+8,"two-line rule, 4 weeks left in",both read,733,1267,24.15,21.19,27.38,36.65
+"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left out",it reads,68,5,6.76,2.65,11.32,74.93
+"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left out",both read,61,12,7.16,3.11,12.84,61.78
+"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left in",it reads,62,11,13.24,7.76,19.78,63.97
+"New York requests, share closed in 7 days",,26+12,"two-line rule, 4 weeks left in",both read,61,12,13.46,7.36,19.98,61.78
+"New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left out",it reads,72,1,5.44,2.48,8.58,86.99
+"New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left out",both read,71,2,7.22,3.33,11.45,72.19
+"New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left in",it reads,71,2,18.27,11.73,25.87,74.38
+"New York requests, share closed in 7 days",,16+8,"two-line rule, 4 weeks left in",both read,71,2,17.07,10.87,24.32,72.19
+"Sales, items a week",,26+12,"two-line rule, 4 weeks left out",it reads,541,6,8.96,7.21,10.81,96.07
+"Sales, items a week",,26+12,"two-line rule, 4 weeks left out",both read,534,13,10.77,8.61,13.01,90.77
+"Sales, items a week",,26+12,"two-line rule, 4 weeks left in",it reads,538,9,14.68,11.8,17.01,92.23
+"Sales, items a week",,26+12,"two-line rule, 4 weeks left in",both read,534,13,14.79,12.36,17.6,90.77
+"Sales, items a week",,16+8,"two-line rule, 4 weeks left out",it reads,544,3,6.62,5.15,8.09,96.53
+"Sales, items a week",,16+8,"two-line rule, 4 weeks left out",both read,535,12,7.66,5.89,9.44,91.96
+"Sales, items a week",,16+8,"two-line rule, 4 weeks left in",it reads,538,9,16.26,14.13,18.4,93.51
+"Sales, items a week",,16+8,"two-line rule, 4 weeks left in",both read,535,12,16.26,13.74,18.69,91.96

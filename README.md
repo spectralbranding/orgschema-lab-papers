@@ -22,6 +22,8 @@ A manager who changes a process and compares a weekly figure before and after me
 
 The text was revised on 30 December 2026 and the Zenodo record carries the revised text under the same DOI. No rate in any table changed. The intervals of simulated rows are now Wilson intervals, so three result files here (`rates.csv`, `added_r1.csv`, `added_r2.csv`) differ in their interval columns from the copies in the dataset, which holds the first files until its next snapshot.
 
+The rows declared on 30 December 2026 ([`DECLARATION_2026-12-30.md`](before-after-readings/DECLARATION_2026-12-30.md)) are reported in [`RESULTS_DECLARATION_2026-12-30.md`](before-after-readings/RESULTS_DECLARATION_2026-12-30.md). Six of the eight rows were run on 31 December 2026; rows B1 and B6 wait for the file host of their data set, which did not answer. The text of the note does not use these rows yet. One finding concerns the note as posted: rerun under Python 3.12 or later, its programs give three cells of Table 5 that differ from the printed ones (results file, section 3).
+
 ## Related programmes
 
 The theory this practice applies is mirrored separately at [orgschema-papers](https://github.com/spectralbranding/orgschema-papers). The other lines of the same corpus are at [sbt-papers](https://github.com/spectralbranding/sbt-papers), [meaningfulness-papers](https://github.com/spectralbranding/meaningfulness-papers) and [philosophy-papers](https://github.com/spectralbranding/philosophy-papers). The format of each paper's machine-readable bundle is [paper-spec](https://github.com/spectralbranding/paper-spec).
@@ -73,7 +75,7 @@ cd before-after-readings && ./reproduce.sh
 
 ## 4 | Dependencies
 
-Python 3.10 or later. The study programs use the standard library only. One second program, which checks the first with other code, needs `numpy` (1.26 or later); with [`uv`](https://docs.astral.sh/uv/) installed it is fetched for that run, otherwise any Python with numpy will do. `curl` and `unzip` are used to download the data files, whose checksums are then compared.
+Python 3.10 or later. The study programs use the standard library only. One second program, which checks the first with other code, needs `numpy` (1.26 or later); with [`uv`](https://docs.astral.sh/uv/) installed it is fetched for that run, otherwise any Python with numpy will do. The rows of the second declaration (`./reproduce.sh --declared`) need numpy, and one of their programs scipy; `uv` fetches both. `curl` and `unzip` are used to download the data files, whose checksums are then compared.
 
 ## 5 | Script Map
 
@@ -81,6 +83,7 @@ Python 3.10 or later. The study programs use the standard library only. One seco
 |---|---|
 | `reproduce.sh` | Repository orchestrator; runs every paper's own `reproduce.sh` in turn |
 | `before-after-readings/reproduce.sh` | Runs the four programs below on the fixed data extract (about five minutes) |
+| `before-after-readings/reproduce.sh --declared` | Runs the programs of the second declaration (about fifteen minutes); they are listed in `before-after-readings/code/README.md` |
 | `before-after-readings/code/study.py` | Every reading on every series, with nothing changed and with a step: `rates.csv`, `plan_found.csv` |
 | `before-after-readings/code/added.py` | The rows declared before the rerun: `added_d1.csv`, `added_r1.csv`, `added_r2.csv`, `added_r4.csv` |
 | `before-after-readings/code/planning.py` | The smallest change the rule finds, by weeks before and after: `planning.csv` |

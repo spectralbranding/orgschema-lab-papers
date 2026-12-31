@@ -1,0 +1,521 @@
+data,case,weeks,change,reading,windows,series,either,either_lo,either_hi,better,better_lo,better_hi,worse,not_converged,read
+simulated,correlation 0,26+12,0,two-line rule,all,20000,1.04,0.91,1.19,0.54,0.45,0.65,0.5,,97.9
+simulated,correlation 0,26+12,0,two-line rule,read,19581,1.06,0.93,1.22,0.55,0.46,0.67,0.51,,97.9
+simulated,correlation 0,26+12,0,"chart, limits",all,20000,8.8,8.42,9.2,4.65,4.37,4.95,4.71,,97.9
+simulated,correlation 0,26+12,0,"chart, limits",read,19581,8.32,7.95,8.72,4.37,4.09,4.66,4.44,,97.9
+simulated,correlation 0,26+12,0,"chart, limits and run",all,20000,12.18,11.73,12.64,6.34,6.01,6.68,6.42,,97.9
+simulated,correlation 0,26+12,0,"chart, limits and run",read,19581,11.7,11.25,12.15,6.05,5.73,6.39,6.15,,97.9
+simulated,correlation 0,26+12,0,run alone,all,20000,3.73,3.48,4.0,1.87,1.69,2.07,1.86,,97.9
+simulated,correlation 0,26+12,0,run alone,read,19581,3.7,3.45,3.98,1.85,1.67,2.05,1.85,,97.9
+simulated,correlation 0,26+12,0,run-chart rules,all,20000,6.4,6.06,6.74,3.12,2.89,3.38,3.27,,97.9
+simulated,correlation 0,26+12,0,run-chart rules,read,19581,5.96,5.64,6.31,2.9,2.67,3.15,3.06,,97.9
+simulated,correlation 0,26+12,0,"cusum, h 4",all,20000,12.76,12.3,13.22,6.6,6.26,6.95,6.44,,97.9
+simulated,correlation 0,26+12,0,"cusum, h 4",read,19581,12.28,11.82,12.74,6.32,5.99,6.67,6.2,,97.9
+simulated,correlation 0,26+12,0,"cusum, h 5",all,20000,6.42,6.09,6.77,3.34,3.1,3.6,3.14,,97.9
+simulated,correlation 0,26+12,0,"cusum, h 5",read,19581,6.08,5.75,6.42,3.15,2.91,3.4,2.98,,97.9
+simulated,correlation 0,26+12,0,"ewma, lambda 0.2",all,20000,6.32,5.99,6.67,3.22,2.98,3.47,3.11,,97.9
+simulated,correlation 0,26+12,0,"ewma, lambda 0.2",read,19581,5.99,5.66,6.33,3.04,2.81,3.29,2.94,,97.9
+simulated,correlation 0,26+12,0,"ewma, lambda 0.3",all,20000,7.58,7.23,7.96,3.9,3.64,4.18,3.74,,97.9
+simulated,correlation 0,26+12,0,"ewma, lambda 0.3",read,19581,7.2,6.84,7.57,3.69,3.44,3.97,3.54,,97.9
+simulated,correlation 0,26+12,0,"regression, ols",all,20000,5.0,4.71,5.31,2.47,2.26,2.69,2.53,0.0,97.9
+simulated,correlation 0,26+12,0,"regression, ols",read,19581,5.01,4.71,5.32,2.48,2.27,2.7,2.53,0.0,97.9
+simulated,correlation 0,26+12,0,"regression, prais-winsten",all,20000,8.09,7.72,8.48,4.0,3.73,4.28,4.1,0.0,97.9
+simulated,correlation 0,26+12,0,"regression, prais-winsten",read,19581,8.21,7.83,8.6,4.07,3.8,4.35,4.14,0.0,97.9
+simulated,correlation 0,26+12,0,"regression, reml",all,20000,6.26,5.94,6.61,3.06,2.83,3.31,3.2,0.0,97.9
+simulated,correlation 0,26+12,0,"regression, reml",read,19581,6.33,6.0,6.68,3.09,2.86,3.35,3.24,0.0,97.9
+simulated,correlation 0,26+12,0,"regression, reml, end value kept",all,20000,6.26,5.94,6.61,3.06,2.83,3.31,3.2,0.0,97.9
+simulated,correlation 0,26+12,0,"regression, reml, end value kept",read,19581,6.33,6.0,6.68,3.09,2.86,3.35,3.24,0.0,97.9
+simulated,correlation 0,26+12,1.5,two-line rule,all,20000,,,,68.49,67.85,69.14,0.0,,97.9
+simulated,correlation 0,26+12,1.5,two-line rule,read,19581,,,,69.96,69.31,70.6,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"chart, limits",all,20000,,,,55.77,55.08,56.46,0.04,,97.9
+simulated,correlation 0,26+12,1.5,"chart, limits",read,19581,,,,55.06,54.37,55.76,0.05,,97.9
+simulated,correlation 0,26+12,1.5,"chart, limits and run",all,20000,,,,85.8,85.31,86.28,0.04,,97.9
+simulated,correlation 0,26+12,1.5,"chart, limits and run",read,19581,,,,85.6,85.1,86.08,0.05,,97.9
+simulated,correlation 0,26+12,1.5,run alone,all,20000,,,,71.43,70.8,72.05,0.0,,97.9
+simulated,correlation 0,26+12,1.5,run alone,read,19581,,,,71.45,70.81,72.08,0.0,,97.9
+simulated,correlation 0,26+12,1.5,run-chart rules,all,20000,,,,70.7,70.07,71.33,0.0,,97.9
+simulated,correlation 0,26+12,1.5,run-chart rules,read,19581,,,,70.33,69.69,70.97,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"cusum, h 4",all,20000,,,,97.52,97.3,97.73,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"cusum, h 4",read,19581,,,,97.48,97.25,97.69,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"cusum, h 5",all,20000,,,,95.38,95.09,95.67,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"cusum, h 5",read,19581,,,,95.3,95.0,95.59,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"ewma, lambda 0.2",all,20000,,,,93.73,93.39,94.06,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"ewma, lambda 0.2",read,19581,,,,93.63,93.28,93.96,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"ewma, lambda 0.3",all,20000,,,,91.42,91.02,91.8,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"ewma, lambda 0.3",read,19581,,,,91.26,90.85,91.64,0.0,,97.9
+simulated,correlation 0,26+12,1.5,"regression, ols",all,20000,,,,57.56,56.88,58.25,0.0,0.0,97.9
+simulated,correlation 0,26+12,1.5,"regression, ols",read,19581,,,,57.58,56.88,58.27,0.01,0.0,97.9
+simulated,correlation 0,26+12,1.5,"regression, prais-winsten",all,20000,,,,63.15,62.48,63.82,0.0,0.0,97.9
+simulated,correlation 0,26+12,1.5,"regression, prais-winsten",read,19581,,,,63.52,62.84,64.19,0.01,0.0,97.9
+simulated,correlation 0,26+12,1.5,"regression, reml",all,20000,,,,57.02,56.33,57.7,0.0,0.0,97.9
+simulated,correlation 0,26+12,1.5,"regression, reml",read,19581,,,,57.42,56.72,58.11,0.01,0.0,97.9
+simulated,correlation 0,26+12,1.5,"regression, reml, end value kept",all,20000,,,,57.02,56.33,57.7,0.0,0.0,97.9
+simulated,correlation 0,26+12,1.5,"regression, reml, end value kept",read,19581,,,,57.42,56.72,58.11,0.01,0.0,97.9
+simulated,correlation 0,12+8,0,two-line rule,all,20000,2.74,2.52,2.97,1.38,1.23,1.56,1.35,,97.01
+simulated,correlation 0,12+8,0,two-line rule,read,19402,2.82,2.6,3.06,1.43,1.27,1.6,1.39,,97.01
+simulated,correlation 0,12+8,0,"chart, limits",all,20000,11.44,11.01,11.89,6.25,5.92,6.59,6.38,,97.01
+simulated,correlation 0,12+8,0,"chart, limits",read,19402,10.64,10.22,11.08,5.77,5.45,6.1,5.89,,97.01
+simulated,correlation 0,12+8,0,"chart, limits and run",all,20000,13.25,12.79,13.73,7.26,6.91,7.63,7.18,,97.01
+simulated,correlation 0,12+8,0,"chart, limits and run",read,19402,12.45,11.99,12.92,6.77,6.43,7.13,6.69,,97.01
+simulated,correlation 0,12+8,0,run alone,all,20000,2.18,1.99,2.39,1.21,1.07,1.38,0.97,,97.01
+simulated,correlation 0,12+8,0,run alone,read,19402,2.16,1.96,2.37,1.21,1.07,1.38,0.95,,97.01
+simulated,correlation 0,12+8,0,run-chart rules,all,20000,6.16,5.84,6.51,3.16,2.93,3.41,3.0,,97.01
+simulated,correlation 0,12+8,0,run-chart rules,read,19402,5.86,5.53,6.19,2.99,2.76,3.24,2.87,,97.01
+simulated,correlation 0,12+8,0,"cusum, h 4",all,20000,13.6,13.14,14.09,7.02,6.68,7.39,7.09,,97.01
+simulated,correlation 0,12+8,0,"cusum, h 4",read,19402,12.82,12.36,13.3,6.61,6.27,6.97,6.65,,97.01
+simulated,correlation 0,12+8,0,"cusum, h 5",all,20000,7.71,7.35,8.09,3.88,3.62,4.16,4.01,,97.01
+simulated,correlation 0,12+8,0,"cusum, h 5",read,19402,7.15,6.8,7.53,3.6,3.35,3.87,3.71,,97.01
+simulated,correlation 0,12+8,0,"ewma, lambda 0.2",all,20000,8.07,7.7,8.46,4.04,3.78,4.33,4.04,,97.01
+simulated,correlation 0,12+8,0,"ewma, lambda 0.2",read,19402,7.54,7.18,7.92,3.8,3.54,4.08,3.75,,97.01
+simulated,correlation 0,12+8,0,"ewma, lambda 0.3",all,20000,9.93,9.52,10.35,5.0,4.71,5.32,5.0,,97.01
+simulated,correlation 0,12+8,0,"ewma, lambda 0.3",read,19402,9.26,8.86,9.67,4.71,4.42,5.01,4.61,,97.01
+simulated,correlation 0,12+8,0,"regression, ols",all,20000,5.03,4.73,5.34,2.53,2.32,2.75,2.5,0.0,97.01
+simulated,correlation 0,12+8,0,"regression, ols",read,19402,5.01,4.71,5.33,2.52,2.31,2.75,2.49,0.0,97.01
+simulated,correlation 0,12+8,0,"regression, prais-winsten",all,20000,10.89,10.47,11.33,5.4,5.1,5.73,5.48,0.0,97.01
+simulated,correlation 0,12+8,0,"regression, prais-winsten",read,19402,11.06,10.62,11.5,5.49,5.18,5.82,5.57,0.0,97.01
+simulated,correlation 0,12+8,0,"regression, reml",all,20000,7.82,7.46,8.2,3.88,3.63,4.16,3.94,1.06,97.01
+simulated,correlation 0,12+8,0,"regression, reml",read,19402,7.92,7.55,8.31,3.93,3.66,4.21,3.99,0.9,97.01
+simulated,correlation 0,12+8,0,"regression, reml, end value kept",all,20000,8.07,7.7,8.46,4.01,3.75,4.29,4.06,0.0,97.01
+simulated,correlation 0,12+8,0,"regression, reml, end value kept",read,19402,8.12,7.75,8.52,4.03,3.76,4.32,4.09,0.0,97.01
+simulated,correlation 0,12+8,1.5,two-line rule,all,20000,,,,55.93,55.24,56.62,0.0,,97.01
+simulated,correlation 0,12+8,1.5,two-line rule,read,19402,,,,57.65,56.96,58.35,0.0,,97.01
+simulated,correlation 0,12+8,1.5,"chart, limits",all,20000,,,,47.68,46.99,48.38,0.13,,97.01
+simulated,correlation 0,12+8,1.5,"chart, limits",read,19402,,,,46.56,45.86,47.26,0.11,,97.01
+simulated,correlation 0,12+8,1.5,"chart, limits and run",all,20000,,,,74.41,73.8,75.01,0.13,,97.01
+simulated,correlation 0,12+8,1.5,"chart, limits and run",read,19402,,,,73.87,73.25,74.48,0.11,,97.01
+simulated,correlation 0,12+8,1.5,run alone,all,20000,,,,56.22,55.53,56.91,0.0,,97.01
+simulated,correlation 0,12+8,1.5,run alone,read,19402,,,,56.19,55.49,56.89,0.0,,97.01
+simulated,correlation 0,12+8,1.5,run-chart rules,all,20000,,,,61.29,60.61,61.96,0.0,,97.01
+simulated,correlation 0,12+8,1.5,run-chart rules,read,19402,,,,61.04,60.35,61.72,0.01,,97.01
+simulated,correlation 0,12+8,1.5,"cusum, h 4",all,20000,,,,86.44,85.95,86.9,0.02,,97.01
+simulated,correlation 0,12+8,1.5,"cusum, h 4",read,19402,,,,86.11,85.62,86.59,0.02,,97.01
+simulated,correlation 0,12+8,1.5,"cusum, h 5",all,20000,,,,78.74,78.16,79.3,0.0,,97.01
+simulated,correlation 0,12+8,1.5,"cusum, h 5",read,19402,,,,78.24,77.65,78.81,0.0,,97.01
+simulated,correlation 0,12+8,1.5,"ewma, lambda 0.2",all,20000,,,,78.16,77.59,78.73,0.0,,97.01
+simulated,correlation 0,12+8,1.5,"ewma, lambda 0.2",read,19402,,,,77.66,77.07,78.24,0.0,,97.01
+simulated,correlation 0,12+8,1.5,"ewma, lambda 0.3",all,20000,,,,76.6,76.01,77.18,0.0,,97.01
+simulated,correlation 0,12+8,1.5,"ewma, lambda 0.3",read,19402,,,,76.06,75.45,76.65,0.0,,97.01
+simulated,correlation 0,12+8,1.5,"regression, ols",all,20000,,,,35.43,34.76,36.09,0.0,0.0,97.01
+simulated,correlation 0,12+8,1.5,"regression, ols",read,19402,,,,35.41,34.74,36.09,0.01,0.0,97.01
+simulated,correlation 0,12+8,1.5,"regression, prais-winsten",all,20000,,,,46.84,46.14,47.53,0.04,0.0,97.01
+simulated,correlation 0,12+8,1.5,"regression, prais-winsten",read,19402,,,,47.33,46.63,48.03,0.04,0.0,97.01
+simulated,correlation 0,12+8,1.5,"regression, reml",all,20000,,,,38.09,37.42,38.77,0.04,1.06,97.01
+simulated,correlation 0,12+8,1.5,"regression, reml",read,19402,,,,38.57,37.89,39.26,0.04,0.9,97.01
+simulated,correlation 0,12+8,1.5,"regression, reml, end value kept",all,20000,,,,38.45,37.78,39.13,0.04,0.0,97.01
+simulated,correlation 0,12+8,1.5,"regression, reml, end value kept",read,19402,,,,38.87,38.18,39.56,0.05,0.0,97.01
+simulated,correlation 0.2,26+12,0,two-line rule,all,20000,1.92,1.74,2.12,0.93,0.81,1.07,1.0,,87.76
+simulated,correlation 0.2,26+12,0,two-line rule,read,17552,2.19,1.99,2.42,1.06,0.92,1.22,1.13,,87.76
+simulated,correlation 0.2,26+12,0,"chart, limits",all,20000,15.84,15.34,16.35,8.39,8.01,8.78,8.38,,87.76
+simulated,correlation 0.2,26+12,0,"chart, limits",read,17552,14.23,13.72,14.76,7.44,7.06,7.83,7.51,,87.76
+simulated,correlation 0.2,26+12,0,"chart, limits and run",all,20000,21.66,21.09,22.24,11.35,10.92,11.8,11.34,,87.76
+simulated,correlation 0.2,26+12,0,"chart, limits and run",read,17552,20.11,19.52,20.71,10.4,9.95,10.86,10.51,,87.76
+simulated,correlation 0.2,26+12,0,run alone,all,20000,7.5,7.14,7.87,3.74,3.49,4.02,3.75,,87.76
+simulated,correlation 0.2,26+12,0,run alone,read,17552,7.42,7.05,7.82,3.69,3.42,3.98,3.74,,87.76
+simulated,correlation 0.2,26+12,0,run-chart rules,all,20000,18.95,18.42,19.5,9.6,9.2,10.02,9.35,,87.76
+simulated,correlation 0.2,26+12,0,run-chart rules,read,17552,16.27,15.73,16.83,8.18,7.78,8.59,8.1,,87.76
+simulated,correlation 0.2,26+12,0,"cusum, h 4",all,20000,29.94,29.31,30.58,15.61,15.11,16.12,15.54,,87.76
+simulated,correlation 0.2,26+12,0,"cusum, h 4",read,17552,28.12,27.46,28.79,14.57,14.06,15.1,14.55,,87.76
+simulated,correlation 0.2,26+12,0,"cusum, h 5",all,20000,18.48,17.95,19.03,9.3,8.9,9.71,9.47,,87.76
+simulated,correlation 0.2,26+12,0,"cusum, h 5",read,17552,17.13,16.58,17.69,8.48,8.08,8.9,8.85,,87.76
+simulated,correlation 0.2,26+12,0,"ewma, lambda 0.2",all,20000,17.84,17.32,18.38,8.96,8.57,9.36,8.97,,87.76
+simulated,correlation 0.2,26+12,0,"ewma, lambda 0.2",read,17552,16.54,16.0,17.1,8.17,7.77,8.58,8.43,,87.76
+simulated,correlation 0.2,26+12,0,"ewma, lambda 0.3",all,20000,20.28,19.73,20.85,10.21,9.8,10.64,10.32,,87.76
+simulated,correlation 0.2,26+12,0,"ewma, lambda 0.3",read,17552,18.68,18.11,19.27,9.26,8.84,9.7,9.62,,87.76
+simulated,correlation 0.2,26+12,0,"regression, ols",all,20000,9.36,8.96,9.77,4.67,4.39,4.97,4.69,0.0,87.76
+simulated,correlation 0.2,26+12,0,"regression, ols",read,17552,9.63,9.21,10.08,4.8,4.5,5.13,4.83,0.0,87.76
+simulated,correlation 0.2,26+12,0,"regression, prais-winsten",all,20000,9.34,8.94,9.75,4.68,4.4,4.98,4.66,0.0,87.76
+simulated,correlation 0.2,26+12,0,"regression, prais-winsten",read,17552,10.01,9.57,10.46,4.99,4.68,5.32,5.02,0.0,87.76
+simulated,correlation 0.2,26+12,0,"regression, reml",all,20000,6.7,6.37,7.06,3.3,3.06,3.56,3.4,0.02,87.76
+simulated,correlation 0.2,26+12,0,"regression, reml",read,17552,7.13,6.76,7.52,3.49,3.23,3.77,3.63,0.01,87.76
+simulated,correlation 0.2,26+12,0,"regression, reml, end value kept",all,20000,6.72,6.38,7.08,3.3,3.07,3.56,3.42,0.0,87.76
+simulated,correlation 0.2,26+12,0,"regression, reml, end value kept",read,17552,7.14,6.77,7.53,3.49,3.23,3.77,3.65,0.0,87.76
+simulated,correlation 0.2,26+12,1.5,two-line rule,all,20000,,,,59.27,58.59,59.95,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,two-line rule,read,17552,,,,67.54,66.84,68.23,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"chart, limits",all,20000,,,,69.79,69.15,70.42,0.08,,87.76
+simulated,correlation 0.2,26+12,1.5,"chart, limits",read,17552,,,,67.6,66.9,68.29,0.06,,87.76
+simulated,correlation 0.2,26+12,1.5,"chart, limits and run",all,20000,,,,89.26,88.83,89.69,0.08,,87.76
+simulated,correlation 0.2,26+12,1.5,"chart, limits and run",read,17552,,,,88.5,88.02,88.97,0.06,,87.76
+simulated,correlation 0.2,26+12,1.5,run alone,all,20000,,,,72.5,71.88,73.12,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,run alone,read,17552,,,,72.35,71.68,73.01,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,run-chart rules,all,20000,,,,77.38,76.79,77.95,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,run-chart rules,read,17552,,,,75.75,75.11,76.37,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"cusum, h 4",all,20000,,,,97.91,97.7,98.1,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"cusum, h 4",read,17552,,,,97.7,97.47,97.91,0.01,,87.76
+simulated,correlation 0.2,26+12,1.5,"cusum, h 5",all,20000,,,,96.2,95.92,96.45,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"cusum, h 5",read,17552,,,,95.86,95.55,96.14,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"ewma, lambda 0.2",all,20000,,,,95.56,95.27,95.84,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"ewma, lambda 0.2",read,17552,,,,95.16,94.84,95.47,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"ewma, lambda 0.3",all,20000,,,,94.44,94.11,94.74,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"ewma, lambda 0.3",read,17552,,,,93.97,93.6,94.31,0.0,,87.76
+simulated,correlation 0.2,26+12,1.5,"regression, ols",all,20000,,,,58.4,57.72,59.09,0.01,0.0,87.76
+simulated,correlation 0.2,26+12,1.5,"regression, ols",read,17552,,,,58.6,57.87,59.32,0.01,0.0,87.76
+simulated,correlation 0.2,26+12,1.5,"regression, prais-winsten",all,20000,,,,55.57,54.88,56.26,0.02,0.0,87.76
+simulated,correlation 0.2,26+12,1.5,"regression, prais-winsten",read,17552,,,,57.02,56.29,57.76,0.02,0.0,87.76
+simulated,correlation 0.2,26+12,1.5,"regression, reml",all,20000,,,,48.68,47.99,49.37,0.02,0.02,87.76
+simulated,correlation 0.2,26+12,1.5,"regression, reml",read,17552,,,,50.31,49.57,51.05,0.02,0.01,87.76
+simulated,correlation 0.2,26+12,1.5,"regression, reml, end value kept",all,20000,,,,48.68,47.99,49.38,0.02,0.0,87.76
+simulated,correlation 0.2,26+12,1.5,"regression, reml, end value kept",read,17552,,,,50.31,49.57,51.05,0.02,0.0,87.76
+simulated,correlation 0.2,12+8,0,two-line rule,all,20000,4.76,4.48,5.07,2.36,2.16,2.58,2.4,,91.64
+simulated,correlation 0.2,12+8,0,two-line rule,read,18327,5.2,4.89,5.53,2.58,2.36,2.81,2.62,,91.64
+simulated,correlation 0.2,12+8,0,"chart, limits",all,20000,17.1,16.58,17.62,9.46,9.07,9.88,9.16,,91.64
+simulated,correlation 0.2,12+8,0,"chart, limits",read,18327,15.51,14.99,16.04,8.53,8.14,8.95,8.21,,91.64
+simulated,correlation 0.2,12+8,0,"chart, limits and run",all,20000,20.52,19.97,21.09,11.2,10.78,11.65,10.84,,91.64
+simulated,correlation 0.2,12+8,0,"chart, limits and run",read,18327,19.05,18.49,19.62,10.35,9.91,10.79,9.94,,91.64
+simulated,correlation 0.2,12+8,0,run alone,all,20000,4.64,4.36,4.94,2.28,2.09,2.5,2.36,,91.64
+simulated,correlation 0.2,12+8,0,run alone,read,18327,4.65,4.35,4.96,2.31,2.11,2.54,2.34,,91.64
+simulated,correlation 0.2,12+8,0,run-chart rules,all,20000,12.2,11.75,12.66,6.04,5.72,6.38,6.16,,91.64
+simulated,correlation 0.2,12+8,0,run-chart rules,read,18327,11.34,10.89,11.81,5.65,5.33,6.0,5.69,,91.64
+simulated,correlation 0.2,12+8,0,"cusum, h 4",all,20000,26.12,25.52,26.74,13.52,13.06,14.01,13.47,,91.64
+simulated,correlation 0.2,12+8,0,"cusum, h 4",read,18327,24.54,23.93,25.17,12.66,12.19,13.15,12.63,,91.64
+simulated,correlation 0.2,12+8,0,"cusum, h 5",all,20000,17.17,16.65,17.7,8.84,8.45,9.24,8.69,,91.64
+simulated,correlation 0.2,12+8,0,"cusum, h 5",read,18327,15.89,15.37,16.43,8.15,7.76,8.55,8.06,,91.64
+simulated,correlation 0.2,12+8,0,"ewma, lambda 0.2",all,20000,17.17,16.65,17.7,8.63,8.25,9.03,8.64,,91.64
+simulated,correlation 0.2,12+8,0,"ewma, lambda 0.2",read,18327,15.98,15.45,16.51,8.02,7.64,8.42,8.03,,91.64
+simulated,correlation 0.2,12+8,0,"ewma, lambda 0.3",all,20000,20.0,19.46,20.57,10.17,9.76,10.6,10.22,,91.64
+simulated,correlation 0.2,12+8,0,"ewma, lambda 0.3",read,18327,18.6,18.04,19.17,9.43,9.01,9.86,9.47,,91.64
+simulated,correlation 0.2,12+8,0,"regression, ols",all,20000,8.91,8.52,9.31,4.4,4.12,4.69,4.51,0.0,91.64
+simulated,correlation 0.2,12+8,0,"regression, ols",read,18327,9.03,8.62,9.45,4.45,4.16,4.76,4.58,0.0,91.64
+simulated,correlation 0.2,12+8,0,"regression, prais-winsten",all,20000,13.07,12.61,13.54,6.6,6.26,6.95,6.48,0.0,91.64
+simulated,correlation 0.2,12+8,0,"regression, prais-winsten",read,18327,13.78,13.29,14.28,6.95,6.59,7.32,6.83,0.0,91.64
+simulated,correlation 0.2,12+8,0,"regression, reml",all,20000,8.74,8.36,9.14,4.39,4.11,4.68,4.35,3.01,91.64
+simulated,correlation 0.2,12+8,0,"regression, reml",read,18327,9.12,8.71,9.54,4.52,4.23,4.83,4.6,2.01,91.64
+simulated,correlation 0.2,12+8,0,"regression, reml, end value kept",all,20000,9.24,8.85,9.65,4.63,4.35,4.93,4.61,0.0,91.64
+simulated,correlation 0.2,12+8,0,"regression, reml, end value kept",read,18327,9.46,9.04,9.89,4.69,4.4,5.01,4.76,0.0,91.64
+simulated,correlation 0.2,12+8,1.5,two-line rule,all,20000,,,,51.54,50.85,52.23,0.0,,91.64
+simulated,correlation 0.2,12+8,1.5,two-line rule,read,18327,,,,56.24,55.53,56.96,0.01,,91.64
+simulated,correlation 0.2,12+8,1.5,"chart, limits",all,20000,,,,57.76,57.07,58.44,0.22,,91.64
+simulated,correlation 0.2,12+8,1.5,"chart, limits",read,18327,,,,55.96,55.24,56.67,0.2,,91.64
+simulated,correlation 0.2,12+8,1.5,"chart, limits and run",all,20000,,,,78.23,77.65,78.8,0.22,,91.64
+simulated,correlation 0.2,12+8,1.5,"chart, limits and run",read,18327,,,,77.43,76.82,78.03,0.21,,91.64
+simulated,correlation 0.2,12+8,1.5,run alone,all,20000,,,,58.46,57.77,59.14,0.0,,91.64
+simulated,correlation 0.2,12+8,1.5,run alone,read,18327,,,,58.51,57.79,59.22,0.01,,91.64
+simulated,correlation 0.2,12+8,1.5,run-chart rules,all,20000,,,,64.48,63.81,65.14,0.03,,91.64
+simulated,correlation 0.2,12+8,1.5,run-chart rules,read,18327,,,,63.85,63.15,64.54,0.03,,91.64
+simulated,correlation 0.2,12+8,1.5,"cusum, h 4",all,20000,,,,88.52,88.07,88.95,0.09,,91.64
+simulated,correlation 0.2,12+8,1.5,"cusum, h 4",read,18327,,,,87.93,87.45,88.39,0.09,,91.64
+simulated,correlation 0.2,12+8,1.5,"cusum, h 5",all,20000,,,,82.94,82.42,83.46,0.04,,91.64
+simulated,correlation 0.2,12+8,1.5,"cusum, h 5",read,18327,,,,82.16,81.6,82.71,0.04,,91.64
+simulated,correlation 0.2,12+8,1.5,"ewma, lambda 0.2",all,20000,,,,82.96,82.43,83.47,0.03,,91.64
+simulated,correlation 0.2,12+8,1.5,"ewma, lambda 0.2",read,18327,,,,82.17,81.61,82.72,0.03,,91.64
+simulated,correlation 0.2,12+8,1.5,"ewma, lambda 0.3",all,20000,,,,82.38,81.84,82.9,0.03,,91.64
+simulated,correlation 0.2,12+8,1.5,"ewma, lambda 0.3",read,18327,,,,81.54,80.97,82.09,0.03,,91.64
+simulated,correlation 0.2,12+8,1.5,"regression, ols",all,20000,,,,40.72,40.05,41.41,0.08,0.0,91.64
+simulated,correlation 0.2,12+8,1.5,"regression, ols",read,18327,,,,41.13,40.42,41.84,0.09,0.0,91.64
+simulated,correlation 0.2,12+8,1.5,"regression, prais-winsten",all,20000,,,,44.92,44.23,45.61,0.22,0.0,91.64
+simulated,correlation 0.2,12+8,1.5,"regression, prais-winsten",read,18327,,,,46.15,45.43,46.87,0.23,0.0,91.64
+simulated,correlation 0.2,12+8,1.5,"regression, reml",all,20000,,,,35.43,34.77,36.1,0.14,3.01,91.64
+simulated,correlation 0.2,12+8,1.5,"regression, reml",read,18327,,,,36.77,36.08,37.47,0.15,2.01,91.64
+simulated,correlation 0.2,12+8,1.5,"regression, reml, end value kept",all,20000,,,,36.46,35.8,37.13,0.14,0.0,91.64
+simulated,correlation 0.2,12+8,1.5,"regression, reml, end value kept",read,18327,,,,37.44,36.74,38.15,0.16,0.0,91.64
+simulated,correlation 0.5,26+12,0,two-line rule,all,20000,3.48,3.23,3.74,1.65,1.49,1.84,1.82,,43.65
+simulated,correlation 0.5,26+12,0,two-line rule,read,8730,7.96,7.41,8.55,3.79,3.41,4.21,4.17,,43.65
+simulated,correlation 0.5,26+12,0,"chart, limits",all,20000,38.03,37.36,38.71,20.92,20.37,21.49,20.21,,43.65
+simulated,correlation 0.5,26+12,0,"chart, limits",read,8730,33.64,32.66,34.64,18.42,17.62,19.25,17.67,,43.65
+simulated,correlation 0.5,26+12,0,"chart, limits and run",all,20000,48.0,47.31,48.7,26.12,25.52,26.74,25.36,,43.65
+simulated,correlation 0.5,26+12,0,"chart, limits and run",read,8730,44.19,43.15,45.24,23.65,22.77,24.56,23.29,,43.65
+simulated,correlation 0.5,26+12,0,run alone,all,20000,21.3,20.73,21.87,10.98,10.56,11.43,10.31,,43.65
+simulated,correlation 0.5,26+12,0,run alone,read,8730,20.96,20.12,21.83,10.41,9.79,11.07,10.55,,43.65
+simulated,correlation 0.5,26+12,0,run-chart rules,all,20000,55.79,55.11,56.48,28.18,27.56,28.8,27.62,,43.65
+simulated,correlation 0.5,26+12,0,run-chart rules,read,8730,42.91,41.87,43.95,21.25,20.4,22.12,21.66,,43.65
+simulated,correlation 0.5,26+12,0,"cusum, h 4",all,20000,65.36,64.7,66.02,36.17,35.51,36.84,35.1,,43.65
+simulated,correlation 0.5,26+12,0,"cusum, h 4",read,8730,62.04,61.02,63.05,33.65,32.67,34.65,33.17,,43.65
+simulated,correlation 0.5,26+12,0,"cusum, h 5",all,20000,53.39,52.7,54.08,28.52,27.9,29.15,27.54,,43.65
+simulated,correlation 0.5,26+12,0,"cusum, h 5",read,8730,50.16,49.11,51.21,26.3,25.39,27.23,26.0,,43.65
+simulated,correlation 0.5,26+12,0,"ewma, lambda 0.2",all,20000,51.28,50.59,51.97,26.72,26.12,27.34,25.67,,43.65
+simulated,correlation 0.5,26+12,0,"ewma, lambda 0.2",read,8730,48.14,47.1,49.19,24.59,23.7,25.51,24.3,,43.65
+simulated,correlation 0.5,26+12,0,"ewma, lambda 0.3",all,20000,54.7,54.0,55.38,29.06,28.43,29.69,27.96,,43.65
+simulated,correlation 0.5,26+12,0,"ewma, lambda 0.3",read,8730,51.48,50.43,52.53,26.83,25.91,27.77,26.35,,43.65
+simulated,correlation 0.5,26+12,0,"regression, ols",all,20000,21.42,20.86,22.0,10.94,10.51,11.38,10.48,0.0,43.65
+simulated,correlation 0.5,26+12,0,"regression, ols",read,8730,24.35,23.46,25.26,12.21,11.54,12.91,12.14,0.0,43.65
+simulated,correlation 0.5,26+12,0,"regression, prais-winsten",all,20000,12.12,11.67,12.58,6.17,5.84,6.51,5.95,0.0,43.65
+simulated,correlation 0.5,26+12,0,"regression, prais-winsten",read,8730,17.89,17.1,18.71,9.07,8.49,9.69,8.82,0.0,43.65
+simulated,correlation 0.5,26+12,0,"regression, reml",all,20000,8.52,8.15,8.92,4.35,4.08,4.65,4.17,0.6,43.65
+simulated,correlation 0.5,26+12,0,"regression, reml",read,8730,12.34,11.66,13.04,6.31,5.82,6.84,6.03,0.08,43.65
+simulated,correlation 0.5,26+12,0,"regression, reml, end value kept",all,20000,8.63,8.25,9.03,4.4,4.12,4.69,4.23,0.0,43.65
+simulated,correlation 0.5,26+12,0,"regression, reml, end value kept",read,8730,12.37,11.7,13.08,6.32,5.83,6.85,6.05,0.0,43.65
+simulated,correlation 0.5,12+8,0,two-line rule,all,20000,8.96,8.57,9.36,4.61,4.32,4.9,4.35,,75.91
+simulated,correlation 0.5,12+8,0,two-line rule,read,15183,11.8,11.29,12.32,6.07,5.7,6.46,5.73,,75.91
+simulated,correlation 0.5,12+8,0,"chart, limits",all,20000,33.99,33.34,34.65,17.97,17.45,18.51,18.12,,75.91
+simulated,correlation 0.5,12+8,0,"chart, limits",read,15183,31.79,31.06,32.54,16.85,16.26,17.45,16.68,,75.91
+simulated,correlation 0.5,12+8,0,"chart, limits and run",all,20000,40.13,39.45,40.81,21.08,20.52,21.65,21.15,,75.91
+simulated,correlation 0.5,12+8,0,"chart, limits and run",read,15183,38.21,37.44,38.98,20.14,19.51,20.79,19.8,,75.91
+simulated,correlation 0.5,12+8,0,run alone,all,20000,13.42,12.95,13.89,6.84,6.5,7.2,6.57,,75.91
+simulated,correlation 0.5,12+8,0,run alone,read,15183,13.46,12.92,14.01,6.9,6.51,7.32,6.55,,75.91
+simulated,correlation 0.5,12+8,0,run-chart rules,all,20000,32.27,31.63,32.92,16.12,15.62,16.64,16.15,,75.91
+simulated,correlation 0.5,12+8,0,run-chart rules,read,15183,28.93,28.22,29.66,14.65,14.09,15.22,14.29,,75.91
+simulated,correlation 0.5,12+8,0,"cusum, h 4",all,20000,52.78,52.09,53.48,27.46,26.84,28.08,27.51,,75.91
+simulated,correlation 0.5,12+8,0,"cusum, h 4",read,15183,51.22,50.43,52.02,26.56,25.87,27.27,26.51,,75.91
+simulated,correlation 0.5,12+8,0,"cusum, h 5",all,20000,42.12,41.43,42.8,21.36,20.8,21.93,21.65,,75.91
+simulated,correlation 0.5,12+8,0,"cusum, h 5",read,15183,40.35,39.58,41.14,20.5,19.86,21.15,20.58,,75.91
+simulated,correlation 0.5,12+8,0,"ewma, lambda 0.2",all,20000,41.54,40.85,42.22,20.79,20.23,21.36,21.1,,75.91
+simulated,correlation 0.5,12+8,0,"ewma, lambda 0.2",read,15183,39.97,39.2,40.75,20.06,19.43,20.7,20.23,,75.91
+simulated,correlation 0.5,12+8,0,"ewma, lambda 0.3",all,20000,45.06,44.37,45.75,22.81,22.23,23.4,23.12,,75.91
+simulated,correlation 0.5,12+8,0,"ewma, lambda 0.3",read,15183,43.24,42.45,44.03,21.84,21.19,22.5,22.11,,75.91
+simulated,correlation 0.5,12+8,0,"regression, ols",all,20000,18.37,17.84,18.91,9.43,9.03,9.84,8.94,0.0,75.91
+simulated,correlation 0.5,12+8,0,"regression, ols",read,15183,19.61,18.99,20.25,10.04,9.58,10.53,9.57,0.0,75.91
+simulated,correlation 0.5,12+8,0,"regression, prais-winsten",all,20000,17.68,17.16,18.21,8.94,8.56,9.35,8.74,0.0,75.91
+simulated,correlation 0.5,12+8,0,"regression, prais-winsten",read,15183,20.85,20.21,21.5,10.57,10.09,11.07,10.27,0.0,75.91
+simulated,correlation 0.5,12+8,0,"regression, reml",all,20000,9.62,9.22,10.04,4.98,4.68,5.29,4.65,10.94,75.91
+simulated,correlation 0.5,12+8,0,"regression, reml",read,15183,11.47,10.97,11.98,5.89,5.53,6.28,5.57,5.72,75.91
+simulated,correlation 0.5,12+8,0,"regression, reml, end value kept",all,20000,10.54,10.12,10.97,5.4,5.09,5.72,5.14,0.0,75.91
+simulated,correlation 0.5,12+8,0,"regression, reml, end value kept",read,15183,11.96,11.45,12.49,6.11,5.74,6.5,5.85,0.0,75.91
+simulated,correlation 0.8,26+12,0,two-line rule,all,20000,2.08,1.89,2.28,0.98,0.86,1.13,1.09,,11.18
+simulated,correlation 0.8,26+12,0,two-line rule,read,2236,18.56,17.0,20.22,8.81,7.71,10.06,9.75,,11.18
+simulated,correlation 0.8,26+12,0,"chart, limits",all,20000,73.62,73.0,74.23,40.32,39.64,41.0,40.66,,11.18
+simulated,correlation 0.8,26+12,0,"chart, limits",read,2236,70.57,68.65,72.42,37.88,35.89,39.91,39.98,,11.18
+simulated,correlation 0.8,26+12,0,"chart, limits and run",all,20000,80.4,79.85,80.95,43.91,43.22,44.6,44.34,,11.18
+simulated,correlation 0.8,26+12,0,"chart, limits and run",read,2236,77.95,76.19,79.62,41.28,39.26,43.33,44.32,,11.18
+simulated,correlation 0.8,26+12,0,run alone,all,20000,50.38,49.69,51.07,25.01,24.41,25.61,25.37,,11.18
+simulated,correlation 0.8,26+12,0,run alone,read,2236,48.61,46.55,50.69,23.48,21.77,25.28,25.13,,11.18
+simulated,correlation 0.8,26+12,0,run-chart rules,all,20000,87.0,86.53,87.46,43.19,42.5,43.88,43.81,,11.18
+simulated,correlation 0.8,26+12,0,run-chart rules,read,2236,75.72,73.9,77.45,36.9,34.92,38.92,38.82,,11.18
+simulated,correlation 0.8,26+12,0,"cusum, h 4",all,20000,90.34,89.92,90.74,51.19,50.5,51.88,51.65,,11.18
+simulated,correlation 0.8,26+12,0,"cusum, h 4",read,2236,88.64,87.26,89.89,48.48,46.41,50.55,51.65,,11.18
+simulated,correlation 0.8,26+12,0,"cusum, h 5",all,20000,85.43,84.93,85.91,46.66,45.97,47.36,47.24,,11.18
+simulated,correlation 0.8,26+12,0,"cusum, h 5",read,2236,83.59,81.99,85.06,44.36,42.32,46.43,47.18,,11.18
+simulated,correlation 0.8,26+12,0,"ewma, lambda 0.2",all,20000,84.12,83.61,84.62,44.41,43.72,45.1,45.04,,11.18
+simulated,correlation 0.8,26+12,0,"ewma, lambda 0.2",read,2236,82.6,80.98,84.12,42.67,40.63,44.73,45.04,,11.18
+simulated,correlation 0.8,26+12,0,"ewma, lambda 0.3",all,20000,85.98,85.49,86.45,46.76,46.06,47.45,47.19,,11.18
+simulated,correlation 0.8,26+12,0,"ewma, lambda 0.3",read,2236,84.53,82.97,85.97,44.81,42.76,46.88,47.23,,11.18
+simulated,correlation 0.8,26+12,0,"regression, ols",all,20000,37.92,37.24,38.59,19.0,18.46,19.54,18.92,0.0,11.18
+simulated,correlation 0.8,26+12,0,"regression, ols",read,2236,44.32,42.27,46.39,20.57,18.95,22.3,23.75,0.0,11.18
+simulated,correlation 0.8,26+12,0,"regression, prais-winsten",all,20000,13.44,12.98,13.92,6.74,6.4,7.09,6.71,0.0,11.18
+simulated,correlation 0.8,26+12,0,"regression, prais-winsten",read,2236,30.95,29.07,32.9,14.62,13.22,16.15,16.32,0.0,11.18
+simulated,correlation 0.8,26+12,0,"regression, reml",all,20000,7.18,6.83,7.55,3.62,3.37,3.88,3.56,13.5,11.18
+simulated,correlation 0.8,26+12,0,"regression, reml",read,2236,19.36,17.78,21.05,8.99,7.87,10.25,10.38,0.89,11.18
+simulated,correlation 0.8,26+12,0,"regression, reml, end value kept",all,20000,7.93,7.56,8.31,4.01,3.75,4.3,3.91,0.0,11.18
+simulated,correlation 0.8,26+12,0,"regression, reml, end value kept",read,2236,19.41,17.82,21.1,8.99,7.87,10.25,10.42,0.0,11.18
+simulated,correlation 0.8,12+8,0,two-line rule,all,20000,12.14,11.7,12.6,5.98,5.66,6.32,6.16,,58.6
+simulated,correlation 0.8,12+8,0,two-line rule,read,11721,20.72,20.0,21.47,10.2,9.67,10.77,10.52,,58.6
+simulated,correlation 0.8,12+8,0,"chart, limits",all,20000,61.32,60.65,62.0,32.02,31.37,32.66,32.7,,58.6
+simulated,correlation 0.8,12+8,0,"chart, limits",read,11721,59.62,58.73,60.5,31.17,30.34,32.02,31.61,,58.6
+simulated,correlation 0.8,12+8,0,"chart, limits and run",all,20000,67.16,66.51,67.81,34.87,34.21,35.53,35.68,,58.6
+simulated,correlation 0.8,12+8,0,"chart, limits and run",read,11721,65.71,64.85,66.57,34.02,33.17,34.89,34.85,,58.6
+simulated,correlation 0.8,12+8,0,run alone,all,20000,33.27,32.62,33.93,16.44,15.94,16.97,16.83,,58.6
+simulated,correlation 0.8,12+8,0,run alone,read,11721,32.38,31.54,33.23,15.66,15.02,16.33,16.71,,58.6
+simulated,correlation 0.8,12+8,0,run-chart rules,all,20000,62.0,61.33,62.67,30.48,29.84,31.12,31.52,,58.6
+simulated,correlation 0.8,12+8,0,run-chart rules,read,11721,57.09,56.19,57.98,27.9,27.09,28.72,29.19,,58.6
+simulated,correlation 0.8,12+8,0,"cusum, h 4",all,20000,78.64,78.06,79.2,41.06,40.37,41.74,41.69,,58.6
+simulated,correlation 0.8,12+8,0,"cusum, h 4",read,11721,77.83,77.07,78.58,40.6,39.72,41.49,41.17,,58.6
+simulated,correlation 0.8,12+8,0,"cusum, h 5",all,20000,71.73,71.1,72.35,36.72,36.05,37.39,37.24,,58.6
+simulated,correlation 0.8,12+8,0,"cusum, h 5",read,11721,70.74,69.91,71.56,36.19,35.33,37.07,36.69,,58.6
+simulated,correlation 0.8,12+8,0,"ewma, lambda 0.2",all,20000,71.25,70.62,71.87,35.93,35.26,36.59,36.53,,58.6
+simulated,correlation 0.8,12+8,0,"ewma, lambda 0.2",read,11721,70.22,69.39,71.05,35.36,34.49,36.23,36.0,,58.6
+simulated,correlation 0.8,12+8,0,"ewma, lambda 0.3",all,20000,73.71,73.1,74.32,37.62,36.96,38.3,38.26,,58.6
+simulated,correlation 0.8,12+8,0,"ewma, lambda 0.3",read,11721,73.02,72.21,73.82,37.2,36.33,38.08,37.99,,58.6
+simulated,correlation 0.8,12+8,0,"regression, ols",all,20000,29.04,28.41,29.67,14.54,14.06,15.04,14.5,0.0,58.6
+simulated,correlation 0.8,12+8,0,"regression, ols",read,11721,31.43,30.6,32.28,15.67,15.03,16.34,15.76,0.0,58.6
+simulated,correlation 0.8,12+8,0,"regression, prais-winsten",all,20000,21.0,20.44,21.57,10.6,10.19,11.04,10.4,0.0,58.6
+simulated,correlation 0.8,12+8,0,"regression, prais-winsten",read,11721,28.47,27.66,29.29,14.22,13.6,14.87,14.25,0.0,58.6
+simulated,correlation 0.8,12+8,0,"regression, reml",all,20000,8.74,8.36,9.14,4.35,4.07,4.64,4.4,28.67,58.6
+simulated,correlation 0.8,12+8,0,"regression, reml",read,11721,12.77,12.18,13.39,6.25,5.83,6.71,6.52,14.69,58.6
+simulated,correlation 0.8,12+8,0,"regression, reml, end value kept",all,20000,10.06,9.66,10.49,5.04,4.74,5.35,5.03,0.0,58.6
+simulated,correlation 0.8,12+8,0,"regression, reml, end value kept",read,11721,13.39,12.79,14.02,6.59,6.15,7.05,6.81,0.0,58.6
+"New York requests, share closed in 7 days",,26+12,0,two-line rule,all,73,9.18,6.71,11.78,4.59,3.42,5.96,4.59,,62.6
+"New York requests, share closed in 7 days",,26+12,0,two-line rule,read,69,16.76,12.03,21.82,8.38,6.12,10.78,8.38,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"chart, limits",all,73,49.45,42.33,56.03,26.44,22.47,29.86,26.44,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"chart, limits",read,69,46.08,38.62,54.79,24.18,19.88,29.29,24.18,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"chart, limits and run",all,73,63.84,58.22,69.45,33.7,30.41,36.92,33.7,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"chart, limits and run",read,69,62.78,55.21,70.45,32.61,28.56,37.05,32.61,,62.6
+"New York requests, share closed in 7 days",,26+12,0,run alone,all,73,40.27,34.66,46.58,20.14,17.12,23.15,20.14,,62.6
+"New York requests, share closed in 7 days",,26+12,0,run alone,read,69,40.05,32.68,46.56,20.03,16.59,23.56,20.03,,62.6
+"New York requests, share closed in 7 days",,26+12,0,run-chart rules,all,73,61.51,54.79,68.08,30.75,27.6,34.38,30.75,,62.6
+"New York requests, share closed in 7 days",,26+12,0,run-chart rules,read,69,54.59,48.22,61.14,27.29,23.9,31.3,27.29,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"cusum, h 4",all,73,68.9,63.15,75.48,37.33,33.63,41.03,37.33,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"cusum, h 4",read,69,66.57,60.13,72.78,35.54,31.41,40.23,35.54,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"cusum, h 5",all,73,61.37,54.93,67.4,32.53,29.04,36.03,32.53,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"cusum, h 5",read,69,57.95,50.91,65.3,30.34,26.22,34.32,30.34,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"ewma, lambda 0.2",all,73,60.96,53.56,67.12,31.03,27.6,34.45,31.03,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"ewma, lambda 0.2",read,69,57.75,50.92,64.94,29.49,25.21,33.26,29.49,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"ewma, lambda 0.3",all,73,61.23,54.52,67.53,31.78,28.29,35.41,31.78,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"ewma, lambda 0.3",read,69,59.57,52.26,66.38,30.92,27.04,34.48,30.92,,62.6
+"New York requests, share closed in 7 days",,26+12,0,"regression, ols",all,73,23.29,19.32,26.99,11.64,9.52,13.9,11.64,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,0,"regression, ols",read,69,23.46,17.43,29.5,11.73,9.05,15.03,11.73,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,0,"regression, prais-winsten",all,73,15.89,13.01,19.04,7.95,6.37,9.45,7.95,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,0,"regression, prais-winsten",read,69,20.14,15.37,25.42,10.07,7.79,12.56,10.07,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,0,"regression, reml",all,73,11.1,8.63,13.42,5.55,4.45,6.85,5.55,3.15,62.6
+"New York requests, share closed in 7 days",,26+12,0,"regression, reml",read,69,12.42,9.39,15.7,6.21,4.61,8.07,6.21,1.38,62.6
+"New York requests, share closed in 7 days",,26+12,0,"regression, reml, end value kept",all,73,11.37,8.9,13.7,5.68,4.59,6.99,5.68,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,0,"regression, reml, end value kept",read,69,12.78,9.74,16.65,6.39,4.83,8.07,6.39,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,two-line rule,all,73,,,,31.71,27.6,35.89,0.14,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,two-line rule,read,69,,,,50.0,46.86,53.03,0.3,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, limits",all,73,,,,71.23,67.74,74.66,7.33,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, limits",read,69,,,,65.44,61.82,69.17,8.48,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, limits and run",all,73,,,,83.15,80.96,85.27,8.29,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"chart, limits and run",read,69,,,,78.35,75.08,81.47,9.71,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,run alone,all,73,,,,66.51,64.32,69.04,2.95,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,run alone,read,69,,,,64.19,61.26,66.95,4.17,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,run-chart rules,all,73,,,,77.4,74.38,80.34,5.27,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,run-chart rules,read,69,,,,73.96,70.49,77.73,5.68,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"cusum, h 4",all,73,,,,88.15,85.89,90.34,7.95,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"cusum, h 4",read,69,,,,85.02,81.69,88.28,9.78,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"cusum, h 5",all,73,,,,86.03,83.77,88.36,6.99,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"cusum, h 5",read,69,,,,83.44,80.24,86.67,9.04,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"ewma, lambda 0.2",all,73,,,,85.96,83.63,88.08,5.75,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"ewma, lambda 0.2",read,69,,,,83.78,80.33,86.99,7.21,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"ewma, lambda 0.3",all,73,,,,86.03,83.9,88.29,6.78,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"ewma, lambda 0.3",read,69,,,,83.46,80.09,86.53,8.5,,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"regression, ols",all,73,,,,55.48,54.32,56.71,0.82,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"regression, ols",read,69,,,,56.06,54.2,57.81,1.24,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"regression, prais-winsten",all,73,,,,50.96,49.45,52.74,0.34,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"regression, prais-winsten",read,69,,,,53.0,50.96,55.21,0.74,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"regression, reml",all,73,,,,42.88,40.68,44.73,0.34,3.15,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"regression, reml",read,69,,,,45.02,42.64,47.38,0.62,1.38,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"regression, reml, end value kept",all,73,,,,45.0,43.08,47.26,0.41,0.0,62.6
+"New York requests, share closed in 7 days",,26+12,1.5,"regression, reml, end value kept",read,69,,,,45.85,43.09,48.22,0.8,0.0,62.6
+"New York requests, share closed in 7 days",,12+8,0,two-line rule,all,73,13.15,10.82,15.62,6.58,5.34,7.81,6.58,,84.93
+"New York requests, share closed in 7 days",,12+8,0,two-line rule,read,73,16.47,13.48,20.28,8.24,6.57,9.75,8.24,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"chart, limits",all,73,39.86,33.97,45.34,20.41,17.6,23.01,20.41,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"chart, limits",read,73,39.03,33.91,44.36,19.75,17.11,22.62,19.75,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"chart, limits and run",all,73,48.36,42.88,53.56,24.66,21.92,27.33,24.66,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"chart, limits and run",read,73,47.43,42.17,52.75,23.95,21.25,26.68,23.95,,84.93
+"New York requests, share closed in 7 days",,12+8,0,run alone,all,73,22.19,17.95,26.44,11.1,9.25,13.36,11.1,,84.93
+"New York requests, share closed in 7 days",,12+8,0,run alone,read,73,21.09,16.66,25.49,10.54,8.56,13.1,10.54,,84.93
+"New York requests, share closed in 7 days",,12+8,0,run-chart rules,all,73,38.9,33.84,45.21,19.45,16.51,22.05,19.45,,84.93
+"New York requests, share closed in 7 days",,12+8,0,run-chart rules,read,73,37.19,31.76,42.59,18.59,15.97,21.38,18.59,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"cusum, h 4",all,73,56.16,50.68,61.78,28.7,25.89,31.51,28.7,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"cusum, h 4",read,73,54.48,49.32,59.5,27.63,24.78,30.32,27.63,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"cusum, h 5",all,73,46.71,40.41,52.47,23.77,21.03,26.37,23.77,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"cusum, h 5",read,73,45.48,39.79,51.3,22.99,20.2,25.45,22.99,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"ewma, lambda 0.2",all,73,48.08,42.19,53.15,24.11,21.23,26.99,24.11,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"ewma, lambda 0.2",read,73,46.61,41.18,52.42,23.31,20.32,26.11,23.31,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"ewma, lambda 0.3",all,73,50.27,45.34,55.89,25.41,22.19,28.15,25.41,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"ewma, lambda 0.3",read,73,48.74,43.15,54.58,24.62,21.62,27.42,24.62,,84.93
+"New York requests, share closed in 7 days",,12+8,0,"regression, ols",all,73,14.93,12.05,17.81,7.47,6.1,8.9,7.47,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,0,"regression, ols",read,73,15.37,12.1,18.52,7.69,6.11,9.27,7.69,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,0,"regression, prais-winsten",all,73,17.26,14.38,20.27,8.63,7.19,10.14,8.63,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,0,"regression, prais-winsten",read,73,19.23,15.95,22.69,9.61,7.93,11.4,9.61,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,0,"regression, reml",all,73,9.32,6.99,11.64,4.66,3.63,5.96,4.66,9.45,84.93
+"New York requests, share closed in 7 days",,12+8,0,"regression, reml",read,73,10.3,8.09,12.9,5.15,3.85,6.34,5.15,5.92,84.93
+"New York requests, share closed in 7 days",,12+8,0,"regression, reml, end value kept",all,73,10.27,7.95,12.88,5.14,4.04,6.51,5.14,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,0,"regression, reml, end value kept",read,73,10.71,8.01,13.0,5.36,4.2,6.57,5.36,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,two-line rule,all,73,,,,37.74,35.75,39.86,0.41,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,two-line rule,read,73,,,,44.53,42.33,46.77,0.51,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, limits",all,73,,,,58.97,55.55,62.19,4.66,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, limits",read,73,,,,57.51,53.84,61.09,4.36,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, limits and run",all,73,,,,72.6,70.27,74.73,5.0,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"chart, limits and run",read,73,,,,71.96,69.64,74.3,4.56,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,run alone,all,73,,,,55.0,52.6,57.26,1.16,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,run alone,read,73,,,,53.88,51.19,56.38,0.96,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,run-chart rules,all,73,,,,62.53,60.27,64.86,3.29,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,run-chart rules,read,73,,,,60.57,58.22,63.18,2.89,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"cusum, h 4",all,73,,,,78.49,76.23,80.89,5.55,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"cusum, h 4",read,73,,,,77.63,74.88,80.29,5.0,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"cusum, h 5",all,73,,,,73.77,71.78,75.68,4.38,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"cusum, h 5",read,73,,,,72.81,70.32,75.22,3.92,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"ewma, lambda 0.2",all,73,,,,73.7,71.58,76.1,3.84,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"ewma, lambda 0.2",read,73,,,,72.7,70.29,75.3,3.65,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"ewma, lambda 0.3",all,73,,,,73.56,71.16,75.89,4.59,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"ewma, lambda 0.3",read,73,,,,72.44,69.97,74.89,4.16,,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"regression, ols",all,73,,,,39.38,37.67,40.82,0.55,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"regression, ols",read,73,,,,39.16,37.52,40.81,0.69,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"regression, prais-winsten",all,73,,,,41.1,39.45,42.67,0.68,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"regression, prais-winsten",read,73,,,,42.3,40.75,43.84,0.78,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"regression, reml",all,73,,,,28.97,26.44,31.23,0.34,9.45,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"regression, reml",read,73,,,,30.66,28.17,33.01,0.44,5.92,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"regression, reml, end value kept",all,73,,,,32.4,30.48,34.18,0.41,0.0,84.93
+"New York requests, share closed in 7 days",,12+8,1.5,"regression, reml, end value kept",read,73,,,,32.12,29.98,34.29,0.44,0.0,84.93
+"Sales, items a week",,26+12,0,two-line rule,all,547,4.83,3.99,5.72,2.41,1.96,2.9,2.41,,91.7
+"Sales, items a week",,26+12,0,two-line rule,read,545,7.31,5.77,9.04,3.66,2.94,4.46,3.66,,91.7
+"Sales, items a week",,26+12,0,"chart, limits",all,547,11.02,9.14,13.02,5.64,4.73,6.65,5.64,,91.7
+"Sales, items a week",,26+12,0,"chart, limits",read,545,10.19,8.15,12.03,5.15,4.39,6.22,5.15,,91.7
+"Sales, items a week",,26+12,0,"chart, limits and run",all,547,24.41,22.12,27.11,12.34,11.15,13.54,12.34,,91.7
+"Sales, items a week",,26+12,0,"chart, limits and run",read,545,25.05,22.62,27.29,12.67,11.39,13.94,12.67,,91.7
+"Sales, items a week",,26+12,0,run alone,all,547,15.05,13.16,17.0,7.52,6.61,8.48,7.52,,91.7
+"Sales, items a week",,26+12,0,run alone,read,545,16.68,14.85,18.77,8.34,7.37,9.31,8.34,,91.7
+"Sales, items a week",,26+12,0,run-chart rules,all,547,27.48,24.5,30.37,13.74,12.23,15.44,13.74,,91.7
+"Sales, items a week",,26+12,0,run-chart rules,read,545,27.46,24.63,30.52,13.73,12.18,15.37,13.73,,91.7
+"Sales, items a week",,26+12,0,"cusum, h 4",all,547,30.71,28.19,33.58,15.46,14.08,16.76,15.46,,91.7
+"Sales, items a week",,26+12,0,"cusum, h 4",read,545,31.42,28.69,34.38,15.76,14.34,17.17,15.76,,91.7
+"Sales, items a week",,26+12,0,"cusum, h 5",all,547,20.93,18.67,23.25,10.48,9.37,11.58,10.48,,91.7
+"Sales, items a week",,26+12,0,"cusum, h 5",read,545,22.02,19.7,24.7,11.01,9.77,12.26,11.01,,91.7
+"Sales, items a week",,26+12,0,"ewma, lambda 0.2",all,547,19.38,17.13,21.72,9.69,8.68,10.9,9.69,,91.7
+"Sales, items a week",,26+12,0,"ewma, lambda 0.2",read,545,20.09,17.64,22.52,10.04,8.81,11.26,10.04,,91.7
+"Sales, items a week",,26+12,0,"ewma, lambda 0.3",all,547,19.47,17.4,21.88,9.74,8.73,10.9,9.74,,91.7
+"Sales, items a week",,26+12,0,"ewma, lambda 0.3",read,545,20.09,17.86,22.35,10.05,8.72,11.25,10.05,,91.7
+"Sales, items a week",,26+12,0,"regression, ols",all,547,9.32,8.14,10.59,4.66,4.1,5.3,4.66,0.0,91.7
+"Sales, items a week",,26+12,0,"regression, ols",read,545,12.33,10.47,14.13,6.16,5.3,7.01,6.16,0.0,91.7
+"Sales, items a week",,26+12,0,"regression, prais-winsten",all,547,11.55,10.46,12.65,5.78,5.19,6.36,5.78,0.0,91.7
+"Sales, items a week",,26+12,0,"regression, prais-winsten",read,545,13.7,12.13,15.38,6.85,5.95,7.69,6.85,0.0,91.7
+"Sales, items a week",,26+12,0,"regression, reml",all,547,8.92,7.75,9.93,4.46,4.03,5.01,4.46,0.0,91.7
+"Sales, items a week",,26+12,0,"regression, reml",read,545,10.39,9.06,11.84,5.19,4.47,5.88,5.19,0.0,91.7
+"Sales, items a week",,26+12,0,"regression, reml, end value kept",all,547,8.92,7.86,9.89,4.46,3.99,4.98,4.46,0.0,91.7
+"Sales, items a week",,26+12,0,"regression, reml, end value kept",read,545,10.39,9.02,11.68,5.19,4.48,5.92,5.19,0.0,91.7
+"Sales, items a week",,26+12,1.5,two-line rule,all,547,,,,52.64,50.82,54.51,0.0,,91.7
+"Sales, items a week",,26+12,1.5,two-line rule,read,545,,,,57.03,55.38,58.62,0.0,,91.7
+"Sales, items a week",,26+12,1.5,"chart, limits",all,547,,,,52.63,50.36,54.62,0.44,,91.7
+"Sales, items a week",,26+12,1.5,"chart, limits",read,545,,,,51.45,49.3,53.7,0.38,,91.7
+"Sales, items a week",,26+12,1.5,"chart, limits and run",all,547,,,,81.64,80.27,82.78,0.44,,91.7
+"Sales, items a week",,26+12,1.5,"chart, limits and run",read,545,,,,80.79,79.36,81.99,0.38,,91.7
+"Sales, items a week",,26+12,1.5,run alone,all,547,,,,72.29,70.83,73.6,0.0,,91.7
+"Sales, items a week",,26+12,1.5,run alone,read,545,,,,71.83,70.3,73.32,0.0,,91.7
+"Sales, items a week",,26+12,1.5,run-chart rules,all,547,,,,76.35,74.79,77.89,0.1,,91.7
+"Sales, items a week",,26+12,1.5,run-chart rules,read,545,,,,75.92,74.4,77.4,0.12,,91.7
+"Sales, items a week",,26+12,1.5,"cusum, h 4",all,547,,,,90.29,89.16,91.35,0.09,,91.7
+"Sales, items a week",,26+12,1.5,"cusum, h 4",read,545,,,,89.34,88.18,90.49,0.04,,91.7
+"Sales, items a week",,26+12,1.5,"cusum, h 5",all,547,,,,86.47,85.18,87.77,0.01,,91.7
+"Sales, items a week",,26+12,1.5,"cusum, h 5",read,545,,,,85.4,84.07,86.82,0.01,,91.7
+"Sales, items a week",,26+12,1.5,"ewma, lambda 0.2",all,547,,,,85.91,84.59,87.18,0.0,,91.7
+"Sales, items a week",,26+12,1.5,"ewma, lambda 0.2",read,545,,,,84.9,83.51,86.2,0.0,,91.7
+"Sales, items a week",,26+12,1.5,"ewma, lambda 0.3",all,547,,,,84.34,82.93,85.65,0.0,,91.7
+"Sales, items a week",,26+12,1.5,"ewma, lambda 0.3",read,545,,,,83.12,81.59,84.48,0.0,,91.7
+"Sales, items a week",,26+12,1.5,"regression, ols",all,547,,,,55.37,54.85,55.88,0.05,0.0,91.7
+"Sales, items a week",,26+12,1.5,"regression, ols",read,545,,,,55.16,54.6,55.68,0.19,0.0,91.7
+"Sales, items a week",,26+12,1.5,"regression, prais-winsten",all,547,,,,57.29,56.26,58.14,0.08,0.0,91.7
+"Sales, items a week",,26+12,1.5,"regression, prais-winsten",read,545,,,,57.75,56.83,58.8,0.28,0.0,91.7
+"Sales, items a week",,26+12,1.5,"regression, reml",all,547,,,,50.63,49.57,51.71,0.06,0.0,91.7
+"Sales, items a week",,26+12,1.5,"regression, reml",read,545,,,,51.37,50.29,52.39,0.25,0.0,91.7
+"Sales, items a week",,26+12,1.5,"regression, reml, end value kept",all,547,,,,50.63,49.55,51.75,0.06,0.0,91.7
+"Sales, items a week",,26+12,1.5,"regression, reml, end value kept",read,545,,,,51.37,50.26,52.6,0.25,0.0,91.7
+"Sales, items a week",,12+8,0,two-line rule,all,547,6.44,5.69,7.33,3.22,2.82,3.6,3.22,,94.41
+"Sales, items a week",,12+8,0,two-line rule,read,547,6.97,6.02,7.95,3.49,3.08,3.94,3.49,,94.41
+"Sales, items a week",,12+8,0,"chart, limits",all,547,18.57,17.22,20.15,9.85,9.05,10.65,9.85,,94.41
+"Sales, items a week",,12+8,0,"chart, limits",read,547,17.64,15.89,19.28,9.38,8.47,10.21,9.38,,94.41
+"Sales, items a week",,12+8,0,"chart, limits and run",all,547,24.53,22.93,26.33,12.83,11.88,13.71,12.83,,94.41
+"Sales, items a week",,12+8,0,"chart, limits and run",read,547,23.37,21.6,25.09,12.24,11.21,13.16,12.24,,94.41
+"Sales, items a week",,12+8,0,run alone,all,547,7.95,6.93,8.9,3.98,3.48,4.52,3.98,,94.41
+"Sales, items a week",,12+8,0,run alone,read,547,7.55,6.53,8.49,3.78,3.29,4.3,3.78,,94.41
+"Sales, items a week",,12+8,0,run-chart rules,all,547,14.7,13.35,16.11,7.35,6.6,8.06,7.35,,94.41
+"Sales, items a week",,12+8,0,run-chart rules,read,547,14.18,12.67,15.8,7.09,6.38,7.83,7.09,,94.41
+"Sales, items a week",,12+8,0,"cusum, h 4",all,547,27.17,25.3,29.03,14.17,13.14,15.15,14.17,,94.41
+"Sales, items a week",,12+8,0,"cusum, h 4",read,547,26.14,24.19,28.19,13.64,12.59,14.73,13.64,,94.41
+"Sales, items a week",,12+8,0,"cusum, h 5",all,547,18.63,16.87,20.33,9.59,8.68,10.5,9.59,,94.41
+"Sales, items a week",,12+8,0,"cusum, h 5",read,547,17.86,16.32,19.64,9.18,8.25,10.18,9.18,,94.41
+"Sales, items a week",,12+8,0,"ewma, lambda 0.2",all,547,19.01,17.42,20.69,9.57,8.73,10.49,9.57,,94.41
+"Sales, items a week",,12+8,0,"ewma, lambda 0.2",read,547,18.36,16.56,19.95,9.23,8.42,10.15,9.23,,94.41
+"Sales, items a week",,12+8,0,"ewma, lambda 0.3",all,547,21.19,19.45,22.93,10.77,9.86,11.62,10.77,,94.41
+"Sales, items a week",,12+8,0,"ewma, lambda 0.3",read,547,20.49,18.68,22.4,10.41,9.57,11.3,10.41,,94.41
+"Sales, items a week",,12+8,0,"regression, ols",all,547,6.93,6.18,7.84,3.46,3.05,3.89,3.46,0.0,94.41
+"Sales, items a week",,12+8,0,"regression, ols",read,547,7.11,6.31,8.04,3.56,3.1,4.03,3.56,0.0,94.41
+"Sales, items a week",,12+8,0,"regression, prais-winsten",all,547,12.32,11.32,13.35,6.16,5.59,6.7,6.16,0.0,94.41
+"Sales, items a week",,12+8,0,"regression, prais-winsten",read,547,12.82,11.85,13.91,6.41,5.86,6.92,6.41,0.0,94.41
+"Sales, items a week",,12+8,0,"regression, reml",all,547,9.09,8.17,9.95,4.54,4.1,5.02,4.54,2.23,94.41
+"Sales, items a week",,12+8,0,"regression, reml",read,547,9.39,8.43,10.35,4.7,4.19,5.11,4.7,1.63,94.41
+"Sales, items a week",,12+8,0,"regression, reml, end value kept",all,547,9.6,8.76,10.55,4.8,4.32,5.2,4.8,0.0,94.41
+"Sales, items a week",,12+8,0,"regression, reml, end value kept",read,547,9.79,8.92,10.67,4.89,4.45,5.38,4.89,0.0,94.41
+"Sales, items a week",,12+8,1.5,two-line rule,all,547,,,,46.32,45.27,47.29,0.02,,94.41
+"Sales, items a week",,12+8,1.5,two-line rule,read,547,,,,49.0,48.04,50.05,0.02,,94.41
+"Sales, items a week",,12+8,1.5,"chart, limits",all,547,,,,46.86,45.45,48.45,0.8,,94.41
+"Sales, items a week",,12+8,1.5,"chart, limits",read,547,,,,45.59,44.18,46.85,0.78,,94.41
+"Sales, items a week",,12+8,1.5,"chart, limits and run",all,547,,,,71.35,70.44,72.3,0.84,,94.41
+"Sales, items a week",,12+8,1.5,"chart, limits and run",read,547,,,,70.6,69.52,71.64,0.82,,94.41
+"Sales, items a week",,12+8,1.5,run alone,all,547,,,,54.72,53.78,55.68,0.04,,94.41
+"Sales, items a week",,12+8,1.5,run alone,read,547,,,,54.25,53.28,55.16,0.04,,94.41
+"Sales, items a week",,12+8,1.5,run-chart rules,all,547,,,,59.94,59.11,60.83,0.19,,94.41
+"Sales, items a week",,12+8,1.5,run-chart rules,read,547,,,,59.24,58.22,60.2,0.2,,94.41
+"Sales, items a week",,12+8,1.5,"cusum, h 4",all,547,,,,81.35,80.43,82.22,0.38,,94.41
+"Sales, items a week",,12+8,1.5,"cusum, h 4",read,547,,,,81.04,80.08,81.91,0.34,,94.41
+"Sales, items a week",,12+8,1.5,"cusum, h 5",all,547,,,,74.49,73.46,75.35,0.24,,94.41
+"Sales, items a week",,12+8,1.5,"cusum, h 5",read,547,,,,74.02,73.09,74.93,0.22,,94.41
+"Sales, items a week",,12+8,1.5,"ewma, lambda 0.2",all,547,,,,74.13,73.15,75.16,0.06,,94.41
+"Sales, items a week",,12+8,1.5,"ewma, lambda 0.2",read,547,,,,73.63,72.54,74.62,0.07,,94.41
+"Sales, items a week",,12+8,1.5,"ewma, lambda 0.3",all,547,,,,73.62,72.58,74.63,0.11,,94.41
+"Sales, items a week",,12+8,1.5,"ewma, lambda 0.3",read,547,,,,73.12,72.09,74.18,0.1,,94.41
+"Sales, items a week",,12+8,1.5,"regression, ols",all,547,,,,32.47,31.68,33.29,0.05,0.0,94.41
+"Sales, items a week",,12+8,1.5,"regression, ols",read,547,,,,32.62,31.9,33.48,0.06,0.0,94.41
+"Sales, items a week",,12+8,1.5,"regression, prais-winsten",all,547,,,,41.6,40.64,42.45,0.21,0.0,94.41
+"Sales, items a week",,12+8,1.5,"regression, prais-winsten",read,547,,,,42.26,41.4,43.15,0.24,0.0,94.41
+"Sales, items a week",,12+8,1.5,"regression, reml",all,547,,,,33.03,32.16,33.98,0.14,2.23,94.41
+"Sales, items a week",,12+8,1.5,"regression, reml",read,547,,,,33.62,32.78,34.55,0.13,1.63,94.41
+"Sales, items a week",,12+8,1.5,"regression, reml, end value kept",all,547,,,,33.77,32.85,34.6,0.23,0.0,94.41
+"Sales, items a week",,12+8,1.5,"regression, reml, end value kept",read,547,,,,34.16,33.32,35.17,0.21,0.0,94.41

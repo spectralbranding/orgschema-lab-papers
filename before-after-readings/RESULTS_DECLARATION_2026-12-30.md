@@ -110,8 +110,10 @@ What was done besides the declared work, so that it is on record:
   3.14.9 into a scratch folder to see whether its output depends on the version. The two files are
   identical byte for byte. The public rows of B4, computed under 3.14.9, equal the note's Tables 2
   and 3, which were made under 3.9.6.
-- Additional file 1 of Turner et al. (2021), which gives the estimator formulas, was not opened.
-  The regressions follow the article's equation 1 and the declaration's text.
+- Additional file 1 of Turner et al. (2021), which gives the estimator formulas, was not opened
+  before the run or before this file was first published. The regressions follow the article's
+  equation 1 and the declaration's text. **It was read on 31 December 2026, after both**
+  (section 5).
 - Interpreters: `repeated.py`, `compare_programs.py` and `emit_declared.py` ran under Python
   3.9.6 (standard library); the others under Python 3.14.9 with numpy 2.4.3, and
   `check_declared.py` also with scipy 1.17.1.
@@ -264,7 +266,32 @@ seven rows, the four public rows among them. The simulated figures agree with wh
 declaration says had already been worked out from the published file. On the windows both
 versions read the picture is the same (Table D29). The row is a tabulation and not a test.
 
-## 5. What is owed
+## 5. Added on 31 December 2026, after the run: Additional file 1 of Turner et al. (2021)
+
+The author obtained the two supplementary files from the article page, and they were read after
+the rows had been run and this file published. Additional file 1 (`12874_2021_1364_MOESM1_ESM.docx`,
+"Appendices") gives the design matrix of the article's equation 1 and the Prais–Winsten treatment
+of the first observation, both as used here. It gives one thing differently:
+
+- **The Prais–Winsten correlation.** Its equation 11 estimates the lag-1 correlation as the sum of
+  products of neighbouring residuals over the sum of squares of all residuals but the last. Both
+  programs here divide by the sum of squares of all residuals (section 3, item 5). The source's
+  estimate is the larger in size by the ratio of the two sums, about one part in the number of
+  weeks. The Prais–Winsten lines of B4 and B5 are therefore those of the estimate of item 5 and
+  not exactly the source's.
+- **They are not rerun.** The declaration's text does not fix the formula, and a rerun with
+  another estimate would be an analysis beyond the declared rows (rule 2); it would need a
+  declaration of its own.
+- **Nothing else is settled by the file.** It has no formula for restricted maximum likelihood and
+  no convergence criterion for either method (the article says the steps are repeated "until a
+  criterion is met"), so items 3 and 4 of section 3 stay as open as they were. The article reports
+  that restricted maximum likelihood "regularly failed to converge" on series of fewer than 12
+  points.
+
+Additional file 2 has the supplementary graphs. Its text was read; its figures were not
+examined.
+
+## 6. What is owed
 
 - Rows B1 and B6, when the file host answers.
 - The note is not revised here. Its Limits 3, 4, 7 to 11 and 13, and the defect of item 2 in

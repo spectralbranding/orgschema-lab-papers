@@ -261,10 +261,10 @@ simulated,correlation 0.8,16+8,worst of all possible starts (the note),"chart, l
 "New York requests, share closed in 7 days",,26+12,month over a threshold,"chart, limits and run",all,73,0,22.88,11.42,7.66,15.99,61.37,53.15,69.62,,
 "New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"4 weeks against 4, sign",all,73,0,0.0,98.36,96.58,99.73,0.96,0.27,1.92,,yes
 "New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"all weeks, sign",all,73,0,0.0,47.67,39.59,54.93,52.33,44.66,60.27,,yes
-"New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"two-line rule, 4 weeks left out",all,73,0,0.0,4.38,1.64,7.26,6.16,3.29,9.73,74.93,yes
-"New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"two-line rule, 4 weeks left out",read,68,5,0.0,6.03,2.06,11.47,8.07,4.38,13.01,74.93,
-"New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"two-line rule, 4 weeks left in",all,73,0,0.0,7.81,4.38,11.51,0.68,0.0,2.05,63.97,yes
-"New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"two-line rule, 4 weeks left in",read,62,11,0.0,12.44,6.4,19.16,0.81,0.0,2.42,63.97,
+"New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"two-line rule, 4 weeks left out",all,73,0,0.0,5.07,2.19,8.49,6.16,3.29,9.73,74.93,yes
+"New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"two-line rule, 4 weeks left out",read,68,5,0.0,6.76,2.21,11.91,8.07,4.38,13.01,74.93,
+"New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"two-line rule, 4 weeks left in",all,73,0,0.0,8.49,4.93,12.33,0.68,0.0,2.05,63.97,yes
+"New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"two-line rule, 4 weeks left in",read,62,11,0.0,13.24,7.2,20.07,0.81,0.0,2.42,63.97,
 "New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"chart, limits, month left out",all,73,0,0.0,13.56,8.9,18.49,31.23,23.84,39.45,,yes
 "New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"chart, limits",all,73,0,0.0,14.93,10.41,19.86,23.56,16.58,31.23,,yes
 "New York requests, share closed in 7 days",,26+12,worst of all possible starts (the note),"chart, limits and run, month left out",all,73,0,0.0,17.67,13.01,22.6,42.74,34.66,50.0,,yes
@@ -293,8 +293,8 @@ simulated,correlation 0.8,16+8,worst of all possible starts (the note),"chart, l
 "New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"all weeks, sign",all,73,0,0.0,59.32,52.05,66.3,40.68,34.38,47.26,,yes
 "New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"two-line rule, 4 weeks left out",all,73,0,0.0,4.93,2.47,7.81,5.62,2.47,9.59,86.99,yes
 "New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"two-line rule, 4 weeks left out",read,72,1,0.0,5.44,2.64,8.4,6.34,3.06,10.32,86.99,
-"New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"two-line rule, 4 weeks left in",all,73,0,0.0,12.6,8.49,17.12,0.14,0.0,0.41,74.38,yes
-"New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"two-line rule, 4 weeks left in",read,71,2,0.0,17.57,11.13,24.7,0.14,0.0,0.56,74.38,
+"New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"two-line rule, 4 weeks left in",all,73,0,0.0,13.29,8.9,17.67,0.14,0.0,0.41,74.38,yes
+"New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"two-line rule, 4 weeks left in",read,71,2,0.0,18.27,12.09,25.06,0.14,0.0,0.56,74.38,
 "New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"chart, limits, month left out",all,73,0,0.0,17.4,12.33,22.6,22.33,16.3,29.18,,yes
 "New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"chart, limits",all,73,0,0.0,23.42,17.4,29.04,11.92,7.4,16.99,,yes
 "New York requests, share closed in 7 days",,16+8,worst of all possible starts (the note),"chart, limits and run, month left out",all,73,0,0.0,20.14,15.21,25.34,29.18,22.74,36.16,,yes

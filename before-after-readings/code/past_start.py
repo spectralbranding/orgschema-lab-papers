@@ -45,6 +45,15 @@ Readings of the declaration that are specific to this program (fixed before the 
    version; for selections (a) and (b) the totals are exactly rounded sums (math.fsum), so that
    "worse than every earlier run" does not turn on rounding. Both outputs are kept: the first run in
    declared_b7_first_run.csv and declared_b8_first_run.csv.
+8. Changed on 31 December 2026, after the rows were reported. The note's own selection was corrected
+   in study.py (study.worst_start): exactly rounded totals, and of two possible starts with equal
+   totals the earlier, on any version of Python. The note's start is now taken here in the same way,
+   so reading 7's left-to-right totals are gone and the reference rows are compared with the corrected
+   rates.csv and added_r1.csv. The rows as reported, on the starts of the first posting, are kept in
+   declared_b7_as_reported.csv and declared_b8_as_reported.csv; they differ from the present files
+   only in lines of the city set under the note's selection. Selections (a) and (b) are untouched.
+   The simulated rows take all three selections from cumulative sums (starts_of_many), as before;
+   equal totals do not occur there in practice.
 
 Companion code of Zharnikov (2026br); MIT licence.
 """
@@ -89,19 +98,12 @@ def pct(x):
     return round(100 * x, 2)
 
 
-def plain_total(values):
-    """The sum added left to right in floating point, as sum() did before Python 3.12 (reading 7 above)."""
-    total = 0.0
-    for v in values:
-        total += v
-    return total
-
-
 def note_start(y, before, after):
-    """The start the note takes: the first possible start after the worst total of four weeks."""
+    """The start the note takes (study.worst_start): the first possible start after the worst total of
+    four weeks, the totals exactly rounded (reading 8 above)."""
     return max(
         range(before, len(y) - after + 1),
-        key=lambda t: plain_total(y[t - WORST : t]),
+        key=lambda t: fsum(y[t - WORST : t]),
     )
 
 

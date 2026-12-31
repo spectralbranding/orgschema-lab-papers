@@ -36,7 +36,7 @@ import json
 import sys
 from collections import defaultdict
 from datetime import date
-from math import exp
+from math import exp, fsum
 from pathlib import Path
 from random import Random
 from statistics import fmean as mean, stdev
@@ -183,7 +183,9 @@ def worst_start(y, before, after, rng):
     long = min(len(y), before + 51 + after)
     o = rng.randrange(len(y) - long + 1)
     y = y[o : o + long]
-    s = max(range(before, len(y) - after + 1), key=lambda t: sum(y[t - WORST : t]))
+    # Exactly rounded totals, and the earliest start where two are equal (max returns the first), so
+    # that the start does not depend on how an interpreter rounds a running sum.
+    s = max(range(before, len(y) - after + 1), key=lambda t: fsum(y[t - WORST : t]))
     return y, s
 
 

@@ -26,15 +26,16 @@ meta:
   - quality improvement
   abstract: 'A manager who changes a process and compares a weekly figure before and after meets three
     readings: the sign of two averages, a control chart read as a verdict, and a two-line rule from single-case
-    research. Each is studied in its own literature. This note sets them side by side on simulated and
-    public weekly series of 12 to 26 weeks before and 8 to 12 after, and names the published source of
-    each column. Four rows are added that the sources do not give at these lengths. With nothing changed,
-    the two-line rule claims a change in 0.7% to 4.6% of the simulated series it reads when neighbouring
-    weeks correlate at .2 or less, and in 6.5% to 19.7% at .5 or more. Its screen against autocorrelation
-    passes 74.3% of series with a true correlation of .5 when the record has 12 weeks. That four weeks
-    after the worst month of a record look better than the four before is shown to follow from the selection
-    alone. With 26 weeks before, the smallest change the rule finds stops falling after about 18 weeks.
-    The note ranks no reading above another and claims no novelty beyond an open-source search.'
+    research. This note sets them side by side on simulated and public series of 12 to 26 weeks before
+    and 8 to 12 after, and names each column''s published source. With nothing changed, the two-line rule
+    claims a change in 1.1% to 5.2% of the simulated series it reads when neighbouring weeks correlate
+    at .2 or less, and in 8.0% to 20.7% at .5 or more. Its screen against autocorrelation passes 74.3%
+    of 12-week records with a true correlation of .5. Four weeks after the worst month of a record almost
+    always look better than the four before, by selection alone. Rows declared publicly before they were
+    run add other charts, regression, a weekly repeated reading and a start chosen from the past alone.
+    Set to equal false-claim rates on simulated series of known correlation, a cumulative-sum chart finds
+    smaller steps than the two-line rule in four of six cases. Two declared rows could not be run. No
+    novelty is claimed beyond an open-source search.'
 claims:
 - id: P1
   type: proposition
@@ -46,8 +47,9 @@ claims:
 - id: P2
   type: proposition
   statement: On simulated series with a lag-1 correlation of at most .2 the two-line rule stays within
-    the 10% limit at both lengths, over all series and over those it reads; at .5 and above, and on the
-    city set, it does not on the series it reads.
+    the 10% limit at both lengths, over all series and over those it reads; at .5 and above it does not
+    on the series it reads in three of four rows of the first tables and of the larger run, and it does
+    not on the city set.
   testable: true
   tested_in_paper: true
   status: not_tested
@@ -60,10 +62,12 @@ claims:
   status: not_tested
 - id: P4
   type: proposition
-  statement: Leaving the four weeks before the start out of the rule's lines lowers its rate of false
+  statement: 'Leaving the four weeks before the start out of the rule''s lines lowers its rate of false
     better after the worst month in every case; with them left in the rule, counted over all windows,
     stays within 10% on simulated series and is above it on the public sets at the shorter length and
-    on sales. At a correlation of .5 or more the low rates with the weeks left in rest largely on refusals.
+    on sales. At a correlation of .5 or more the low rates with the weeks left in rest largely on refusals:
+    on the windows it reads the rule with the weeks left in is above 10% in seven of twelve rows, and
+    with them left out in one.'
   testable: true
   tested_in_paper: true
   status: not_tested
@@ -80,8 +84,44 @@ claims:
   statement: Read as a verdict from one week beyond a limit, an individuals chart with limits from 12
     or 26 weeks claims a change in at least one case in ten with nothing changed; at no autocorrelation
     this agrees with the false-alarm risks the chart's own literature gives for short baselines, and at
-    a lag-1 correlation of .5 the rate is three to four times higher. The reading stops at the signal;
-    the chart's tradition goes on to the cause and the persistence of the change.
+    a lag-1 correlation of .5 the rate is 2.7 to 3.9 times higher. The reading stops at the signal; the
+    chart's tradition goes on to the cause and the persistence of the change.
+  testable: true
+  tested_in_paper: true
+  status: not_tested
+- id: P7
+  type: proposition
+  statement: A reading of the two-line rule repeated every week and stopped at the first claim stays within
+    the 10% limit up to week 12 on weakly autocorrelated simulated series, and not always up to week 26;
+    the rates of the first tables are for one reading at a week fixed beforehand and do not cover a manager
+    who looks each week.
+  testable: true
+  tested_in_paper: true
+  status: not_tested
+- id: P8
+  type: proposition
+  statement: On the windows the two-line rule reads, one line of 52 is within the 10% limit at a lag-1
+    correlation of .5 or .8, so no reading run here removes the false claims of strongly autocorrelated
+    series. At a lag-1 correlation of .2 the cumulative-sum and exponentially weighted charts at their
+    handbook settings are already outside it, while the two-line rule, a run of eight alone and regression
+    by least squares or restricted likelihood are within.
+  testable: true
+  tested_in_paper: true
+  status: not_tested
+- id: P9
+  type: proposition
+  statement: 'At equal false-claim rates the two-line rule is not the reading that finds the smallest
+    steps: a cumulative-sum chart finds smaller ones in four of six simulated cases and is never beaten
+    by it. The comparison is for settings found on series whose correlation is known.'
+  testable: true
+  tested_in_paper: true
+  status: not_tested
+- id: P10
+  type: proposition
+  statement: 'For a start chosen from the past alone the four-weeks comparison leans toward better and
+    is not decided by the selection: the rate lies between one half and that of the worst month of a record,
+    and falls as neighbouring weeks correlate more. The two-line rule then stays within the 10% limit
+    and errs toward worse.'
   testable: true
   tested_in_paper: true
   status: not_tested
@@ -104,8 +144,9 @@ acceptance:
   falsification: A window away from the edge in which the four weeks after are worse.
 - claim_id: P2
   criterion: Holds if on simulated series with a lag-1 correlation of at most .2 the two-line rule stays
-    within the 10% limit at both lengths, over all series and over those it reads; at .5 and above, and
-    on the city set, it does not on the series it reads.
+    within the 10% limit at both lengths, over all series and over those it reads; at .5 and above it
+    does not on the series it reads in three of four rows of the first tables and of the larger run, and
+    it does not on the city set.
   falsification: A cell at a correlation of at most .2 above 10%, or the read-window rates at .5 within
     it at both lengths.
 - claim_id: P3
@@ -127,8 +168,32 @@ acceptance:
   criterion: Holds if read as a verdict from one week beyond a limit, an individuals chart with limits
     from 12 or 26 weeks claims a change in at least one case in ten with nothing changed; at no autocorrelation
     this agrees with the false-alarm risks the chart's own literature gives for short baselines, and at
-    a lag-1 correlation of .5 the rate is three to four times higher.
+    a lag-1 correlation of .5 the rate is 2.7 to 3.9 times higher.
   falsification: Rates at the known-limits figure of 3.2% with limits estimated from 12 or 26 weeks.
+- claim_id: P7
+  criterion: Holds if A reading of the two-line rule repeated every week and stopped at the first claim
+    stays within the 10% limit up to week 12 on weakly autocorrelated simulated series, and not always
+    up to week 26; the rates of the first tables are for one reading at a week fixed beforehand and do
+    not cover a manager who looks each week.
+  falsification: The share with a claim by week 26 within 10% in all four cases at correlations of 0 and
+    .2.
+- claim_id: P8
+  criterion: Holds if on the windows the two-line rule reads, one line of 52 is within the 10% limit at
+    a lag-1 correlation of .5 or .8, so no reading run here removes the false claims of strongly autocorrelated
+    series.
+  falsification: A reading within 10% on the windows read in all four simulated rows at .5 and .8.
+- claim_id: P9
+  criterion: 'Holds if at equal false-claim rates the two-line rule is not the reading that finds the
+    smallest steps: a cumulative-sum chart finds smaller ones in four of six simulated cases and is never
+    beaten by it.'
+  falsification: The two-line rule's 80% step lower than the cumulative sum's by more than 0.25 standard
+    deviations in any case.
+- claim_id: P10
+  criterion: 'Holds if for a start chosen from the past alone the four-weeks comparison leans toward better
+    and is not decided by the selection: the rate lies between one half and that of the worst month of
+    a record, and falls as neighbouring weeks correlate more.'
+  falsification: A rate of better at or below 50%, or at or above that of the worst month of the record,
+    in any simulated case.
 dependencies:
 - relationship: extends
   claim: 'anchor: fisher-2003-visual-aids-structured'
@@ -265,6 +330,12 @@ dependencies:
 - relationship: extends
   claim: 'anchor: brodersen-2015-inferring-causal-impact'
   doi: 10.1214/14-AOAS788
+- relationship: extends
+  claim: 'anchor: macgregor-1990-exponentially-weighted-moving'
+  doi: 10.2307/1269840
+- relationship: extends
+  claim: 'anchor: armitage-1969-repeated-significance-tests'
+  doi: 10.2307/2343787
 contradictions: []
 limitations:
 - description: No plant or company record was used; city requests and product sales are stand-ins.
@@ -274,50 +345,65 @@ limitations:
   severity: moderate
   addressable: true
 - description: The public series can contain real changes and seasons, so their columns are not error
-    rates; series of one set share a calendar, so the intervals are too narrow.
+    rates; series of one set share a calendar, so the intervals are too narrow. A yearly wave was simulated;
+    the public sets with their season removed were not run, their records being too short to estimate
+    it.
   severity: moderate
   addressable: true
 - description: Two parameters of the rule, the minimum of items a week and the limit of .3 on neighbour
-    correlation, were chosen after their effect was seen and were not tested on fresh data.
+    correlation, were chosen after their effect was seen. The row that would test them on a set not used
+    to tune them was declared and could not be run.
   severity: moderate
   addressable: true
-- description: The rules and the 10% limit were written before the first run but not registered publicly;
-    four rows were added after the first results were seen, declared before they were run.
+- description: Nothing of the first posting was registered publicly. The rows of 30 December 2026 were
+    declared in a public commit; their programs were committed before the run in a repository that is
+    not public, so for the order of programs and run a reader has the author's word.
   severity: moderate
   addressable: true
 - description: Only open sources were searched; nobody outside the author's practice reviewed the text;
     no novelty is claimed beyond that search.
   severity: moderate
   addressable: true
-- description: A public set of 430 interrupted series was not used because its file host could not be
-    reached during the first work; it answered on 30 December 2026.
+- description: 'The two rows declared on a public set of 430 interrupted series were not run: the host
+    of its files did not answer on 30 and 31 December 2026. Nothing of the set has been opened, and no
+    other set was put in its place.'
   severity: moderate
   addressable: true
-- description: Rates are for one reading at a number of weeks fixed in advance; a reading repeated each
-    week was not run.
+- description: The repeated reading was run for the two-line rule only; for the other readings a reading
+    repeated each week was not run.
   severity: moderate
   addressable: true
-- description: Simulated series have no season and, outside two planning rows, no trend, and the simulated
-    change is a permanent step; delayed, fading or spread-changing changes were not run.
+- description: A late step, a fading change and a yearly wave were simulated at correlations of 0 and
+    .2 only; a change of spread and a drift beyond two planning rows were not, so what the rule's trend
+    line costs and what it protects against are not separated.
   severity: moderate
   addressable: true
-- description: The chart is read as a verdict from its signal alone; the practice its tradition teaches,
-    with a search for the cause and a check that the change lasts, was not simulated. The run rule alone,
-    cumulative-sum and moving-average charts, a regression test and methods that fit a time-series model
-    were not run, so no reading is ranked above another.
+- description: Five other readings were run at settings fixed beforehand from named sources. Methods that
+    fit a time-series model, and the chart used as its tradition teaches, with a search for the cause
+    and a check that the change lasts, were not run. The Prais-Winsten correlation is estimated over all
+    residuals, where the source's supplementary formula leaves out the last; the restricted-likelihood
+    rate depends on how a search that ends at a bound is counted; and the exponentially weighted chart
+    and the regressions have no published test value. Rows B3, B5, B7 and B8 have no second program.
   severity: moderate
   addressable: true
-- description: The readings are compared at different false-claim rates; no comparison at matched rates
-    is made.
+- description: The comparison at equal false-claim rates sets each reading on series whose correlation
+    is known, at correlations up to .5 and on simulated series only; it does not say what a reading set
+    in this way would do on a record of unknown correlation.
   severity: moderate
   addressable: true
 - description: The rule is used in the author's own advisory practice, which is an interest to declare;
     the note is not evidence for any other claim of that practice.
   severity: moderate
   addressable: true
-- description: 'The start after the worst month looks both ways: it is the worst four weeks of the whole
-    stretch. A start chosen from the past alone, by the worst month so far or by a month over a threshold,
-    is weaker and was not run.'
+- description: The counting argument and Tables 4, 5 and 17 are for the worst month of a whole record,
+    a start chosen with the weeks after it in view. The two starts chosen from the past alone are two
+    of many a manager might use, and under them 9% to 54% of stretches have no start at all.
+  severity: moderate
+  addressable: true
+- description: The eight simulated cases of the first program start from one seed, and one of its rows
+    is a low draw; the larger runs are the better estimates. Three cells of Table 5 as first posted depended
+    on the version of the interpreter and were corrected. Table 17 uses the 2,000 series of Table 5, and
+    for one of its rows a run of 20,000 is on the other side of the limit.
   severity: moderate
   addressable: true
 repositories:

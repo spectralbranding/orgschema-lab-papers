@@ -10,23 +10,30 @@ thesis: |
   published source of each column, and adds four things the sources do not give for these lengths:
   the rule's rates on the series it agrees to read, its behaviour when the change was started after
   the worst month, the share of autocorrelated series that pass its screen, and a planning table.
-  It claims no novelty beyond an open-source search and ranks no reading above another.
+  A second set of rows, declared in a public commit before its programs were written, measures what
+  the first posting listed as not run: a reading repeated every week, other charts and regression,
+  readings at equal false-claim rates, changes of other shapes and a yearly wave, a start chosen from
+  the past alone, and the worst-month comparison on the windows the rule reads. Two declared rows, on
+  a public set of interrupted series, could not be run. The note claims no novelty beyond an
+  open-source search. One declared row compares readings at equal false-claim rates under a
+  criterion fixed beforehand, and it does not favour the rule the author uses; outside that row no
+  reading is ranked above another.
 
 boundary_conditions:
   - id: C1
-    statement: "Simulated series are first-order autoregressive with normal innovations and no season; the change is a permanent step."
+    statement: "Simulated series are first-order autoregressive with normal innovations; outside one declared row they have no season and the change is a permanent step. That row adds a late step, a fading change and a yearly wave; a change of spread is not simulated."
   - id: C2
-    statement: "Every rate is for one reading at a number of weeks fixed in advance, not for a reading repeated each week until the first claim."
+    statement: "Outside one declared row every rate is for one reading at a number of weeks fixed in advance. A reading repeated each week until the first claim is measured for the two-line rule only."
   - id: C3
     statement: "The two public sets are stand-ins for operational figures and are not known to be free of real changes; their rates are not error rates."
   - id: C4
-    statement: "Only open sources were searched for prior work, several of them as abstracts; no reader outside the author's practice reviewed the text."
+    statement: "Only open sources were searched for prior work; the tabled sources were read for the passages relied on and not from first page to last; no reader outside the author's practice reviewed the text."
   - id: C5
-    statement: "The rules and the limit of 10% were written into the first program before its first run; nothing was registered publicly."
+    statement: "The rules and the limit of 10% were written into the first program before its first run, and nothing of the first posting was registered publicly. The rows of 30 December 2026 were declared in a public commit before their programs were written."
   - id: C6
     statement: "Lower is better throughout; the public sets are read both ways round and averaged."
   - id: C7
-    statement: "The start after the worst month is the worst four weeks of the whole stretch, chosen with the weeks after it in view; a start chosen from the past alone is not run."
+    statement: "The start after the worst month is the worst four weeks of the whole stretch, chosen with the weeks after it in view; the counting argument and Tables 4, 5 and 17 are for that selection. A start chosen from the past alone is measured in a declared row, and the counting argument gives no bound for it."
 
 assumption_atoms:
   - id: AA1
@@ -100,7 +107,7 @@ methods:
       under_conditions: "none"
     body_sections: ["Method - The chart readings and the sign reading"]
   - id: M4
-    statement: "Two kinds of start with nothing changed: a random week, and the week that follows the worst four-week average among up to 52 possible starts."
+    statement: "Two kinds of start with nothing changed: a random week, and the week that follows the worst four-week total among up to 52 possible starts, the totals compared exactly and the earlier start taken where two are equal."
     inputs: [O1, O2, O3]
     provenance:
       created_by: "author"
@@ -123,6 +130,30 @@ methods:
       created_at: "2026-12-29"
       under_conditions: "the fourth row was already in the results file when declared, and the declaration says so"
     body_sections: ["Method - What was fixed before the first run, and what was added after"]
+  - id: M7
+    statement: "Eight rows declared on 30 December 2026 in a public commit, before their programs were written and before the set of interrupted series was downloaded: the readings on that set (B1), the two tuned parameters on it (B6), a reading repeated every week (B2), other charts and regression (B4), readings at equal false-claim rates (B3), other shapes and a season (B5), a start chosen from the past alone (B7), and the worst-month comparison on the windows the rule reads (B8). Each row states its design and, where there is one, the reading made of it beforehand; every row is reported whatever it shows; a departure is listed with its reason; a program found to depart is corrected, run again, and both outputs are kept."
+    inputs: [O1, O2, O3]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-30"
+      under_conditions: "six rows were run once on 31 December 2026; B1 and B6 were not run because the host of the set's files did not answer"
+    body_sections: ["Method - The rows declared on 30 December 2026"]
+  - id: M8
+    statement: "Readings added by the declared rows, each with settings taken from a named source and fixed beforehand: a run of eight alone; the two run-chart rules about the median of the weeks before; a tabular cumulative-sum chart with k = 0.5 sigma and h = 4 and 5 sigma; an exponentially weighted chart with weights 0.2 and 0.3 and limits at three sigma; and segmented regression of level and slope with first-order errors, estimated by ordinary least squares, by Prais-Winsten and by restricted maximum likelihood, the change of level tested at .05."
+    inputs: [O1, O2, O3]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-30"
+      under_conditions: "the Prais-Winsten correlation is estimated over the sum of squares of all residuals, where the source's supplementary formula leaves out the last; a restricted-likelihood search that ends at a bound is counted as not converged and claims nothing, with the other reading reported beside it"
+    body_sections: ["Method - The rows declared on 30 December 2026"]
+  - id: M9
+    statement: "Matching at equal false-claim rates: one setting of each reading is moved until, on 40,000 simulated series with nothing changed, it claims a change in 5% of the windows the two-line rule reads; the readings are then read on 20,000 other series with steps of 0 to 3 standard deviations. A reading is said to find smaller steps than another only where its 80% step is lower by more than 0.25."
+    inputs: [O1]
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-30"
+      under_conditions: "the settings are found on series whose correlation is known, which a manager does not know"
+    body_sections: ["Method - The rows declared on 30 December 2026"]
 
 findings:
   - id: F1
@@ -142,7 +173,7 @@ findings:
     statement: "On simulated series with a lag-1 correlation of 0 or .2 the two-line rule claims a change in 0.7% to 4.2% of cases, and in 0.7% to 4.6% of the cases it agrees to read."
     source_observations: [O1]
     generating_method: M1
-    statistical_strength: "2,000 series per cell; the second program gives 0.9%, 2.0%, 2.9% and 4.6% on 40,000, and its figures are the better estimates: the first program's eight cases start from one seed and its 1.1% [0.7, 1.6] at .2 with 26 + 12 weeks lies below the larger run"
+    statistical_strength: "2,000 series per cell; the second program gives 0.9%, 2.0%, 2.9% and 4.6% on 40,000, and its figures are the better estimates: the first program's eight cases start from one seed and its 1.1% [0.7, 1.6] at .2 with 26 + 12 weeks lies below the larger run. On the 20,000 series of the declared rows the rates on the windows read are 1.1%, 2.8%, 2.2% and 5.2% [4.9, 5.5], so the last row is at about 5% and not under it"
     conditions: "C1, C2"
     antecedents: [O1, M1]
     falsifier: "A cell at these correlations above the 10% limit."
@@ -230,17 +261,17 @@ findings:
       under_conditions: "declared count D1; the expectation was written before the count was run"
     body_sections: ["Results - After the worst month, a counting argument"]
   - id: F9
-    statement: "After the worst month the two-line rule says better in 0.5% to 6.4% of simulated cases with the four weeks left out of its lines and in 1.8% to 9.8% with them left in; on the public sets in 4.4% to 8.3% and in 7.8% to 14.0%."
+    statement: "After the worst month the two-line rule says better in 0.5% to 6.4% of simulated cases with the four weeks left out of its lines and in 1.8% to 9.8% with them left in; on the public sets in 4.9% to 8.3% and in 8.5% to 14.0%."
     source_observations: [O1, O2, O3]
     generating_method: M6
-    statistical_strength: "left in, above the 10% limit: city 16 + 8 at 12.6% [8.2, 17.9], sales at 11.5% [9.8, 13.2] and 14.0% [12.0, 15.9], one interval clear of 10%; rates count a refusal as no claim and the two versions read different shares of series: at .5, 35.0% and 59.4% with the weeks left in against 57.3% and 80.4% left out; at .8, 10.8% and 40.0% against 21.1% and 62.3%"
+    statistical_strength: "left in, above the 10% limit: city 16 + 8 at 13.3% [9.0, 18.6], sales at 11.5% [9.8, 13.2] and 14.0% [12.0, 15.9], one interval clear of 10%; rates count a refusal as no claim and the two versions read different shares of series: at .5, 35.0% and 59.4% with the weeks left in against 57.3% and 80.4% left out; at .8, 10.8% and 40.0% against 21.1% and 62.3%"
     conditions: "C1, C2, C3, C7"
     antecedents: [O1, O2, O3, M1, M4, M6]
     falsifier: "Rates with the weeks left in no higher than with them left out."
     provenance:
       created_by: "tool:added.py"
       created_at: "2026-12-29"
-      under_conditions: "declared row R1"
+      under_conditions: "declared row R1; three city cells were corrected on 31 December 2026 (5.1, 8.5 and 13.3 for 4.4, 7.8 and 12.6) after the choice between two starts with equal totals was found to depend on the version of the interpreter"
     body_sections: ["Results - After the worst month, a counting argument"]
   - id: F10
     statement: "After the worst month the chart with limits alone says better in 6.0% to 11.5% of simulated cases at a lag-1 correlation of 0 or .2, and in 5.1% to 8.1% with the four weeks left out of its limits."
@@ -281,11 +312,102 @@ findings:
       created_at: "2026-12-29"
       under_conditions: "none"
     body_sections: ["Results - How large a change, and how long to wait"]
+  - id: F13
+    statement: "Read after every week from the 8th to the 26th and stopped at the first claim, the two-line rule on the windows it reads claims a change by week 12 in 2.9% to 6.8% of simulated series at a lag-1 correlation of 0 or .2, and by week 26 in 5.5% to 13.5%; a single reading at week 26 claims in 1.8% to 7.2%."
+    source_observations: [O1, O2, O3]
+    generating_method: M7
+    statistical_strength: "20,000 series a case; by week 26: 5.5%, 8.0%, 9.7% [9.3, 10.2] and 13.5% [13.0, 14.0]; at .5 and .8, 10.0% to 42.6% at every week; public sets 12.9% to 46.2% from week 12 on"
+    conditions: "C1"
+    antecedents: [O1, O2, O3, M1, M7]
+    falsifier: "The share with a claim by week 26 within 10% in all four cases at correlations of 0 and .2."
+    provenance:
+      created_by: "tool:repeated.py + check_declared.py"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B2, with its reading against the 10% limit written first"
+    body_sections: ["Results - A reading repeated every week"]
+  - id: F14
+    statement: "With nothing changed, 88 of 312 lines of thirteen readings are within the 10% limit, counted over all windows and over the windows the two-line rule reads; on the windows read, 37 of 156. On those windows, at a lag-1 correlation of 0 most readings are within; at .2 only the two-line rule, the run of eight alone, least squares and restricted likelihood are; at .5 and .8 one line is, the two-line rule at .5 with 26 + 12 weeks."
+    source_observations: [O1, O2, O3]
+    generating_method: M8
+    statistical_strength: "20,000 simulated series a case; at .2 the cumulative sums claim in 15.9% to 28.1% and the weighted charts in 16.0% to 18.7%; at .5 and .8 every other reading claims in 11.5% to 88.6%; on the city set every reading is outside (10.3% to 66.6%); over all windows restricted likelihood is within on all eight simulated rows (6.3% to 9.6%), with 10.9% to 28.7% of windows not converged in three of the four rows at .5 and .8"
+    conditions: "C1, C2, C3"
+    antecedents: [O1, O2, O3, M1, M2, M8]
+    falsifier: "Not applicable as a ranking: each line is read against the 10% limit only."
+    provenance:
+      created_by: "tool:other_readings.py + check_declared.py"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B4"
+    body_sections: ["Results - Other charts, and regression"]
+  - id: F15
+    statement: "With every reading set to claim a change in 5% of the windows the two-line rule reads, the cumulative-sum chart finds smaller steps than the two-line rule in four of six simulated cases and is not beaten by it in any; the weighted charts and the two-line rule are not separated; all of these find smaller steps than the chart with limits and both regressions."
+    source_observations: [O1]
+    generating_method: M9
+    statistical_strength: "80% steps of the two-line rule 1.42 to 2.63 standard deviations, of the cumulative sum 1.20 to 2.26; the rate at step 0 on the second set of series is 4.7% to 5.7% for every reading and case; the chart with limits and restricted likelihood do not reach 80% at a step of 3 with 12 + 8 weeks"
+    conditions: "C1, C2"
+    antecedents: [O1, M1, M8, M9]
+    falsifier: "The two-line rule's 80% step lower than the cumulative sum's by more than 0.25 in any case."
+    provenance:
+      created_by: "tool:other_readings.py"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B3; the criterion of 0.25 was fixed beforehand; the settings are found on series of known correlation"
+    body_sections: ["Results - Readings at equal false-claim rates"]
+  - id: F16
+    statement: "On the windows it reads the two-line rule reads a step of 1.5 standard deviations as better in 55.6% to 70.6% of cases, the same step started four weeks late in 10.3% to 23.0%, and a change that fades in 11.8% to 22.9%. The cumulative sums read the late step as better in 43.6% to 92.2% and the regressions, which test the level at the start, in 1.1% to 5.5%."
+    source_observations: [O1]
+    generating_method: M8
+    statistical_strength: "20,000 series a case at correlations of 0 and .2; each reading at its own false-claim rate"
+    conditions: "C1, C2"
+    antecedents: [O1, M1, M8]
+    falsifier: "The two-line rule's share for the late step no lower than for the step."
+    provenance:
+      created_by: "tool:other_readings.py"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B5a; the fall for the late step was expected beforehand"
+    body_sections: ["Results - Changes of other shapes, and a season"]
+  - id: F17
+    statement: "With a yearly wave and nothing changed, on the windows it reads the two-line rule claims a change in 4.6% to 7.2% of cases at a wave height of 0.5 standard deviations and in 9.0% to 16.3% at 1.0, outside the 10% limit in three of four cases. At a height of 0.5 the screen refuses fewer series than the figures the expectation named, and at 1.0 it still reads 82.3% to 96.5% of series."
+    source_observations: [O1]
+    generating_method: M8
+    statistical_strength: "20,000 series a case; refused at a correlation of 0: 2.5% and 3.0% at height 0.5 and 4.4% and 3.5% at 1.0, against the 2.7% and 3.3% of Table 8 that the expectation named and against 1.9% and 2.9% without a wave in the same program; the other chart readings reach 75.8%"
+    conditions: "C1, C2"
+    antecedents: [O1, M1, M8]
+    falsifier: "The rule within 10% in every case at a height of 1.0."
+    provenance:
+      created_by: "tool:other_readings.py"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B5b; the expectation that the screen would refuse more series than in Table 8 failed at the lower height"
+    body_sections: ["Results - Changes of other shapes, and a season"]
+  - id: F18
+    statement: "When the start is chosen from the past alone, by the worst month so far or by a month over a threshold, four weeks against four say better in 53.7% to 96.5% of simulated cases, above one half and below the 98.3% to 99.9% of the worst month of the whole record in every case; on the public sets in 60.3% to 75.8%. The two-line rule is within the 10% limit in every row under both selections, and with the four weeks left out it says worse more often than better."
+    source_observations: [O1, O2, O3]
+    generating_method: M7
+    statistical_strength: "20,000 simulated series a case; no start in 9.0% to 36.5% of simulated stretches and 17.4% to 54.1% of public ones; the rule on the windows it reads says better in at most 6.2% of simulated and 8.4% of public cases, and worse, with the weeks left out, in 1.3% to 37.0% and 20.4% to 34.3%"
+    conditions: "C1, C3, C6"
+    antecedents: [O1, O2, O3, M1, M4, M7]
+    falsifier: "A rate of better for four weeks against four at or below 50%, or at or above that of the worst month of the record, in any simulated case."
+    provenance:
+      created_by: "tool:past_start.py"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B7; both expectations were stated beforehand so that they could fail"
+    body_sections: ["Results - A start chosen from the past alone"]
+  - id: F19
+    statement: "After the worst month of a record and on the windows it reads, the two-line rule with the four weeks left out says better in at most 10% of cases in eleven of twelve rows; with them left in it is above 10% in seven of twelve, the four public rows among them."
+    source_observations: [O1, O2, O3]
+    generating_method: M7
+    statistical_strength: "left in: 1.8% to 8.3% at correlations of 0 and .2, 9.1% and 16.4% at .5, 24.1% and 24.0% at .8, city 13.2% [7.8, 19.8] and 18.3% [11.7, 25.9], sales 14.7% [11.8, 17.0] and 16.3% [14.1, 18.4]; left out outside only at .8 with 16 + 8 weeks, 10.3% [8.7, 12.1], on the windows that version reads, and in three rows on the windows both versions read (12.7%, 13.6%, 10.8%); at .5 with 26 + 12 weeks the row with the weeks left in rests on 700 series, 9.1% [7.2, 11.5], and the same selection on 20,000 other series gives 11.0% [10.3, 11.7], outside"
+    conditions: "C1, C3, C7"
+    antecedents: [O1, O2, O3, M1, M4, M7]
+    falsifier: "Not a test: a tabulation of what the result file of the first posting implies."
+    provenance:
+      created_by: "tool:past_start.py"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B8; four city cells follow the corrected start and differ from the rows as first reported by 0.7 to 0.8 points, with no reading against the limit changed"
+    body_sections: ["Results - A start chosen from the past alone"]
 
 negative_findings:
   - id: NF1
     statement: "An open-source search found no published table that sets the sign reading, a chart read as a verdict and the two-line rule side by side with rates for one series read before and after a change."
-    search_scope: "general web search and Europe PMC on 2026-12-28; five grounded queries on 2026-12-29; no subscription database; several sources read as abstracts only"
+    search_scope: "general web search and Europe PMC on 2026-12-28; five grounded queries on 2026-12-29; no subscription database"
     provenance:
       created_by: "author"
       created_at: "2026-12-29"
@@ -318,6 +440,30 @@ robustness_checks:
       created_by: "tool:reproduce.sh"
       created_at: "2026-12-29"
       under_conditions: "the city source is live; the extract fixes it"
+    body_sections: ["Results - Companion computation scripts"]
+  - id: RC3
+    statement: "Before the declared rows were run, the chart readings were run with the centre and sigma known on independent normal values, and each of five in-control run lengths came out within three standard errors of its published figure."
+    mitigates: [L10]
+    provenance:
+      created_by: "tool:run_lengths.py"
+      created_at: "2026-12-31"
+      under_conditions: "400,000 runs a line; the exponentially weighted chart and the regressions have no published figure of this kind and rest on the second program"
+    body_sections: ["Method - The rows declared on 30 December 2026"]
+  - id: RC4
+    statement: "A second program, written from the declaration alone, repeats the simulated rows of B2 and B4 on 40,000 series; of 952 rates given by both programs, two disagree beyond their 95% intervals, where about six would by chance."
+    mitigates: [L10]
+    provenance:
+      created_by: "tool:check_declared.py + compare_programs.py"
+      created_at: "2026-12-31"
+      under_conditions: "the rule for a disagreement was fixed before the run; rows B3, B5, B7 and B8 have no second program"
+    body_sections: ["Method - The rows declared on 30 December 2026"]
+  - id: RC5
+    statement: "After the correction of the start, the programs of the first tables give the same files under two versions of the interpreter, byte for byte."
+    mitigates: [L9]
+    provenance:
+      created_by: "tool:reproduce.sh"
+      created_at: "2026-12-31"
+      under_conditions: "Python 3.9.6 and 3.14.9; one line of rates.csv and three of added_r1.csv differ from the first posting, and the other five result files are unchanged"
     body_sections: ["Results - Companion computation scripts"]
 
 derivations:
@@ -353,7 +499,7 @@ propositions:
       under_conditions: "stated before the count was run"
     body_sections: ["Abstract", "Results - After the worst month, a counting argument"]
   - id: P2
-    statement: "On simulated series with a lag-1 correlation of at most .2 the two-line rule stays within the 10% limit at both lengths, over all series and over those it reads; at .5 and above, and on the city set, it does not on the series it reads."
+    statement: "On simulated series with a lag-1 correlation of at most .2 the two-line rule stays within the 10% limit at both lengths, over all series and over those it reads; at .5 and above it does not on the series it reads in three of four rows of the first tables and of the larger run, and it does not on the city set."
     type: empirical_finding
     conditions: "C1, C2, C3"
     antecedents: [F2, F3, F6]
@@ -395,15 +541,15 @@ propositions:
       under_conditions: "the limit of .3 was chosen after its effect was seen"
     body_sections: ["Results - How large a change, and how long to wait", "Discussion - Limits"]
   - id: P4
-    statement: "Leaving the four weeks before the start out of the rule's lines lowers its rate of false better after the worst month in every case; with them left in the rule, counted over all windows, stays within 10% on simulated series and is above it on the public sets at the shorter length and on sales. At a correlation of .5 or more the low rates with the weeks left in rest largely on refusals."
+    statement: "Leaving the four weeks before the start out of the rule's lines lowers its rate of false better after the worst month in every case; with them left in the rule, counted over all windows, stays within 10% on simulated series and is above it on the public sets at the shorter length and on sales. At a correlation of .5 or more the low rates with the weeks left in rest largely on refusals: on the windows it reads the rule with the weeks left in is above 10% in seven of twelve rows, and with them left out in one."
     type: empirical_finding
     conditions: "C1, C2, C3, C7"
-    antecedents: [F9]
+    antecedents: [F9, F19]
     assumptions: [AA1]
     falsifier: "Rates with the weeks left in no higher than with them left out."
     evidence:
       - type: code_anchor
-        anchor: "code/added.py, row R1; output/tables/added_r1.csv"
+        anchor: "code/added.py, row R1; output/tables/added_r1.csv; code/past_start.py, row B8; output/tables/declared_b8.csv"
       - type: citation
         anchor: "The selection opposite to this one, waiting for a stable baseline, has been simulated for the method."
         citation_keys: [lanovaz-2023-waiting-baseline-stability]
@@ -416,7 +562,7 @@ propositions:
       created_by: "author"
       created_at: "2026-12-29"
       under_conditions: "declared row R1, with its reading against the 10% limit written first"
-    body_sections: ["Results - After the worst month, a counting argument"]
+    body_sections: ["Results - After the worst month, a counting argument", "Results - A start chosen from the past alone"]
   - id: P5
     statement: "For the two-line rule, weeks after beyond about 18 stop lowering the smallest change found when there are 26 weeks before, and raise it when there are 12; more weeks before lower it throughout. This is a property of the rule, not of before-and-after data."
     type: empirical_finding
@@ -445,7 +591,7 @@ propositions:
       under_conditions: "lag-1 correlation .2 assumed by the planning function"
     body_sections: ["Results - How large a change, and how long to wait", "Discussion - What the tables do and do not say"]
   - id: P6
-    statement: "Read as a verdict from one week beyond a limit, an individuals chart with limits from 12 or 26 weeks claims a change in at least one case in ten with nothing changed; at no autocorrelation this agrees with the false-alarm risks the chart's own literature gives for short baselines, and at a lag-1 correlation of .5 the rate is three to four times higher. The reading stops at the signal; the chart's tradition goes on to the cause and the persistence of the change."
+    statement: "Read as a verdict from one week beyond a limit, an individuals chart with limits from 12 or 26 weeks claims a change in at least one case in ten with nothing changed; at no autocorrelation this agrees with the false-alarm risks the chart's own literature gives for short baselines, and at a lag-1 correlation of .5 the rate is 2.7 to 3.9 times higher. The reading stops at the signal; the chart's tradition goes on to the cause and the persistence of the change."
     type: empirical_finding
     conditions: "C1, C2"
     antecedents: [F5]
@@ -483,6 +629,90 @@ propositions:
       created_at: "2026-12-29"
       under_conditions: "no claim that the chart is the worse tool"
     body_sections: ["Results - Nothing changed, start at a random week", "Discussion - What the tables do and do not say"]
+  - id: P7
+    statement: "A reading of the two-line rule repeated every week and stopped at the first claim stays within the 10% limit up to week 12 on weakly autocorrelated simulated series, and not always up to week 26; the rates of the first tables are for one reading at a week fixed beforehand and do not cover a manager who looks each week."
+    type: empirical_finding
+    conditions: "C1"
+    antecedents: [F13]
+    assumptions: [AA1]
+    falsifier: "The share with a claim by week 26 within 10% in all four cases at correlations of 0 and .2."
+    evidence:
+      - type: code_anchor
+        anchor: "code/repeated.py; output/tables/declared_b2.csv"
+      - type: citation
+        anchor: "Significance tests repeated on accumulating data raise the probability of a significant result under the null above the nominal level."
+        citation_keys: [armitage-1969-repeated-significance-tests]
+        citation_role: canonical_reference
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B2; the two-line rule only"
+    body_sections: ["Results - A reading repeated every week", "Discussion - What the tables do and do not say"]
+  - id: P8
+    statement: "On the windows the two-line rule reads, one line of 52 is within the 10% limit at a lag-1 correlation of .5 or .8, so no reading run here removes the false claims of strongly autocorrelated series. At a lag-1 correlation of .2 the cumulative-sum and exponentially weighted charts at their handbook settings are already outside it, while the two-line rule, a run of eight alone and regression by least squares or restricted likelihood are within."
+    type: empirical_finding
+    conditions: "C1, C2, C3"
+    antecedents: [F14, F17]
+    assumptions: [AA1]
+    falsifier: "A reading within 10% on the windows read in all four simulated rows at .5 and .8."
+    evidence:
+      - type: code_anchor
+        anchor: "code/other_readings.py, code/readings.py; output/tables/declared_b4.csv, declared_b5.csv"
+      - type: citation
+        anchor: "The settings of the cumulative-sum and exponentially weighted charts are the handbook's; the run-chart rules are those of Anhøj and Olesen, used before and after a change as in Anhøj."
+        citation_keys: [guthrie-2020-nist-sematech-handbook, anhj-2014-run-charts-revisited, anhj-2015-diagnostic-value-run]
+        citation_role: method_definition
+      - type: citation
+        anchor: "The regression model and the advice on which estimation to use at which length are those of Turner et al.; they report intervals that are too narrow for most methods on short autocorrelated series."
+        citation_keys: [turner-2021-evaluation-statistical-methods]
+        citation_role: method_definition
+      - type: citation
+        anchor: "An exponentially weighted chart's in-control run length falls from 452 to 139 at a lag-1 autocorrelation of .22."
+        citation_keys: [macgregor-1990-exponentially-weighted-moving]
+        citation_role: replication_anchor
+      - type: citation
+        anchor: "Published in-control run lengths with known limits, against which the chart readings were tested before the run."
+        citation_keys: [champ-1987-exact-results-shewhart, guthrie-2020-nist-sematech-handbook]
+        citation_role: replication_anchor
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-31"
+      under_conditions: "declared rows B4 and B5b; each line read against the limit only"
+    body_sections: ["Results - Other charts, and regression", "Discussion - What the tables do and do not say"]
+  - id: P9
+    statement: "At equal false-claim rates the two-line rule is not the reading that finds the smallest steps: a cumulative-sum chart finds smaller ones in four of six simulated cases and is never beaten by it. The comparison is for settings found on series whose correlation is known."
+    type: empirical_finding
+    conditions: "C1, C2"
+    antecedents: [F15]
+    assumptions: []
+    falsifier: "The two-line rule's 80% step lower than the cumulative sum's by more than 0.25 standard deviations in any case."
+    evidence:
+      - type: code_anchor
+        anchor: "code/other_readings.py; output/tables/declared_b3_steps.csv"
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B3; the author uses the two-line rule in practice, and the criterion was fixed beforehand for that reason"
+    body_sections: ["Results - Readings at equal false-claim rates", "Discussion - What the tables do and do not say"]
+  - id: P10
+    statement: "For a start chosen from the past alone the four-weeks comparison leans toward better and is not decided by the selection: the rate lies between one half and that of the worst month of a record, and falls as neighbouring weeks correlate more. The two-line rule then stays within the 10% limit and errs toward worse."
+    type: empirical_finding
+    conditions: "C1, C3, C6"
+    antecedents: [F18, D1]
+    assumptions: [AA1]
+    falsifier: "A rate of better at or below 50%, or at or above that of the worst month of the record, in any simulated case."
+    evidence:
+      - type: code_anchor
+        anchor: "code/past_start.py; output/tables/declared_b7.csv"
+      - type: citation
+        anchor: "After the point that is the highest so far, the next is on average lower."
+        citation_keys: [campbell-1969-reforms-experiments]
+        citation_role: canonical_reference
+    provenance:
+      created_by: "author"
+      created_at: "2026-12-31"
+      under_conditions: "declared row B7; both expectations stated beforehand"
+    body_sections: ["Results - A start chosen from the past alone", "Discussion - What the tables do and do not say"]
 
 limitations:
   - id: L1
@@ -492,37 +722,40 @@ limitations:
     statement: "No claim about cause: a reading of better says the weeks after differ from the weeks before."
     body_sections: ["Discussion - Limits"]
   - id: L3
-    statement: "The public series can contain real changes and seasons, so their columns are not error rates; series of one set share a calendar, so the intervals are too narrow."
+    statement: "The public series can contain real changes and seasons, so their columns are not error rates; series of one set share a calendar, so the intervals are too narrow. A yearly wave was simulated; the public sets with their season removed were not run, their records being too short to estimate it."
     body_sections: ["Discussion - Limits"]
   - id: L4
-    statement: "Two parameters of the rule, the minimum of items a week and the limit of .3 on neighbour correlation, were chosen after their effect was seen and were not tested on fresh data."
+    statement: "Two parameters of the rule, the minimum of items a week and the limit of .3 on neighbour correlation, were chosen after their effect was seen. The row that would test them on a set not used to tune them was declared and could not be run."
     body_sections: ["Discussion - Limits"]
   - id: L5
-    statement: "The rules and the 10% limit were written before the first run but not registered publicly; four rows were added after the first results were seen, declared before they were run."
+    statement: "Nothing of the first posting was registered publicly. The rows of 30 December 2026 were declared in a public commit; their programs were committed before the run in a repository that is not public, so for the order of programs and run a reader has the author's word."
     body_sections: ["Discussion - Limits"]
   - id: L6
     statement: "Only open sources were searched; nobody outside the author's practice reviewed the text; no novelty is claimed beyond that search."
     body_sections: ["Discussion - Limits"]
   - id: L7
-    statement: "A public set of 430 interrupted series was not used because its file host could not be reached during the first work; it answered on 30 December 2026."
+    statement: "The two rows declared on a public set of 430 interrupted series were not run: the host of its files did not answer on 30 and 31 December 2026. Nothing of the set has been opened, and no other set was put in its place."
     body_sections: ["Discussion - Limits"]
   - id: L8
-    statement: "Rates are for one reading at a number of weeks fixed in advance; a reading repeated each week was not run."
+    statement: "The repeated reading was run for the two-line rule only; for the other readings a reading repeated each week was not run."
     body_sections: ["Discussion - Limits"]
   - id: L9
-    statement: "Simulated series have no season and, outside two planning rows, no trend, and the simulated change is a permanent step; delayed, fading or spread-changing changes were not run."
+    statement: "A late step, a fading change and a yearly wave were simulated at correlations of 0 and .2 only; a change of spread and a drift beyond two planning rows were not, so what the rule's trend line costs and what it protects against are not separated."
     body_sections: ["Discussion - Limits"]
   - id: L10
-    statement: "The chart is read as a verdict from its signal alone; the practice its tradition teaches, with a search for the cause and a check that the change lasts, was not simulated. The run rule alone, cumulative-sum and moving-average charts, a regression test and methods that fit a time-series model were not run, so no reading is ranked above another."
+    statement: "Five other readings were run at settings fixed beforehand from named sources. Methods that fit a time-series model, and the chart used as its tradition teaches, with a search for the cause and a check that the change lasts, were not run. The Prais-Winsten correlation is estimated over all residuals, where the source's supplementary formula leaves out the last; the restricted-likelihood rate depends on how a search that ends at a bound is counted; and the exponentially weighted chart and the regressions have no published test value. Rows B3, B5, B7 and B8 have no second program."
     body_sections: ["Discussion - Limits"]
   - id: L11
-    statement: "The readings are compared at different false-claim rates; no comparison at matched rates is made."
+    statement: "The comparison at equal false-claim rates sets each reading on series whose correlation is known, at correlations up to .5 and on simulated series only; it does not say what a reading set in this way would do on a record of unknown correlation."
     body_sections: ["Discussion - Limits"]
   - id: L12
     statement: "The rule is used in the author's own advisory practice, which is an interest to declare; the note is not evidence for any other claim of that practice."
     body_sections: ["Discussion - Limits"]
   - id: L13
-    statement: "The start after the worst month looks both ways: it is the worst four weeks of the whole stretch. A start chosen from the past alone, by the worst month so far or by a month over a threshold, is weaker and was not run."
+    statement: "The counting argument and Tables 4, 5 and 17 are for the worst month of a whole record, a start chosen with the weeks after it in view. The two starts chosen from the past alone are two of many a manager might use, and under them 9% to 54% of stretches have no start at all."
+    body_sections: ["Discussion - Limits"]
+  - id: L14
+    statement: "The eight simulated cases of the first program start from one seed, and one of its rows is a low draw; the larger runs are the better estimates. Three cells of Table 5 as first posted depended on the version of the interpreter and were corrected. Table 17 uses the 2,000 series of Table 5, and for one of its rows a run of 20,000 is on the other side of the limit."
     body_sections: ["Discussion - Limits"]
 
 corpus_precedents: []
@@ -572,13 +805,13 @@ external_anchors:
     spine_nodes: [P6]
   - citation_key: champ-1987-exact-results-shewhart
     role: mechanism
-    spine_nodes: [P6]
+    spine_nodes: [P6, P8]
   - citation_key: nelson-1984-shewhart-control-chart
     role: method_definition
     spine_nodes: [M2]
   - citation_key: guthrie-2020-nist-sematech-handbook
     role: method_definition
-    spine_nodes: [M2]
+    spine_nodes: [M2, M8, P8]
   - citation_key: woodall-2000-controversies-contradictions-statistical
     role: boundary_anchor
     spine_nodes: [P6]
@@ -590,7 +823,7 @@ external_anchors:
     spine_nodes: [NF1, P6]
   - citation_key: anhj-2014-run-charts-revisited
     role: incumbent_class
-    spine_nodes: [NF1, L10]
+    spine_nodes: [NF1, M8, P8]
   - citation_key: perla-2011-run-chart-simple
     role: incumbent_class
     spine_nodes: [L10]
@@ -602,7 +835,7 @@ external_anchors:
     spine_nodes: [NF1]
   - citation_key: campbell-1969-reforms-experiments
     role: canonical_reference
-    spine_nodes: [P1]
+    spine_nodes: [P1, P10]
   - citation_key: barnett-2005-regression-mean-what
     role: canonical_reference
     spine_nodes: [P1]
@@ -620,7 +853,7 @@ external_anchors:
     spine_nodes: [M4]
   - citation_key: turner-2021-evaluation-statistical-methods
     role: canonical_reference
-    spine_nodes: [P3]
+    spine_nodes: [P3, M8, P8]
   - citation_key: turner-2021-comparison-six-statistical
     role: incumbent_class
     spine_nodes: [NF1]
@@ -656,11 +889,17 @@ external_anchors:
     spine_nodes: [P6]
   - citation_key: anhj-2015-diagnostic-value-run
     role: incumbent_class
-    spine_nodes: [NF1, L10]
+    spine_nodes: [NF1, M8, P8]
   - citation_key: box-1975-intervention-analysis-applications
     role: incumbent_class
     spine_nodes: [L10]
   - citation_key: brodersen-2015-inferring-causal-impact
     role: incumbent_class
     spine_nodes: [L10]
+  - citation_key: macgregor-1990-exponentially-weighted-moving
+    role: replication_anchor
+    spine_nodes: [P8]
+  - citation_key: armitage-1969-repeated-significance-tests
+    role: canonical_reference
+    spine_nodes: [P7]
 
